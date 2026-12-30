@@ -32,7 +32,7 @@ M_r=\max\left\lbrace
 The revised argument gives
 
 ```math
-\operatorname{codim}_V X_r^{(a,b,c)}
+abc-\dim X_r^{(a,b,c)}
 \ge \max\left\lbrace 0, M_r-rD-\frac{3r(r-1)}{2}-r(3r-2)\right\rbrace.
 ```
 
