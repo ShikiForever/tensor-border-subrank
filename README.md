@@ -1,5 +1,7 @@
 # 三阶张量的边界子秩与维数界
 
+**简体中文** · [English](README.en.md)
+
 **TR-30 · Research notes on tensor border subrank**  
 2026 年 12 月 8–18 日的研究记录。项目采用 AI 辅助推导与计算。文稿供独立审阅，一般有限矩形的精确满维判据仍开放。
 
