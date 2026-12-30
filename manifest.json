@@ -1,0 +1,4410 @@
+{
+  "tr30_445_certificate.py": {
+    "parts": [
+      "archive/12-08/tr30_445_certificate.py"
+    ],
+    "sha256": "4d517ba110621c4bb7499012c0294a0673b0fcea310b04ddca93c3e0c7cd294f",
+    "bytes": 3526,
+    "created_utc": "2026-12-08T12:48:50.755916Z"
+  },
+  "TR-30-4x4x5-proof-and-code.zip": {
+    "parts": [
+      "archive/12-08/TR-30-4x4x5-proof-and-code.zip"
+    ],
+    "sha256": "dc687ad470eac1cfc3667957be0e2deda605c9fe6793a79a0a3c0d6f460b15c5",
+    "bytes": 6346,
+    "created_utc": "2026-12-08T12:51:05.750705Z"
+  },
+  "TR-30-4x4xm-proof-and-code.zip": {
+    "parts": [
+      "archive/12-08/TR-30-4x4xm-proof-and-code.zip"
+    ],
+    "sha256": "50d5670cfafdf5242605a28b0049fcc6124a9170061f815a1c185242160d3dbd",
+    "bytes": 10964,
+    "created_utc": "2026-12-08T12:53:24.823726Z"
+  },
+  "TR-30-general-r-proof-and-code.zip": {
+    "parts": [
+      "archive/12-08/TR-30-general-r-proof-and-code.zip"
+    ],
+    "sha256": "49c95d8e57722bd9ae8ee5dc2ea0e49e3218b42c1c4a57794317bbfad8e246be",
+    "bytes": 7437,
+    "created_utc": "2026-12-08T12:57:29.765226Z"
+  },
+  "TR-30-first-full-threshold.zip": {
+    "parts": [
+      "archive/12-08/TR-30-first-full-threshold.zip"
+    ],
+    "sha256": "d0e45cb71ca15557949055e8960b63eed9ad6cac7d8ffed2a1e373993f730d84",
+    "bytes": 5807,
+    "created_utc": "2026-12-08T13:04:17.122260Z"
+  },
+  "TR-30-r5-mstar9-proof-and-code.zip": {
+    "parts": [
+      "archive/12-08/TR-30-r5-mstar9-proof-and-code.zip"
+    ],
+    "sha256": "eaa68dc4e7afb78ff51041c8d6371a2f6a6bfa24de6254af331260de6d9d73ca",
+    "bytes": 12907,
+    "created_utc": "2026-12-08T13:10:40.146112Z"
+  },
+  "TR-30-r6-mstar13-proof-and-code.zip": {
+    "parts": [
+      "archive/12-08/TR-30-r6-mstar13-proof-and-code.zip"
+    ],
+    "sha256": "42abc8c8bc705ed5b6cc6b896e29e0fb1f3ede023096156cb93b1ffc6580f001",
+    "bytes": 30688,
+    "created_utc": "2026-12-08T13:21:41.352139Z"
+  },
+  "TR-30-r7-rank-repair-and-certificates.zip": {
+    "parts": [
+      "archive/12-08/TR-30-r7-rank-repair-and-certificates.zip"
+    ],
+    "sha256": "93c933cc370a9cb4cf421a4970e515ed8228e71188c24b3e1819065004dcee39",
+    "bytes": 40428,
+    "created_utc": "2026-12-08T13:32:41.977162Z"
+  },
+  "TR-30-m17-two-level-Smith-exclusion.zip": {
+    "parts": [
+      "archive/12-08/TR-30-m17-two-level-Smith-exclusion.zip"
+    ],
+    "sha256": "cb3831b69338da2621eb816c2da011b8897ffc36e56cb7078a9806385bf9c0c7",
+    "bytes": 6353,
+    "created_utc": "2026-12-08T13:45:42.515649Z"
+  },
+  "TR-30-m17-one-side-two-levels.zip": {
+    "parts": [
+      "archive/12-08/TR-30-m17-one-side-two-levels.zip"
+    ],
+    "sha256": "9301a3c77814a764cc8fdf794125d73d35f24913c8565ee8e07282494ab16f93",
+    "bytes": 13253,
+    "created_utc": "2026-12-08T13:54:05.147124Z"
+  },
+  "TR-30-m17-three-levels.zip": {
+    "parts": [
+      "archive/12-08/TR-30-m17-three-levels.zip"
+    ],
+    "sha256": "ed49185ad1b65fcf9d487595df1bc4ab0b34f9b355da341e1d5d58579d97a79d",
+    "bytes": 20274,
+    "created_utc": "2026-12-08T14:03:42.001318Z"
+  },
+  "TR-30-m17-three-four-levels.zip": {
+    "parts": [
+      "archive/12-08/TR-30-m17-three-four-levels.zip"
+    ],
+    "sha256": "799f7e13bc06ca32b68e9b943dd9b8c9e6b5176cb20a2a164bb766dbf43e9749",
+    "bytes": 32006,
+    "created_utc": "2026-12-08T14:07:14.572890Z"
+  },
+  "TR-30-m17-three-five-and-four-four.zip": {
+    "parts": [
+      "archive/12-08/TR-30-m17-three-five-and-four-four.zip"
+    ],
+    "sha256": "ba33945573a2b45ff32f440b8957f14b72e4cff91b8fddadb9caeb866220343a",
+    "bytes": 431972,
+    "created_utc": "2026-12-08T14:11:25.042583Z"
+  },
+  "TR-30-m17-three-six-levels.zip": {
+    "parts": [
+      "archive/12-08/TR-30-m17-three-six-levels.zip"
+    ],
+    "sha256": "b741bc38e578b243ac06bf34e3117acd88e3c196d390f941f3867e23eda8962a",
+    "bytes": 1543693,
+    "created_utc": "2026-12-08T14:15:48.617986Z"
+  },
+  "TR-30-m17-three-seven-levels.zip": {
+    "parts": [
+      "archive/12-08/TR-30-m17-three-seven-levels.zip"
+    ],
+    "sha256": "c8d477c9263474277bc5481cecc1b62599f8e97a2355bf24a4679062dea12274",
+    "bytes": 35619,
+    "created_utc": "2026-12-08T14:37:12.393178Z"
+  },
+  "TR-30-m17-four-five-levels.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-four-five-levels.zip"
+    ],
+    "sha256": "a439406c68b168b40806b363b1f67972c529ced43e66b4f3a169a49609c476ab",
+    "bytes": 275062,
+    "created_utc": "2026-12-08T16:50:41.157372Z"
+  },
+  "TR-30-m17-coarse-flags.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-coarse-flags.zip"
+    ],
+    "sha256": "8b8adf33124ef63d5250c8d61327b9f982cc82d9c23342178296b1fd60c5aa30",
+    "bytes": 43801,
+    "created_utc": "2026-12-08T17:20:12.245089Z"
+  },
+  "TR-30-m17-joint-grade.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-joint-grade.zip"
+    ],
+    "sha256": "eb8a024f96888925c64a12d314499ef13b6e5d7fb0c8148bf3b61a50076a0184",
+    "bytes": 42853,
+    "created_utc": "2026-12-08T18:19:11.612171Z"
+  },
+  "TR-30-m17-occupied-flags.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-occupied-flags.zip"
+    ],
+    "sha256": "65cee5ea6a35c33d6b27ade297758465c27053c0017bd4a2e7140ac7276cb67b",
+    "bytes": 37821,
+    "created_utc": "2026-12-08T18:49:07.788532Z"
+  },
+  "TR-30-m17-suffix-matching.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-suffix-matching.zip"
+    ],
+    "sha256": "8cd5e620c9f9a8cfe4b223e11ceb78cb9b00119c98cf3f25ff728d43a2572d54",
+    "bytes": 47105,
+    "created_utc": "2026-12-08T19:20:25.713496Z"
+  },
+  "TR-30-m17-global-float.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-global-float.zip"
+    ],
+    "sha256": "d84a8bf26ff26556cdd364c36bb2c77f778cc06b718f606c177b9967a7003618",
+    "bytes": 48700,
+    "created_utc": "2026-12-08T19:49:37.347146Z"
+  },
+  "TR-30-m17-mixed-float.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-mixed-float.zip"
+    ],
+    "sha256": "afb0cc377ce5339075b6b6077f5c8eed714b29b7aa5f10075f8c1302171789b8",
+    "bytes": 50379,
+    "created_utc": "2026-12-08T20:19:56.166193Z"
+  },
+  "TR-30-m17-cone-elimination.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-cone-elimination.zip"
+    ],
+    "sha256": "f55f15f63271cbcdbf1c5d708cc7850cb9163aacc12eaa73ca0d9936c30d959e",
+    "bytes": 18878,
+    "created_utc": "2026-12-08T20:50:39.124042Z"
+  },
+  "TR-30-m17-rational-certificates.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-rational-certificates.zip"
+    ],
+    "sha256": "4d500a87f6d270fbe4a428d3520cb0bde098d11815b5ec6fd8d48f56b18ce721",
+    "bytes": 15615,
+    "created_utc": "2026-12-08T21:18:43.364575Z"
+  },
+  "TR-30-m17-prefix-anchors.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-prefix-anchors.zip"
+    ],
+    "sha256": "cfb5c0dd93ada9e19bf34bb167de14777e193df9f7c4ff35d3051335bdedd22a",
+    "bytes": 57559,
+    "created_utc": "2026-12-08T21:48:24.708807Z"
+  },
+  "TR-30-m17-subset-anchors.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-subset-anchors.zip"
+    ],
+    "sha256": "45d9f1800489ff484357b30b366918eaec8c3cc6392d07d8dcfe6d77c89f861f",
+    "bytes": 30440,
+    "created_utc": "2026-12-08T22:19:39.761233Z"
+  },
+  "TR-30-m17-non-full-dimension.zip": {
+    "parts": [
+      "archive/12-09/TR-30-m17-non-full-dimension.zip"
+    ],
+    "sha256": "fc15ad8270e36111187d0159ff0fafad3ec6c55ffba3c7b967486ac0eaf9a7c9",
+    "bytes": 2230869,
+    "created_utc": "2026-12-08T22:23:40.826161Z"
+  },
+  "TR-30-uniform-bound-and-r8-certificates.zip": {
+    "parts": [
+      "archive/12-09/TR-30-uniform-bound-and-r8-certificates.zip"
+    ],
+    "sha256": "96244fc472b44da5cb5d0a1af3d75899d6fd86bffa063876286fa2c9413722f8",
+    "bytes": 1081801,
+    "created_utc": "2026-12-09T04:23:16.809666Z"
+  },
+  "TR-30-r8-mstar24-proof-and-code.zip": {
+    "parts": [
+      "archive/12-09/TR-30-r8-mstar24-proof-and-code.zip"
+    ],
+    "sha256": "5fa30b8b537181ba7046d05cf63dbeafec4220b89a4014dd75cafd7663836abe",
+    "bytes": 34160,
+    "created_utc": "2026-12-09T04:49:01.041142Z"
+  },
+  "TR-30-r9-and-two-term-asymptotic.zip": {
+    "parts": [
+      "archive/12-09/TR-30-r9-and-two-term-asymptotic.zip"
+    ],
+    "sha256": "caf7823dcbdbbda18a51ceb3cd088d155e411ca780e1146e59c541af51f1e44c",
+    "bytes": 50822,
+    "created_utc": "2026-12-09T05:06:13.356150Z"
+  },
+  "TR-30-linear-bounds-and-r10-certificates.zip": {
+    "parts": [
+      "archive/12-09/TR-30-linear-bounds-and-r10-certificates.zip"
+    ],
+    "sha256": "5cb04822be8d6e38e0e0576b7d7311531f5f6ad9ac9f900851fa4b5feee828ad",
+    "bytes": 84262,
+    "created_utc": "2026-12-09T05:55:04.747671Z"
+  },
+  "TR-30-linear-term-and-r11-certificates.zip": {
+    "parts": [
+      "archive/12-09/TR-30-linear-term-and-r11-certificates.zip"
+    ],
+    "sha256": "c14ba21ca1e5296643f2bf67290cb4cf3153c220f7e458c6f4d0b073f026ac84",
+    "bytes": 103950,
+    "created_utc": "2026-12-09T06:05:57.830493Z"
+  },
+  "TR-30-packing-r-two-thirds-remainder.zip": {
+    "parts": [
+      "archive/12-09/TR-30-packing-r-two-thirds-remainder.zip"
+    ],
+    "sha256": "93bb99a4586dab4b9338288e8287083a2f4562dbf78bece39e72e280131c7cce",
+    "bytes": 24791,
+    "created_utc": "2026-12-09T06:11:23.905025Z"
+  },
+  "TR-30-donor-zones-and-partial-layer.zip": {
+    "parts": [
+      "archive/12-09/TR-30-donor-zones-and-partial-layer.zip"
+    ],
+    "sha256": "c3ae279a95b69348d2e5b3f8e6b90ef30e8549acc77bd9a71dad60a246b2a49c",
+    "bytes": 32967,
+    "created_utc": "2026-12-09T06:27:27.802503Z"
+  },
+  "TR-30-joint-minors-and-two-thirds-coefficient.zip": {
+    "parts": [
+      "archive/12-09/TR-30-joint-minors-and-two-thirds-coefficient.zip"
+    ],
+    "sha256": "367fed30d34a37ac7b189a14ad52d2e1a4c76203c40adef974ad1d2e12770164",
+    "bytes": 36749,
+    "created_utc": "2026-12-09T08:06:25.023474Z"
+  },
+  "TR-30-r12-mstar55-and-dim54.zip": {
+    "parts": [
+      "archive/12-09/TR-30-r12-mstar55-and-dim54.zip"
+    ],
+    "sha256": "0c4d88eba92d589dcf385cb43fa6a1810cbb657c5e43e19a14c56996460bea83",
+    "bytes": 134155,
+    "created_utc": "2026-12-09T08:10:59.743668Z"
+  },
+  "TR-30-r12-delete-new-slice-addon.zip": {
+    "parts": [
+      "archive/12-09/TR-30-r12-delete-new-slice-addon.zip"
+    ],
+    "sha256": "a2c132cbed4fce0cae85e3187400f3ac3bd7fb5770b36f03007abcb8ad976d93",
+    "bytes": 40017,
+    "created_utc": "2026-12-09T08:11:44.417497Z"
+  },
+  "TR-30-r13-mstar65-and-deletions.zip": {
+    "parts": [
+      "archive/12-09/TR-30-r13-mstar65-and-deletions.zip"
+    ],
+    "sha256": "398930ebb6ce5a42437f196df29625685381f5ce916f54621aa1dfd634c7cef8",
+    "bytes": 211927,
+    "created_utc": "2026-12-09T09:22:14.938400Z"
+  },
+  "TR-30-Hall-critical-window-proof-and-code.zip": {
+    "parts": [
+      "archive/12-10/TR-30-Hall-critical-window-proof-and-code.zip"
+    ],
+    "sha256": "9a7621e1e1ce50273f7d1209296a6566bed8452ea242ad789f09e569cf394a24",
+    "bytes": 1007542,
+    "created_utc": "2026-12-10T06:27:04.976073Z"
+  },
+  "TR-30-adjacent-AB-repair-lemma.zip": {
+    "parts": [
+      "archive/12-10/TR-30-adjacent-AB-repair-lemma.zip"
+    ],
+    "sha256": "cac0ba227dcc4344b80511b444ab139df67def648d1705c37671dc9373187c06",
+    "bytes": 3163,
+    "created_utc": "2026-12-10T07:24:09.474332Z"
+  },
+  "TR-30-coordinate-compression-obstruction.zip": {
+    "parts": [
+      "archive/12-10/TR-30-coordinate-compression-obstruction.zip"
+    ],
+    "sha256": "3281cb610cd4fd7ac6ce3a8dce87ad5b109d56b4caf8e24b2c371c6e9aa9c271",
+    "bytes": 2700,
+    "created_utc": "2026-12-10T07:54:30.302314Z"
+  },
+  "TR-30-shared-compression-matching-minor.zip": {
+    "parts": [
+      "archive/12-10/TR-30-shared-compression-matching-minor.zip"
+    ],
+    "sha256": "41cf820b87c17c58d9dbee7c24d24858ac1d65219edff642ab64c36c2aca84ca",
+    "bytes": 3021,
+    "created_utc": "2026-12-10T08:23:30.464820Z"
+  },
+  "TR-30-interval-rank-and-hook-collisions.zip": {
+    "parts": [
+      "archive/12-10/TR-30-interval-rank-and-hook-collisions.zip"
+    ],
+    "sha256": "e8701d2cc9937c72ae0bf0628ac8d4de7f1742155cf6e77dc856c96330965958",
+    "bytes": 3007,
+    "created_utc": "2026-12-10T08:54:10.457070Z"
+  },
+  "TR-30-joint-low-cross-minor.zip": {
+    "parts": [
+      "archive/12-10/TR-30-joint-low-cross-minor.zip"
+    ],
+    "sha256": "3777e445ac95bac2348edb185c1c521b782f054050e22e56286cdebb760c9397",
+    "bytes": 3317,
+    "created_utc": "2026-12-10T09:25:43.420720Z"
+  },
+  "TR-30-mixed-odd-flags.zip": {
+    "parts": [
+      "archive/12-10/TR-30-mixed-odd-flags.zip"
+    ],
+    "sha256": "da9adf0692052cee67a220abf4049c92bd59a402f3e2e866bad3debd116e6f56",
+    "bytes": 5950,
+    "created_utc": "2026-12-10T09:53:23.579337Z"
+  },
+  "TR-30-balanced-packing.zip": {
+    "parts": [
+      "archive/12-10/TR-30-balanced-packing.zip"
+    ],
+    "sha256": "4fe180c6b68ad716c8f56e3237f1e79d092838d82e2e306e0e21c64752cd1abc",
+    "bytes": 8910,
+    "created_utc": "2026-12-10T10:22:25.997344Z"
+  },
+  "TR-30-boundary-singletons.zip": {
+    "parts": [
+      "archive/12-10/TR-30-boundary-singletons.zip"
+    ],
+    "sha256": "1e0e47245a8f7ee2902f6f26a34849585eff1553f2d993a43b967820e784c685",
+    "bytes": 10583,
+    "created_utc": "2026-12-10T10:52:19.952113Z"
+  },
+  "TR-30-adjacent-even-flags.zip": {
+    "parts": [
+      "archive/12-10/TR-30-adjacent-even-flags.zip"
+    ],
+    "sha256": "5ebb04a13b502ce764a91b95525482c6a48342a4d8ba537d9012eccfcc977620",
+    "bytes": 12835,
+    "created_utc": "2026-12-10T11:24:02.554592Z"
+  },
+  "TR-30-exact-mixed-matching.zip": {
+    "parts": [
+      "archive/12-10/TR-30-exact-mixed-matching.zip"
+    ],
+    "sha256": "b1d5aa6061f9734be6569cbaefaaf4e2aee0933ae84e2820b8662bc5378d20e1",
+    "bytes": 15294,
+    "created_utc": "2026-12-10T11:53:54.296063Z"
+  },
+  "TR-30-reserved-boundary-labels.zip": {
+    "parts": [
+      "archive/12-10/TR-30-reserved-boundary-labels.zip"
+    ],
+    "sha256": "82b980c589e5e8e66bf7a617366a28c4b42d70491eb0fed923e7a2d922b54170",
+    "bytes": 17235,
+    "created_utc": "2026-12-10T12:24:48.211197Z"
+  },
+  "TR-30-cutoff-scale-gap.zip": {
+    "parts": [
+      "archive/12-10/TR-30-cutoff-scale-gap.zip"
+    ],
+    "sha256": "bf9af27189c8e249eb5dd488e3315d918ea495e5e7d7b5ada8c3f3efdd29a425",
+    "bytes": 19081,
+    "created_utc": "2026-12-10T12:53:55.791995Z"
+  },
+  "TR-30-exact-hook-matching.zip": {
+    "parts": [
+      "archive/12-10/TR-30-exact-hook-matching.zip"
+    ],
+    "sha256": "4a5cc516209801582783ef4bfe595394a2f83517ae776bce119a66323ee783f6",
+    "bytes": 21652,
+    "created_utc": "2026-12-10T13:22:52.629423Z"
+  },
+  "TR-30-cut-constant-gap.zip": {
+    "parts": [
+      "archive/12-10/TR-30-cut-constant-gap.zip"
+    ],
+    "sha256": "d778a04ed0b13b9a1e1f2668bc58f856882607ccd867de34c93d7cf320a95bd3",
+    "bytes": 25452,
+    "created_utc": "2026-12-10T13:55:18.133635Z"
+  },
+  "TR-30-eventual-exact-critical.zip": {
+    "parts": [
+      "archive/12-10/TR-30-eventual-exact-critical.zip"
+    ],
+    "sha256": "2b3fd3b3b50a2f59267724ea4f823282d26e3ee93e22b29aa03493c33e802616",
+    "bytes": 37730,
+    "created_utc": "2026-12-10T14:24:26.522394Z"
+  },
+  "TR-30-explicit-tail.zip": {
+    "parts": [
+      "archive/12-10/TR-30-explicit-tail.zip"
+    ],
+    "sha256": "b7e3086ccaf9841ed7ac75b60d0d3b6631cd99eeabc8b5dfa60dd45b5d01f2f8",
+    "bytes": 42765,
+    "created_utc": "2026-12-10T14:41:40.700936Z"
+  },
+  "TR-30-explicit-tail-r346.zip": {
+    "parts": [
+      "archive/12-10/TR-30-explicit-tail-r346.zip"
+    ],
+    "sha256": "6b0172fbe12602a621274030fb820e32774f7b49efa275f85f9cc91c39467880",
+    "bytes": 43461,
+    "created_utc": "2026-12-10T14:43:31.079421Z"
+  },
+  "TR-30-r15-m88-all-characteristics.zip": {
+    "parts": [
+      "archive/12-10/TR-30-r15-m88-all-characteristics.zip"
+    ],
+    "sha256": "c118cea8afd0a2f4791753a785f269300758d26cb8ae2d963a66bd8646bd07df",
+    "bytes": 67605,
+    "created_utc": "2026-12-10T14:43:31.945041Z"
+  },
+  "TR-30-explicit-tail-r87.zip": {
+    "parts": [
+      "archive/12-10/TR-30-explicit-tail-r87.zip"
+    ],
+    "sha256": "42bd809dd6357de1781d7247c85d137ce0a2c8e0876ca409bcb1c12eebaab320",
+    "bytes": 50548,
+    "created_utc": "2026-12-10T14:48:15.559516Z"
+  },
+  "TR-30-r15-critical-all-characteristics.zip": {
+    "parts": [
+      "archive/12-10/TR-30-r15-critical-all-characteristics.zip"
+    ],
+    "sha256": "13d19c04f703f6d2bb9efce1a6a5fc6577872d7438041404ceaefbbc32aba0d0",
+    "bytes": 194725,
+    "created_utc": "2026-12-10T14:48:16.114907Z"
+  },
+  "TR-30-all-r-critical-Hall-proof-and-code.zip": {
+    "parts": [
+      "archive/12-10/TR-30-all-r-critical-Hall-proof-and-code.zip"
+    ],
+    "sha256": "fac8c662f8253e39a99d00bf8042b55bec7f6f12b918c471af7cb479c385c780",
+    "bytes": 5782299,
+    "created_utc": "2026-12-10T14:54:38.532613Z"
+  },
+  "TR-30-rect-fixed-compression-and-r5.zip": {
+    "parts": [
+      "archive/12-10/TR-30-rect-fixed-compression-and-r5.zip"
+    ],
+    "sha256": "f7ca9522ef41fdc576f51c2369fe01703e33c7d2c22a86ae0d57eca2ca6a3203",
+    "bytes": 18172,
+    "created_utc": "2026-12-10T15:08:49.608376Z"
+  },
+  "TR-30-rect-r4-exact.zip": {
+    "parts": [
+      "archive/12-10/TR-30-rect-r4-exact.zip"
+    ],
+    "sha256": "1f6d34c72a70c3b4d026bb8af9e812d4498f1977805d731196be943ad4d02cdb",
+    "bytes": 19899,
+    "created_utc": "2026-12-10T15:11:13.479989Z"
+  },
+  "TR-30-rect-near-square-strip.zip": {
+    "parts": [
+      "archive/12-10/TR-30-rect-near-square-strip.zip"
+    ],
+    "sha256": "e959fa575ddefd665972e65fed44be8e61a332d2cd87fa0f433938669d453828",
+    "bytes": 49167,
+    "created_utc": "2026-12-10T15:17:41.551148Z"
+  },
+  "TR-30-rect-exact-flag-and-Schur-criteria.zip": {
+    "parts": [
+      "archive/12-10/TR-30-rect-exact-flag-and-Schur-criteria.zip"
+    ],
+    "sha256": "18de8b8d04957c37fdbaf66bb87e8f135bed67948513c480ef488dfbc93cb089",
+    "bytes": 17714,
+    "created_utc": "2026-12-10T15:31:07.788120Z"
+  },
+  "TR-30-rect-r6-r9-critical.zip": {
+    "parts": [
+      "archive/12-10/TR-30-rect-r6-r9-critical.zip"
+    ],
+    "sha256": "d1092bef2f0a1ebda3a901e08c4cc48a5b4922346f356a4f5231e8e31a6b626e",
+    "bytes": 68335,
+    "created_utc": "2026-12-10T15:31:08.553448Z"
+  },
+  "TR-30-rect-exact-flag-and-Schur-criteria(1).zip": {
+    "parts": [
+      "archive/12-10/TR-30-rect-exact-flag-and-Schur-criteria(1).zip"
+    ],
+    "sha256": "25c5e58147e5b9831b22d59dc2bea3c9a035e66c0c661526c4a7c04f3f50bd33",
+    "bytes": 19684,
+    "created_utc": "2026-12-10T15:32:35.284403Z"
+  },
+  "TR-30-rect-r6-r9-critical(1).zip": {
+    "parts": [
+      "archive/12-10/TR-30-rect-r6-r9-critical(1).zip"
+    ],
+    "sha256": "d1092bef2f0a1ebda3a901e08c4cc48a5b4922346f356a4f5231e8e31a6b626e",
+    "bytes": 68335,
+    "created_utc": "2026-12-10T15:32:36.747474Z"
+  },
+  "TR-30-rect-opposite-strip.zip": {
+    "parts": [
+      "archive/12-11/TR-30-rect-opposite-strip.zip"
+    ],
+    "sha256": "4e88c8829037bf4633b9c2a0733a263d98b932f6dd70ccd08d85514c9517284c",
+    "bytes": 51630,
+    "created_utc": "2026-12-10T16:07:39.951210Z"
+  },
+  "TR-30-rect-core-paired-Schur.zip": {
+    "parts": [
+      "archive/12-11/TR-30-rect-core-paired-Schur.zip"
+    ],
+    "sha256": "5a55e6e3d1a0bfda19846ebd0b95582e019da4b4139938a5eaa3f3873c7a78a7",
+    "bytes": 22071,
+    "created_utc": "2026-12-10T16:37:15.500834Z"
+  },
+  "TR-30-rect-r10-first-rows-and-flow-sieve.zip": {
+    "parts": [
+      "archive/12-11/TR-30-rect-r10-first-rows-and-flow-sieve.zip"
+    ],
+    "sha256": "a2f5301379f1fa98c1a67e481e7d5a99c6841bfac70c1cfd88780a7572f661b1",
+    "bytes": 44993,
+    "created_utc": "2026-12-10T17:06:44.188485Z"
+  },
+  "TR-30-rect-donor-contraction.zip": {
+    "parts": [
+      "archive/12-11/TR-30-rect-donor-contraction.zip"
+    ],
+    "sha256": "d53153fa9b999eba22d8307ae0fcb7d784728f6fe81361aec4c7ba77fe1e0bd9",
+    "bytes": 17468,
+    "created_utc": "2026-12-10T17:36:23.179815Z"
+  },
+  "TR-30-rect-r10-s3.zip": {
+    "parts": [
+      "archive/12-11/TR-30-rect-r10-s3.zip"
+    ],
+    "sha256": "297013aba55370444c4d90ef6e1c900ec121bb9a7cccf358c9c7c886aa095b8c",
+    "bytes": 19274,
+    "created_utc": "2026-12-10T17:37:13.312634Z"
+  },
+  "TR-30-rect-core-complexity.zip": {
+    "parts": [
+      "archive/12-11/TR-30-rect-core-complexity.zip"
+    ],
+    "sha256": "2b400523ec73ef784529d3da8ccc6be15d98f816c914d0899a90fab2c160ad8b",
+    "bytes": 25309,
+    "created_utc": "2026-12-10T18:06:59.196934Z"
+  },
+  "TR-30-rect-r10-all-thresholds.zip": {
+    "parts": [
+      "archive/12-11/TR-30-rect-r10-all-thresholds.zip"
+    ],
+    "sha256": "46ba54c109ec8c030c62da315de8ee9c8947370d58494b251c88577175e9555e",
+    "bytes": 60407,
+    "created_utc": "2026-12-10T18:08:26.380780Z"
+  },
+  "TR-30-rect-three-variable-axes.zip": {
+    "parts": [
+      "archive/12-11/TR-30-rect-three-variable-axes.zip"
+    ],
+    "sha256": "8874fcacde1f8176163db05af9fd05db7edaa9d7b33e4726b2f2dcd734c12742",
+    "bytes": 31957,
+    "created_utc": "2026-12-10T18:37:15.827334Z"
+  },
+  "TR-30-r5-three-axes-complete.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r5-three-axes-complete.zip"
+    ],
+    "sha256": "41a5c1aa5c4f9f92babc9ee9d84e36783d66145d1f2dc3a1150da16019ef0cff",
+    "bytes": 78136,
+    "created_utc": "2026-12-10T19:06:28.207887Z"
+  },
+  "TR-30-r6-three-axes-and-slice-rank.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r6-three-axes-and-slice-rank.zip"
+    ],
+    "sha256": "74115283508b34e956ce6174a3c91726adad0db7f36a05c3c56a51ca4f9bbd48",
+    "bytes": 79626,
+    "created_utc": "2026-12-10T19:35:54.052091Z"
+  },
+  "TR-30-r7-three-widened.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r7-three-widened.zip"
+    ],
+    "sha256": "6e531dd5761b478b5cd6d8496129e3aeb01794f5dce7a549522d37bd76d4e814",
+    "bytes": 19678,
+    "created_utc": "2026-12-10T19:36:56.690102Z"
+  },
+  "TR-30-r10-final-and-joint-slice-theorem.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r10-final-and-joint-slice-theorem.zip"
+    ],
+    "sha256": "df44388abc86ed6821e590fb643ff3620e56488c76e3569a377ac77adfab9805",
+    "bytes": 62373,
+    "created_utc": "2026-12-10T20:06:51.751656Z"
+  },
+  "TR-30-r8-three-widened.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r8-three-widened.zip"
+    ],
+    "sha256": "3d8c08999270abc83a2f8ab1779e9a0addebb1b6ce92cdd5e5c4b49bf9690e86",
+    "bytes": 20557,
+    "created_utc": "2026-12-10T20:34:43.179375Z"
+  },
+  "TR-30-r10-three-axis-joint.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r10-three-axis-joint.zip"
+    ],
+    "sha256": "d51e2f2a49d56c25556cb498fd291c6d1621bdfeb7975c0a7d3cca33a4658580",
+    "bytes": 23562,
+    "created_utc": "2026-12-10T20:36:03.181539Z"
+  },
+  "TR-30-r9-three-widened.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r9-three-widened.zip"
+    ],
+    "sha256": "c02ff735b0b9fa6d9abe023734ff68879a1be295b2bb4866ff545ef4c2cb517d",
+    "bytes": 22196,
+    "created_utc": "2026-12-10T20:37:43.489223Z"
+  },
+  "TR-30-r11-partial-and-dominant-lemma.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r11-partial-and-dominant-lemma.zip"
+    ],
+    "sha256": "d8d141808c2f39fac6542741479fc443cbc189a88336de976cbf631b466d3e02",
+    "bytes": 37115,
+    "created_utc": "2026-12-10T21:07:16.685800Z"
+  },
+  "TR-30-top12-residual-sign-lemma.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top12-residual-sign-lemma.zip"
+    ],
+    "sha256": "3f6adeffd74ee93f50870b6961bf3b24782a1ce167494894655445ca99bf5039",
+    "bytes": 25374,
+    "created_utc": "2026-12-10T21:38:23.052424Z"
+  },
+  "TR-30-top12-high-exception-lemma.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top12-high-exception-lemma.zip"
+    ],
+    "sha256": "a8693f43852288c949af003504f859858e6cc76368ba7d29de62ff98353e2d0a",
+    "bytes": 22382,
+    "created_utc": "2026-12-10T22:06:21.968158Z"
+  },
+  "TR-30-r11-rectangular-complete.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r11-rectangular-complete.zip"
+    ],
+    "sha256": "1fa86a353c73e3cbbbec497ea5721702cfda981cbcf386b468526e7d5a270fe9",
+    "bytes": 51989,
+    "created_utc": "2026-12-10T22:37:38.491437Z"
+  },
+  "TR-30-r12-1820-full.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r12-1820-full.zip"
+    ],
+    "sha256": "f45506435ded6c7ce8e13354449c3f78f884a303b26c6f9e81fdf14701716247",
+    "bytes": 20512,
+    "created_utc": "2026-12-10T22:38:32.476562Z"
+  },
+  "TR-30-r12-rectangular-complete.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r12-rectangular-complete.zip"
+    ],
+    "sha256": "d56e677fe84067b405a6a020bf2d817f975f296db7a61cedc0ab3a79c61a14ac",
+    "bytes": 55876,
+    "created_utc": "2026-12-10T23:08:12.499869Z"
+  },
+  "TR-30-r13-four-thresholds-refined-prefix.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r13-four-thresholds-refined-prefix.zip"
+    ],
+    "sha256": "cbdd7ddb7da90af6cab4676099def4954f54162d4691b07ea9156868dfab645f",
+    "bytes": 49233,
+    "created_utc": "2026-12-10T23:35:40.309303Z"
+  },
+  "TR-30-r13-all-thresholds-and-dominance-DP.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r13-all-thresholds-and-dominance-DP.zip"
+    ],
+    "sha256": "cd9717a39efe53b56def29bea1945b9db5cb5bd120e19896cceafbd64916c26a",
+    "bytes": 58193,
+    "created_utc": "2026-12-11T00:06:14.404052Z"
+  },
+  "TR-30-r13-clustered-weight-obstruction.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r13-clustered-weight-obstruction.zip"
+    ],
+    "sha256": "c18d4dc39319ced5ec55e1f4085032a7bbd8abb9d989c8066d6472733b880cfb",
+    "bytes": 28076,
+    "created_utc": "2026-12-11T00:36:08.558138Z"
+  },
+  "TR-30-r14-threshold-brackets-and-block-extensions.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r14-threshold-brackets-and-block-extensions.zip"
+    ],
+    "sha256": "47e82ad8a246018a3686d2342d8fdc120fc7b120ad8af9515a2d951007a2b385",
+    "bytes": 70079,
+    "created_utc": "2026-12-11T01:08:03.571519Z"
+  },
+  "TR-30-one-three-deletion-obstruction.zip": {
+    "parts": [
+      "archive/12-11/TR-30-one-three-deletion-obstruction.zip"
+    ],
+    "sha256": "32a133b3ba3f7127c0b40cfedb32fab5c43d1675803be841407387e58e4ee15a",
+    "bytes": 3222,
+    "created_utc": "2026-12-11T01:35:43.791932Z"
+  },
+  "TR-30-one-k-next-label-and-residual.zip": {
+    "parts": [
+      "archive/12-11/TR-30-one-k-next-label-and-residual.zip"
+    ],
+    "sha256": "a87bc90e9e44c60cc27c10be99b546273ba10a2da1493065b6ed28e422677375",
+    "bytes": 7280,
+    "created_utc": "2026-12-11T02:07:11.754428Z"
+  },
+  "TR-30-joint-ordinary-forks-and-mixed-ledger.zip": {
+    "parts": [
+      "archive/12-11/TR-30-joint-ordinary-forks-and-mixed-ledger.zip"
+    ],
+    "sha256": "ebc4b42156cf4fc2c8975d6f9f612dc2f65a9a12023cc08f5ecca5a5a8dc450a",
+    "bytes": 12150,
+    "created_utc": "2026-12-11T02:35:48.357979Z"
+  },
+  "TR-30-high-anchor-mixed-proof.zip": {
+    "parts": [
+      "archive/12-11/TR-30-high-anchor-mixed-proof.zip"
+    ],
+    "sha256": "2ced8c60c20fceddf045f5b8d22bd0fdd0eba41af76a6c6baea8abd9017d976a",
+    "bytes": 10420,
+    "created_utc": "2026-12-11T03:06:21.903029Z"
+  },
+  "TR-30-one-k-arbitrary-constant-gap.zip": {
+    "parts": [
+      "archive/12-11/TR-30-one-k-arbitrary-constant-gap.zip"
+    ],
+    "sha256": "d4d2b7788ea361dd6f4dccb41b1bcf3a41d5198dca49c670580954b5e0daee7e",
+    "bytes": 12963,
+    "created_utc": "2026-12-11T03:37:45.085675Z"
+  },
+  "TR-30-one-three-nested-reserve-pools.zip": {
+    "parts": [
+      "archive/12-11/TR-30-one-three-nested-reserve-pools.zip"
+    ],
+    "sha256": "945cf61af0d2e020acd438c646bb201d0e6baadb28c65ce33b4846681ceaf04b",
+    "bytes": 19454,
+    "created_utc": "2026-12-11T04:05:44.345418Z"
+  },
+  "TR-30-sharp-one-three-zero-or-one-negative.zip": {
+    "parts": [
+      "archive/12-11/TR-30-sharp-one-three-zero-or-one-negative.zip"
+    ],
+    "sha256": "608ee6e61dbf0bb27d4eb247d30e95bc51fbbdc990e8fef10d6c5b1d7780b7ae",
+    "bytes": 21760,
+    "created_utc": "2026-12-11T04:35:42.534449Z"
+  },
+  "TR-30-all-negative-short-gains.zip": {
+    "parts": [
+      "archive/12-11/TR-30-all-negative-short-gains.zip"
+    ],
+    "sha256": "bae706f59483f69e3507faf82f09d20af6d370f3fbc3532c5a1a859784ca581f",
+    "bytes": 21042,
+    "created_utc": "2026-12-11T05:05:20.446085Z"
+  },
+  "TR-30-sharp-one-three-and-r14-thresholds.zip": {
+    "parts": [
+      "archive/12-11/TR-30-sharp-one-three-and-r14-thresholds.zip"
+    ],
+    "sha256": "59ac63754d1cf3f321afc718a6d3b125fc6d981260c832be9e7538b32f55e0cf",
+    "bytes": 72497,
+    "created_utc": "2026-12-11T05:38:24.457624Z"
+  },
+  "TR-30-one-shared-top22.zip": {
+    "parts": [
+      "archive/12-11/TR-30-one-shared-top22.zip"
+    ],
+    "sha256": "4c7e419fc4cda7bfdbed7444dddd57372d53a4214e72ba11fffc49e57d89e85a",
+    "bytes": 21573,
+    "created_utc": "2026-12-11T06:05:55.511189Z"
+  },
+  "TR-30-disjoint-top22-short-reduction.zip": {
+    "parts": [
+      "archive/12-11/TR-30-disjoint-top22-short-reduction.zip"
+    ],
+    "sha256": "49d4e24617272907a3a05779d62f78928b2cfc0be4441428a7e1a95c6303b12e",
+    "bytes": 18139,
+    "created_utc": "2026-12-11T06:07:43.645947Z"
+  },
+  "TR-30-disjoint-top22-extended-anchors.zip": {
+    "parts": [
+      "archive/12-11/TR-30-disjoint-top22-extended-anchors.zip"
+    ],
+    "sha256": "14fd9e960cd8b722913aa098a8d2b88eda51bf25e0463bbfa819d2e7d8fcdd71",
+    "bytes": 15264,
+    "created_utc": "2026-12-11T06:36:24.837411Z"
+  },
+  "TR-30-top22-reserve-localization.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-reserve-localization.zip"
+    ],
+    "sha256": "b0070895391a1866818c8da7a796f0167b1c872f680ca9602ad52aa33fbbb179",
+    "bytes": 9956,
+    "created_utc": "2026-12-11T06:37:35.801635Z"
+  },
+  "TR-30-top22-universal-high-debit.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-universal-high-debit.zip"
+    ],
+    "sha256": "1983c5ef213cec2e0a9b4e32a01b267a0b0ec5e6072bf44849f4717d2ee09e04",
+    "bytes": 9239,
+    "created_utc": "2026-12-11T07:05:25.271537Z"
+  },
+  "TR-30-top22-two-colors-same-source.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-two-colors-same-source.zip"
+    ],
+    "sha256": "f5e54372dafbef04166411c5af784194a589f6869edb6524dda7ec8600c5d921",
+    "bytes": 10443,
+    "created_utc": "2026-12-11T07:37:07.758905Z"
+  },
+  "TR-30-top22-two-colors-same-source-final.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-two-colors-same-source-final.zip"
+    ],
+    "sha256": "0c3c4c4a03458314646c026ce2e3812e97f5c6f0e85e1c021fdc3d5b273084b4",
+    "bytes": 10680,
+    "created_utc": "2026-12-11T07:37:17.921451Z"
+  },
+  "TR-30-top22-same-source-complete.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-same-source-complete.zip"
+    ],
+    "sha256": "626af80d61d5ab6999165f9b99c9f930832884e9cc8a95ff9365f36bf74f842b",
+    "bytes": 19563,
+    "created_utc": "2026-12-11T08:06:26.540011Z"
+  },
+  "TR-30-top22-two-sources-opposite-credit.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-two-sources-opposite-credit.zip"
+    ],
+    "sha256": "ced60e4df1603242a19107c447ee3a42b7904e89b67452a07f25ac8fa6607d32",
+    "bytes": 11178,
+    "created_utc": "2026-12-11T08:07:58.523603Z"
+  },
+  "TR-30-top22-exact-two-directions.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-exact-two-directions.zip"
+    ],
+    "sha256": "403aec23bb35ef951837a917989f429b5b8e02099a554e44819085ad4278c38e",
+    "bytes": 21362,
+    "created_utc": "2026-12-11T08:35:40.861088Z"
+  },
+  "TR-30-top22-three-distinct-sources.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-three-distinct-sources.zip"
+    ],
+    "sha256": "ae49c157ef23d87f525390049236850fdb87e28b0c020272d0fd916cc7d688dd",
+    "bytes": 13317,
+    "created_utc": "2026-12-11T08:37:12.928081Z"
+  },
+  "TR-30-top22-three-directions-collision.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-three-directions-collision.zip"
+    ],
+    "sha256": "9e106b1e338e8feb1cff95f9f961b1c8b1190067083bf6aff4386c0c74e3bc0f",
+    "bytes": 16863,
+    "created_utc": "2026-12-11T09:06:24.049471Z"
+  },
+  "TR-30-r13-width-envelope-and-penalty-location.zip": {
+    "parts": [
+      "archive/12-11/TR-30-r13-width-envelope-and-penalty-location.zip"
+    ],
+    "sha256": "68e673d3edcfaae2d6a6078ab3fb69b47eeb495cd7e3acc8fb466b8d6a357cab",
+    "bytes": 10700,
+    "created_utc": "2026-12-11T09:36:19.858792Z"
+  },
+  "TR-30-top22-grouped-root-and-joint-query.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-grouped-root-and-joint-query.zip"
+    ],
+    "sha256": "f7e53a4a41b8c88140f84f4bd2b1b2d31ca68ee81c74080975909a6afd4f77b6",
+    "bytes": 15582,
+    "created_utc": "2026-12-11T10:06:33.963943Z"
+  },
+  "TR-30-top22-grouped-all-axes.zip": {
+    "parts": [
+      "archive/12-11/TR-30-top22-grouped-all-axes.zip"
+    ],
+    "sha256": "c96fa1acec06e5703aaadf644031440c6c1b64e3edb6bf753c15c997c86511fe",
+    "bytes": 7703,
+    "created_utc": "2026-12-11T10:07:33.716906Z"
+  },
+  "TR-30-joint-outside-Hall.zip": {
+    "parts": [
+      "archive/12-11/TR-30-joint-outside-Hall.zip"
+    ],
+    "sha256": "75712e1a3b859473d16ddb35a344bc2b7edf16df486de51f203ff14c9a1c25f0",
+    "bytes": 8128,
+    "created_utc": "2026-12-11T10:36:59.773408Z"
+  },
+  "TR-30-paired-Hall-closure.zip": {
+    "parts": [
+      "archive/12-11/TR-30-paired-Hall-closure.zip"
+    ],
+    "sha256": "c96f05fc97899e5f95c4412b036fd1da31ea6fd170073bf13c05d18115ac0bc8",
+    "bytes": 7156,
+    "created_utc": "2026-12-11T11:06:51.149583Z"
+  },
+  "TR-30-prefix-Hall-compression.zip": {
+    "parts": [
+      "archive/12-11/TR-30-prefix-Hall-compression.zip"
+    ],
+    "sha256": "ca4039d2d842c08da4a4f16d02d0cb2ef087ee134ea458b6ab7d2b00b8268c63",
+    "bytes": 8688,
+    "created_utc": "2026-12-11T11:34:17.614521Z"
+  },
+  "TR-30-sign-chamber-descent.zip": {
+    "parts": [
+      "archive/12-11/TR-30-sign-chamber-descent.zip"
+    ],
+    "sha256": "a32db5192e790cfba96da8ecf7560ec74f456c6928a645752d1ed3101507ac6d",
+    "bytes": 9009,
+    "created_utc": "2026-12-11T12:07:21.061230Z"
+  },
+  "TR-30-cycle-robust-Hall.zip": {
+    "parts": [
+      "archive/12-11/TR-30-cycle-robust-Hall.zip"
+    ],
+    "sha256": "7790437da6b81a2e1efe3675e22c479609db6b3c216026a7aff8090a12759210",
+    "bytes": 8575,
+    "created_utc": "2026-12-11T12:34:30.736434Z"
+  },
+  "TR-30-two-fiber-order-certificate.zip": {
+    "parts": [
+      "archive/12-11/TR-30-two-fiber-order-certificate.zip"
+    ],
+    "sha256": "f80150fb9b0892539b5ba6eb3efe42860fbcd7a3023b878ad7223298c5aa7e91",
+    "bytes": 8796,
+    "created_utc": "2026-12-11T13:06:30.683876Z"
+  },
+  "TR-30-fiber-order-families.zip": {
+    "parts": [
+      "archive/12-11/TR-30-fiber-order-families.zip"
+    ],
+    "sha256": "a15a506efdef73e7c895436944e5035bea29b50994761b82a93d1c2340e4cf06",
+    "bytes": 7010,
+    "created_utc": "2026-12-11T13:37:07.329754Z"
+  },
+  "TR-30-three-label-order-sieve.zip": {
+    "parts": [
+      "archive/12-11/TR-30-three-label-order-sieve.zip"
+    ],
+    "sha256": "ec8123503d0740661cc7402e9279842c47022d3b3774f360503ee8c36dc46961",
+    "bytes": 8596,
+    "created_utc": "2026-12-11T14:06:09.696770Z"
+  },
+  "TR-30-four-label-coupling.zip": {
+    "parts": [
+      "archive/12-11/TR-30-four-label-coupling.zip"
+    ],
+    "sha256": "cf059f2ae9c2c12fb1d10d3f8d1be01ad6046e79c1ba7bf072a29ee8a283d6a7",
+    "bytes": 13294,
+    "created_utc": "2026-12-11T14:37:36.481569Z"
+  },
+  "TR-30-tagged-quartet-cut-sieve.zip": {
+    "parts": [
+      "archive/12-11/TR-30-tagged-quartet-cut-sieve.zip"
+    ],
+    "sha256": "e37f827acd367b80d5ffae97ae1622933594fadb4867ef58cd81101bd2d8caf6",
+    "bytes": 19085,
+    "created_utc": "2026-12-11T15:05:15.580948Z"
+  },
+  "TR-30-full-quartet-and-geometric-orders.zip": {
+    "parts": [
+      "archive/12-11/TR-30-full-quartet-and-geometric-orders.zip"
+    ],
+    "sha256": "6e73fb1ccdb7a25714e6adb07a548bc7f1df608d4430567f1412eee702d0246f",
+    "bytes": 62213,
+    "created_utc": "2026-12-11T15:37:04.767039Z"
+  },
+  "TR-30-disjoint-deletion-marginals.zip": {
+    "parts": [
+      "archive/12-12/TR-30-disjoint-deletion-marginals.zip"
+    ],
+    "sha256": "45c38427d902b76def9403299c5ee841f210d3f937456756a0e2c8196399cc90",
+    "bytes": 80927,
+    "created_utc": "2026-12-11T16:05:19.669042Z"
+  },
+  "TR-30-seven-pair-compensation.zip": {
+    "parts": [
+      "archive/12-12/TR-30-seven-pair-compensation.zip"
+    ],
+    "sha256": "815eece3f450763a9952ee3692dd7bfdb7f44e374bc775ecf1aeeb777c9c6fcd",
+    "bytes": 86464,
+    "created_utc": "2026-12-11T16:37:07.489903Z"
+  },
+  "TR-30-positive-pair-threshold.zip": {
+    "parts": [
+      "archive/12-12/TR-30-positive-pair-threshold.zip"
+    ],
+    "sha256": "da49c3fae66e9bf5ccc01cc3a38fd08ba23c861baef33e1e923c7f862662bece",
+    "bytes": 52456,
+    "created_utc": "2026-12-11T17:08:03.241273Z"
+  },
+  "TR-30-positive-edge-cloning.zip": {
+    "parts": [
+      "archive/12-12/TR-30-positive-edge-cloning.zip"
+    ],
+    "sha256": "a9c5f7658fd5da8df784d6359fd4a4e20a7fbaf8d9b77e08433c70a6d7c3e4dd",
+    "bytes": 4405,
+    "created_utc": "2026-12-11T17:39:17.891963Z"
+  },
+  "TR-30-high-pair-budget.zip": {
+    "parts": [
+      "archive/12-12/TR-30-high-pair-budget.zip"
+    ],
+    "sha256": "8ebb2d3f2c6bc701ff18ff7a5b4e4c7b205b9e457845f1232fcbd3a0158f2cdd",
+    "bytes": 478507,
+    "created_utc": "2026-12-11T17:42:43.464359Z"
+  },
+  "TR-30-high-wedge-budget.zip": {
+    "parts": [
+      "archive/12-12/TR-30-high-wedge-budget.zip"
+    ],
+    "sha256": "096c60a45a2c3324a914e34ee44d13e6f77d81e86b667715282b270b549416ba",
+    "bytes": 1057551,
+    "created_utc": "2026-12-11T17:50:34.140361Z"
+  },
+  "TR-30-heavy-cross-joint-budget.zip": {
+    "parts": [
+      "archive/12-12/TR-30-heavy-cross-joint-budget.zip"
+    ],
+    "sha256": "2c0f5b2ff7c80f0eb2ac4e30dc1a49b4e75772eb897f63058c33e357baac00b3",
+    "bytes": 1215177,
+    "created_utc": "2026-12-11T18:13:57.258839Z"
+  },
+  "TR-30-all-high-edge-budget.zip": {
+    "parts": [
+      "archive/12-12/TR-30-all-high-edge-budget.zip"
+    ],
+    "sha256": "e909610e4086bd8ac75a13e990f0b1f260a6ee6b07c7fd803728142cbb2c3a6f",
+    "bytes": 1281570,
+    "created_utc": "2026-12-11T18:24:48.658938Z"
+  },
+  "TR-30-four-six-double-budget.zip": {
+    "parts": [
+      "archive/12-12/TR-30-four-six-double-budget.zip"
+    ],
+    "sha256": "2cc076c7fbacb876bd3383004175903c32196c254d24486d23402d740b83c741",
+    "bytes": 1330820,
+    "created_utc": "2026-12-11T18:28:43.969491Z"
+  },
+  "TR-30-high-four-six-joint.zip": {
+    "parts": [
+      "archive/12-12/TR-30-high-four-six-joint.zip"
+    ],
+    "sha256": "a73209442481b258cc25bb6aa8ff4122bae48cc34ceb0a7e4899c611ab6412b9",
+    "bytes": 1393443,
+    "created_utc": "2026-12-11T18:36:40.551831Z"
+  },
+  "TR-30-four-high-unit-budget.zip": {
+    "parts": [
+      "archive/12-12/TR-30-four-high-unit-budget.zip"
+    ],
+    "sha256": "8451ed10c4157aae0b8991fce04abd41371fcacf92412476568c1ff846ad3229",
+    "bytes": 2187859,
+    "created_utc": "2026-12-11T18:49:16.417137Z"
+  },
+  "TR-30-all-high-four-weighted-joint.zip": {
+    "parts": [
+      "archive/12-12/TR-30-all-high-four-weighted-joint.zip"
+    ],
+    "sha256": "10f18a73d568c395198b629cdeb6e7eca6519d7165d98f9a8a785fa7dcb4151d",
+    "bytes": 2374336,
+    "created_utc": "2026-12-11T18:55:39.628288Z"
+  },
+  "TR-30-four-five-six-doubles.zip": {
+    "parts": [
+      "archive/12-12/TR-30-four-five-six-doubles.zip"
+    ],
+    "sha256": "d11698e60bc35710bdcc73dcfc81edaa28a2c9f94bcfc8c00822ae6f2175bde5",
+    "bytes": 2659786,
+    "created_utc": "2026-12-11T19:00:52.243418Z"
+  },
+  "TR-30-all-thick-four-five-six.zip": {
+    "parts": [
+      "archive/12-12/TR-30-all-thick-four-five-six.zip"
+    ],
+    "sha256": "566cec1ff7504bbdd08f12ee726d26155784602def79ed4dbe5f3cbfc84b672c",
+    "bytes": 2704983,
+    "created_utc": "2026-12-11T19:11:04.281204Z"
+  },
+  "TR-30-thick-plus-four-units.zip": {
+    "parts": [
+      "archive/12-12/TR-30-thick-plus-four-units.zip"
+    ],
+    "sha256": "1b8a82973f68beef981fd19def4141cb7f3cc95bed3ad3a834ca32851f22d52e",
+    "bytes": 2739347,
+    "created_utc": "2026-12-11T19:14:12.971005Z"
+  },
+  "TR-30-unit-four-five-global.zip": {
+    "parts": [
+      "archive/12-12/TR-30-unit-four-five-global.zip"
+    ],
+    "sha256": "76cea81f82946794d40cf44880c3b3e5a1b6ef2ce82b1e81231e8d07d5fadef6",
+    "bytes": 4753370,
+    "created_utc": "2026-12-11T19:24:05.226279Z"
+  },
+  "TR-30-all-four-plus-doubles.zip": {
+    "parts": [
+      "archive/12-12/TR-30-all-four-plus-doubles.zip"
+    ],
+    "sha256": "6ad3e88d36c39bbd97f7ba9d665b69b1908e1b21008bd3a1acd1c02d0df927e9",
+    "bytes": 3204313,
+    "created_utc": "2026-12-11T19:25:54.859108Z"
+  },
+  "TR-30-thick-plus-five-cross-partial.zip": {
+    "parts": [
+      "archive/12-12/TR-30-thick-plus-five-cross-partial.zip"
+    ],
+    "sha256": "44044d5ce5a7835ddaa86f00d4f803e8141adf7366d6d7fa5abb6d0c76b7a636",
+    "bytes": 4835052,
+    "created_utc": "2026-12-11T19:35:00.867345Z"
+  },
+  "TR-30-top22-margin-three-order-cap.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-margin-three-order-cap.zip"
+    ],
+    "sha256": "07b151d57b3fe78dd42cb746778fc250fbe1a39001f5d4cc41376a117e57a8fa",
+    "bytes": 16721,
+    "created_utc": "2026-12-11T19:38:12.429589Z"
+  },
+  "TR-30-top22-two-axis-obstructions.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-two-axis-obstructions.zip"
+    ],
+    "sha256": "33071e6b5eb5a33e945f754d31d8d3fedc8f612bcb2393a9cd65736ae76024d9",
+    "bytes": 3474,
+    "created_utc": "2026-12-11T19:40:15.421749Z"
+  },
+  "TR-30-top22-dual-heavy-peeling.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-dual-heavy-peeling.zip"
+    ],
+    "sha256": "be2562384fde80c92809c504886f791c39a29a1d45b3a12ae4491d56b9945bcb",
+    "bytes": 673458,
+    "created_utc": "2026-12-11T19:43:15.058160Z"
+  },
+  "TR-30-top22-three-source-peeling.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-three-source-peeling.zip"
+    ],
+    "sha256": "24873c2801afcc8bb7e680dc663c96df456b4e49a9da5a8d2c3fd43b36c5541c",
+    "bytes": 677774,
+    "created_utc": "2026-12-11T19:46:44.603009Z"
+  },
+  "TR-30-all-unit-edges-at-least-four.zip": {
+    "parts": [
+      "archive/12-12/TR-30-all-unit-edges-at-least-four.zip"
+    ],
+    "sha256": "61f5b12868d8e13699a8024feb625d9024693e70966141032c77f329d586d775",
+    "bytes": 8762833,
+    "created_utc": "2026-12-11T19:48:59.390415Z"
+  },
+  "TR-30-top22-five-six-into-three.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-five-six-into-three.zip"
+    ],
+    "sha256": "48e68c2cecaed1a51d416865db4534e963353ca123b41471a87ba87e8fb36d0a",
+    "bytes": 824214,
+    "created_utc": "2026-12-11T19:51:31.464715Z"
+  },
+  "TR-30-top22-three-residual-type-graph.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-three-residual-type-graph.zip"
+    ],
+    "sha256": "cbc35a294116e912bdbeceb0a73878e19fd1b50a223b7413eedcd99cf6a1c4d5",
+    "bytes": 687267,
+    "created_utc": "2026-12-11T19:54:00.166369Z"
+  },
+  "TR-30-top22-four-five-six-into-three.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-four-five-six-into-three.zip"
+    ],
+    "sha256": "81dba38d4ace0e229cf5e1daf0c7cae733bb73549986cea5377db3b726e9f184",
+    "bytes": 1064183,
+    "created_utc": "2026-12-11T19:54:07.271840Z"
+  },
+  "TR-30-top22-all-inbound-thick-three.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-all-inbound-thick-three.zip"
+    ],
+    "sha256": "fd365cbff801e861d01e052c242b191570e6696ff092771a8117f3b7b906bcec",
+    "bytes": 1079976,
+    "created_utc": "2026-12-11T20:09:11.698718Z"
+  },
+  "TR-30-top22-mixed-three-high-thick.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-mixed-three-high-thick.zip"
+    ],
+    "sha256": "333cb402774691fb501232aa152d4456d1b82a5c65942d8d052013e0bbb9eefc",
+    "bytes": 1301396,
+    "created_utc": "2026-12-11T20:15:36.283183Z"
+  },
+  "TR-30-top22-mixed-three-up-to-six.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-mixed-three-up-to-six.zip"
+    ],
+    "sha256": "fe8302dacfddc1a1dd10d88f024cec610f91b9072d6a7532aaa28f354c7daed1",
+    "bytes": 1306580,
+    "created_utc": "2026-12-11T20:19:12.598653Z"
+  },
+  "TR-30-top22-mixed-three-and-seven-reserve.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-mixed-three-and-seven-reserve.zip"
+    ],
+    "sha256": "1b8cf3c34dcb1910eabea18fd5405dc516547ddf87c1bb4ff01bad6b4ed1bf5d",
+    "bytes": 1315570,
+    "created_utc": "2026-12-11T20:23:58.093173Z"
+  },
+  "TR-30-top22-two-tight-paths.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-two-tight-paths.zip"
+    ],
+    "sha256": "4aa2da3437fbb51d3b9f6a0a65e9d6b3be65bb12aa1c3c73590dc3aefb253ca4",
+    "bytes": 1383911,
+    "created_utc": "2026-12-11T20:26:19.998027Z"
+  },
+  "TR-30-top22-mixed-three-all-high.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-mixed-three-all-high.zip"
+    ],
+    "sha256": "80d1848c4ae1d18af864d7e3a4fc1b419e4e63b22f6f870d9f89c972442371c4",
+    "bytes": 1321329,
+    "created_utc": "2026-12-11T20:29:49.238940Z"
+  },
+  "TR-30-top22-three-units-six-seven.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-three-units-six-seven.zip"
+    ],
+    "sha256": "1e8103e2b4b73d9565b1c0e263c4bd51df759205cce6da06a827f54221ac9e95",
+    "bytes": 2495547,
+    "created_utc": "2026-12-11T20:37:07.499570Z"
+  },
+  "TR-30-top22-all-three-high-thick-reserve.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-all-three-high-thick-reserve.zip"
+    ],
+    "sha256": "e7ac34c4715eda03b121f0e151addca617fddd8477a6777698a89eece490edd3",
+    "bytes": 1330211,
+    "created_utc": "2026-12-11T20:41:50.601217Z"
+  },
+  "TR-30-top22-all-thick-incident-three.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-all-thick-incident-three.zip"
+    ],
+    "sha256": "977c6f58d0d01ec6c6c6c4319dd9fe0970ecf4dd1c82a34686a4fe8c59cc7945",
+    "bytes": 1333051,
+    "created_utc": "2026-12-11T20:43:14.238386Z"
+  },
+  "TR-30-top22-inbound-no-high-local.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-inbound-no-high-local.zip"
+    ],
+    "sha256": "2c33435ddab6801e9cf286ee62aeadf93a1490bb8550d3429468360ae1b26b6d",
+    "bytes": 1336085,
+    "created_utc": "2026-12-11T20:47:03.689330Z"
+  },
+  "TR-30-top22-all-thick-triangle-and-peel.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-all-thick-triangle-and-peel.zip"
+    ],
+    "sha256": "b0903be980978a885d0273461376dfbf2e33e3d699f81197e000df2c57050db4",
+    "bytes": 2182085,
+    "created_utc": "2026-12-11T20:54:52.550390Z"
+  },
+  "TR-30-top22-all-units-incident-three.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-all-units-incident-three.zip"
+    ],
+    "sha256": "50773a6aed0f28e7005e810f104552090590c899460650e9f7aba5c0c5480364",
+    "bytes": 8546512,
+    "created_utc": "2026-12-11T20:57:47.711244Z"
+  },
+  "TR-30-top22-thick-high-and-inbound-sinks.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-thick-high-and-inbound-sinks.zip"
+    ],
+    "sha256": "25e8d10f0465ea97545d8d3d685239c3599455dee4167a90886f5430fac8de1e",
+    "bytes": 2645939,
+    "created_utc": "2026-12-11T20:58:09.458489Z"
+  },
+  "TR-30-top22-r13-reduced-frontier.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-r13-reduced-frontier.zip"
+    ],
+    "sha256": "db96dacb5faf733635ad0f5508ce466182a47f02cda567951a228694216f8d6f",
+    "bytes": 2651038,
+    "created_utc": "2026-12-11T21:00:24.342824Z"
+  },
+  "TR-30-top22-low-source-all-colors.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-low-source-all-colors.zip"
+    ],
+    "sha256": "a4ef40df5d2dbd2cc01811e3cbc90fde8d0293abd098a781c80019766b55bb4f",
+    "bytes": 16504,
+    "created_utc": "2026-12-11T21:08:06.900367Z"
+  },
+  "TR-30-top22-margin-two-chain.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-margin-two-chain.zip"
+    ],
+    "sha256": "0aeb2b04a15a8a8b4d3a4cf14350698d97bae2b933eb66b8bff2b07d3a9070f6",
+    "bytes": 2282780,
+    "created_utc": "2026-12-11T21:14:39.980297Z"
+  },
+  "TR-30-top22-double-high-rectangle.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-double-high-rectangle.zip"
+    ],
+    "sha256": "50a1131167279154de3e0112205cc900747438e053c52e82544931f854cad328",
+    "bytes": 474243,
+    "created_utc": "2026-12-11T21:16:57.838654Z"
+  },
+  "TR-30-top22-all-centers-fixed-target.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-all-centers-fixed-target.zip"
+    ],
+    "sha256": "74574599f052f88be5dce2b00ce1efdaf70a92c8062c7be9498aa332bd163d13",
+    "bytes": 2287838,
+    "created_utc": "2026-12-11T21:38:16.703041Z"
+  },
+  "TR-30-top22-multi-target-hall.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-multi-target-hall.zip"
+    ],
+    "sha256": "e188ddb9b68ad9038e021d5f3e66fb0c6beb30403811fd5584597deecd38637b",
+    "bytes": 1230735,
+    "created_utc": "2026-12-11T21:39:36.903404Z"
+  },
+  "TR-30-top22-role-overlap-transport.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-role-overlap-transport.zip"
+    ],
+    "sha256": "7bbabddbe687dd0fb938c628a94a6b8e2a05cf041c62c2a877a98a90e15a2e21",
+    "bytes": 237001,
+    "created_utc": "2026-12-11T21:40:59.882245Z"
+  },
+  "TR-30-top22-all-two-thick-r13.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-all-two-thick-r13.zip"
+    ],
+    "sha256": "f895098722f6728b61d1f69e6890b86d72204ef568bccac584cbf0745e712b6f",
+    "bytes": 3534848,
+    "created_utc": "2026-12-11T21:45:18.117046Z"
+  },
+  "TR-30-top22-all-small-thick-r13.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-all-small-thick-r13.zip"
+    ],
+    "sha256": "4fdc2d3c8a78d4c2af390cb99a5aad3739f6899dd801519ce53a84b1cd2302b4",
+    "bytes": 3393323,
+    "created_utc": "2026-12-11T21:47:25.302508Z"
+  },
+  "TR-30-top22-all-small-positive-r13.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-all-small-positive-r13.zip"
+    ],
+    "sha256": "ce2095dcc58e67233f63575fd0504c8ca29687441671db8acf5dc0c15b7f3eb0",
+    "bytes": 2157829,
+    "created_utc": "2026-12-11T21:51:38.282567Z"
+  },
+  "TR-30-top22-small-anchor-cross.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-small-anchor-cross.zip"
+    ],
+    "sha256": "e8dc0338482797182447db8b0a1e876f688ac5198b6dfbecfad297cb07c3e122",
+    "bytes": 2057,
+    "created_utc": "2026-12-11T21:51:40.027270Z"
+  },
+  "TR-30-top22-all-low-anchor-cross.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-all-low-anchor-cross.zip"
+    ],
+    "sha256": "25977d7482b4ec196b307deb7343e107cce252c205f8fbe6d57030aaffef4875",
+    "bytes": 1876,
+    "created_utc": "2026-12-11T21:53:11.792448Z"
+  },
+  "TR-30-top22-cross-strata-thick.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-cross-strata-thick.zip"
+    ],
+    "sha256": "11bac56c0ec360ef1c2331c70a4312503fe7913efce9bc323bd358e1dd7a5745",
+    "bytes": 951860,
+    "created_utc": "2026-12-11T21:56:20.990578Z"
+  },
+  "TR-30-top22-source-fork-residual.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-source-fork-residual.zip"
+    ],
+    "sha256": "33f23d521008e7f7091c66108552d6821f53d6a200e4d21ac1d1f7af5c7b6ba7",
+    "bytes": 7297,
+    "created_utc": "2026-12-11T22:04:47.696163Z"
+  },
+  "TR-30-top22-strict-three-joined.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-strict-three-joined.zip"
+    ],
+    "sha256": "0860cdc7052f58186c9211162b0d3b303dbe701c60ae8e8861152e33eeb1e891",
+    "bytes": 1268579,
+    "created_utc": "2026-12-11T22:08:28.198571Z"
+  },
+  "TR-30-top22-free-out-three.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-free-out-three.zip"
+    ],
+    "sha256": "5a9d29029652520182150808f7a5ab199a864d05ac6f6840037cb1a1ba40e006",
+    "bytes": 7096,
+    "created_utc": "2026-12-11T22:09:41.013144Z"
+  },
+  "TR-30-top22-at-most-five-sevens.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-at-most-five-sevens.zip"
+    ],
+    "sha256": "408c15a673950176e253a326048b11057ace113de4667c4b3d330543929c8014",
+    "bytes": 5302289,
+    "created_utc": "2026-12-11T22:16:35.009498Z"
+  },
+  "TR-30-top22-five-sevens-three-anchor-types.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-five-sevens-three-anchor-types.zip"
+    ],
+    "sha256": "fc22bdf4fe295e2a7f20ba87cbe53ef7f510992b2e44636d44ab9ac4604c5a12",
+    "bytes": 7860,
+    "created_utc": "2026-12-11T22:20:10.352608Z"
+  },
+  "TR-30-top22-free-three-unit-reserve.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-free-three-unit-reserve.zip"
+    ],
+    "sha256": "93b4095d5345e499b99c83ea482b47be6e69e89a65be4de07b7344eae35bd70d",
+    "bytes": 2108830,
+    "created_utc": "2026-12-11T22:20:11.731741Z"
+  },
+  "TR-30-top22-free-three-unit-all-B.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-free-three-unit-all-B.zip"
+    ],
+    "sha256": "e1f81901c78ee2a0b25cfbb6333740d9be0ffd1d71af16d09d92af22fc142832",
+    "bytes": 8538,
+    "created_utc": "2026-12-11T22:21:38.856087Z"
+  },
+  "TR-30-top22-five-seven-zero-A.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-five-seven-zero-A.zip"
+    ],
+    "sha256": "3f9e59a886e35a9360e36247961b11dd09ce06f231a57b8c72e6002496ee0ac0",
+    "bytes": 245844,
+    "created_utc": "2026-12-11T22:24:19.529524Z"
+  },
+  "TR-30-top22-four-residual-no-anchors.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-four-residual-no-anchors.zip"
+    ],
+    "sha256": "3735884f00f1b8114f8066ec20682498c333f2d492d2370a2e465b01a65e0456",
+    "bytes": 1625080,
+    "created_utc": "2026-12-11T22:26:52.980886Z"
+  },
+  "TR-30-top22-four-residual-all-anchors.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-four-residual-all-anchors.zip"
+    ],
+    "sha256": "6f990644633cb40e8346828e49d72b15dfe58365f0665b117c854380ae9e029d",
+    "bytes": 1557077,
+    "created_utc": "2026-12-11T22:36:53.331519Z"
+  },
+  "TR-30-top22-four-five-joint-one-refund.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-four-five-joint-one-refund.zip"
+    ],
+    "sha256": "809ac511f29ddb8f1c85ad68da040d6c266bb7b6c2b5f1e17c8b47bf693eca28",
+    "bytes": 2869168,
+    "created_utc": "2026-12-11T22:39:34.426895Z"
+  },
+  "TR-30-top22-four-five-seven-joint-refund.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-four-five-seven-joint-refund.zip"
+    ],
+    "sha256": "d4b4d1f5797f62a1b65135d9d6174ff2d2cdc96e4c5aeef5a119604003c21ece",
+    "bytes": 2971358,
+    "created_utc": "2026-12-11T22:42:02.945110Z"
+  },
+  "TR-30-top22-split-cohort-all-refund.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-split-cohort-all-refund.zip"
+    ],
+    "sha256": "428cf76865770638f08ad34e435e7c0cb009cc16eeed5b96c37a2b78d1bf61f5",
+    "bytes": 1895763,
+    "created_utc": "2026-12-11T22:44:50.189439Z"
+  },
+  "TR-30-top22-at-most-five-active-high.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-at-most-five-active-high.zip"
+    ],
+    "sha256": "07c29d52ae3fa0f5be61fbfdfc6f97bc9f53a2b268db699ef192086a49dc446e",
+    "bytes": 978937,
+    "created_utc": "2026-12-11T22:50:23.751505Z"
+  },
+  "TR-30-top22-terminal-recovery.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-terminal-recovery.zip"
+    ],
+    "sha256": "f11df77301003b1d31230e205e3fbdf48b4716ad3bce7a1e006e578b485a9bc5",
+    "bytes": 1657338,
+    "created_utc": "2026-12-11T23:06:58.637624Z"
+  },
+  "TR-30-top22-negative-pair-returns.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-negative-pair-returns.zip"
+    ],
+    "sha256": "413bd45a7a87194e95ef7c26bd94bb644a10bd287c2a2487b423f8e48a77b97e",
+    "bytes": 4983516,
+    "created_utc": "2026-12-11T23:09:38.854629Z"
+  },
+  "TR-30-top22-thick-two-step-negative.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-thick-two-step-negative.zip"
+    ],
+    "sha256": "a5f019162bf7f135862b2119c30194b9f616c6d3c503eaa88d36a29429632ada",
+    "bytes": 3467361,
+    "created_utc": "2026-12-11T23:12:45.873487Z"
+  },
+  "TR-30-top22-high-sources-one-residual.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-high-sources-one-residual.zip"
+    ],
+    "sha256": "43addf5857b2749ff4845d24146c32d66c9b56498a8409dce82f059f422810ae",
+    "bytes": 3633,
+    "created_utc": "2026-12-11T23:14:30.409847Z"
+  },
+  "TR-30-top22-one-residual-cap-ledger.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-one-residual-cap-ledger.zip"
+    ],
+    "sha256": "7ad02dead93d28cb87e12d4983e23bbbe15d34794ffd2704512082285415b776",
+    "bytes": 3391829,
+    "created_utc": "2026-12-11T23:16:41.171099Z"
+  },
+  "TR-30-top22-crosspair-cap.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-crosspair-cap.zip"
+    ],
+    "sha256": "d46a079adabfdbea42f57a3790fb92c0330eab9f18d46d6e7485e18a69675aee",
+    "bytes": 16502993,
+    "created_utc": "2026-12-11T23:22:41.736378Z"
+  },
+  "TR-30-top22-sink-forest-repayment.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-sink-forest-repayment.zip"
+    ],
+    "sha256": "7f374598fd62769c48a6ea0f02bfd3dd2a33e1475327dcc1992b4d928cbb6d20",
+    "bytes": 1849,
+    "created_utc": "2026-12-11T23:22:42.380964Z"
+  },
+  "TR-30-top22-finite-sign-cell-encoding.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-finite-sign-cell-encoding.zip"
+    ],
+    "sha256": "fbf301d2f2ed5b01e84797c63e28c91a77ea5df82ef15a948416691995cb6720",
+    "bytes": 8973,
+    "created_utc": "2026-12-11T23:24:37.236564Z"
+  },
+  "TR-30-top22-five-units-and-relays.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-five-units-and-relays.zip"
+    ],
+    "sha256": "8216f6c1b1770cf6e2c0115fd121e0b999a280e926583548af42af0a13f9b962",
+    "bytes": 9749871,
+    "created_utc": "2026-12-11T23:39:32.186088Z"
+  },
+  "TR-30-top22-five-more-and-triples.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-five-more-and-triples.zip"
+    ],
+    "sha256": "b4e8f1080369e8397791b35501eb0b161123a3f8446312cc6db03bc69c60b893",
+    "bytes": 7964060,
+    "created_utc": "2026-12-11T23:47:23.972031Z"
+  },
+  "TR-30-top22-exceptional-five-relay.zip": {
+    "parts": [
+      "archive/12-12/TR-30-top22-exceptional-five-relay.zip"
+    ],
+    "sha256": "c6044cdb6b7362b9200e353ba862ed58f649369c042cfbcc37cee397666cd017",
+    "bytes": 11383196,
+    "created_utc": "2026-12-12T00:07:11.895805Z"
+  },
+  "TR-30-incidence-weight-encoding.zip": {
+    "parts": [
+      "archive/12-12/TR-30-incidence-weight-encoding.zip"
+    ],
+    "sha256": "27ad6247f7dc34a53dcf4d79b823fbdb139a5292684e9c728cdfcd1a35892a25",
+    "bytes": 778266,
+    "created_utc": "2026-12-12T00:19:13.276758Z"
+  },
+  "TR-30-small-mixed-representative-overlap.zip": {
+    "parts": [
+      "archive/12-12/TR-30-small-mixed-representative-overlap.zip"
+    ],
+    "sha256": "b0c891f2dc40f207270d02d096b24c40320aeaa37c81c83e93db7a50b98e9214",
+    "bytes": 739539,
+    "created_utc": "2026-12-12T00:36:28.995459Z"
+  },
+  "TR-30-global-cuts-and-s1-r15-r21.zip": {
+    "parts": [
+      "archive/12-12/TR-30-global-cuts-and-s1-r15-r21.zip"
+    ],
+    "sha256": "e5bae68b2f46f1390254346302fc040f7bed30608cc06bfa33141d2490b5fec8",
+    "bytes": 118553,
+    "created_utc": "2026-12-12T00:44:34.260189Z"
+  },
+  "TR-30-s1-effective-from-r865.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s1-effective-from-r865.zip"
+    ],
+    "sha256": "4d44d2f6984174b648898036a8bae37960156f5c7ee498b434bf774ffe56cb75",
+    "bytes": 36688,
+    "created_utc": "2026-12-12T01:06:49.376619Z"
+  },
+  "TR-30-s1-effective-from-r414.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s1-effective-from-r414.zip"
+    ],
+    "sha256": "4358a32b2a90a2c9d48725f08ffd443b7fe1d17aa679e5fcb0250174cee4a835",
+    "bytes": 13221,
+    "created_utc": "2026-12-12T01:37:42.187537Z"
+  },
+  "TR-30-s1-effective-from-r300.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s1-effective-from-r300.zip"
+    ],
+    "sha256": "17d2537085169834f3e4b9d0057be28ba82af79f8aceafa4a69be2ba4dcfb9d3",
+    "bytes": 19961,
+    "created_utc": "2026-12-12T01:38:54.042498Z"
+  },
+  "TR-30-s1-effective-from-r217.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s1-effective-from-r217.zip"
+    ],
+    "sha256": "58cfdad25cf26ce615f6dbd2efa37d2236451e7888b1bdc3d92ec58bb8643566",
+    "bytes": 27124,
+    "created_utc": "2026-12-12T01:41:15.456581Z"
+  },
+  "TR-30-s1-effective-from-r49.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s1-effective-from-r49.zip"
+    ],
+    "sha256": "020a8428989aac289155e4db7f02cf936c6801cd657c44a1712dd76158fd5759",
+    "bytes": 11434311,
+    "created_utc": "2026-12-12T02:08:55.761398Z"
+  },
+  "TR-30-s1-all-r-exact.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s1-all-r-exact.zip"
+    ],
+    "sha256": "e0b3aa2ffa56b028c95fed7b023224ee9bc1466bb5d18ddff333ac3ef644b345",
+    "bytes": 11935845,
+    "created_utc": "2026-12-12T02:11:06.630180Z"
+  },
+  "TR-30-s2-r1-r63.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s2-r1-r63.zip"
+    ],
+    "sha256": "222e764efabaf750495d5da2439e7866610f91c9590d8c95626b2968abbb29ae",
+    "bytes": 12002,
+    "created_utc": "2026-12-12T03:05:53.318137Z"
+  },
+  "TR-30-Hall-dominance-strip.zip": {
+    "parts": [
+      "archive/12-12/TR-30-Hall-dominance-strip.zip"
+    ],
+    "sha256": "e0b8f1f0af1dfc410dd563677ccadcbad89ad17e8475c5ef8a7e515258dbffc4",
+    "bytes": 2229,
+    "created_utc": "2026-12-12T03:36:08.435222Z"
+  },
+  "TR-30-s2-flag-reservation.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s2-flag-reservation.zip"
+    ],
+    "sha256": "bc337852e125fc805babc6c5e562a3dfbef36a24e939e296f510c7d90ca8383b",
+    "bytes": 2361,
+    "created_utc": "2026-12-12T04:04:53.865133Z"
+  },
+  "TR-30-s2-matching-and-tail.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s2-matching-and-tail.zip"
+    ],
+    "sha256": "b32acdecd6f0125791ea3bf09de37d127f4518afba94d74fe7d77462c9d54d7b",
+    "bytes": 2186234,
+    "created_utc": "2026-12-12T04:35:49.732423Z"
+  },
+  "TR-30-s2-effective-from-r493.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s2-effective-from-r493.zip"
+    ],
+    "sha256": "4dd2df7938830ebe56aeb6abb756bc661a435092fd90148c4aa92dd3b867055b",
+    "bytes": 24720,
+    "created_utc": "2026-12-12T05:06:34.359134Z"
+  },
+  "TR-30-s2-targeted-matching.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s2-targeted-matching.zip"
+    ],
+    "sha256": "f44ddbe60cc7d8f78c6d41734f33fd2a30aa95b85709d8c0b81f8bb7125f9619",
+    "bytes": 4195636,
+    "created_utc": "2026-12-12T05:36:33.429785Z"
+  },
+  "TR-30-s2-all-r-exact.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s2-all-r-exact.zip.part01",
+      "archive/12-12/TR-30-s2-all-r-exact.zip.part02",
+      "archive/12-12/TR-30-s2-all-r-exact.zip.part03",
+      "archive/12-12/TR-30-s2-all-r-exact.zip.part04",
+      "archive/12-12/TR-30-s2-all-r-exact.zip.part05",
+      "archive/12-12/TR-30-s2-all-r-exact.zip.part06",
+      "archive/12-12/TR-30-s2-all-r-exact.zip.part07",
+      "archive/12-12/TR-30-s2-all-r-exact.zip.part08",
+      "archive/12-12/TR-30-s2-all-r-exact.zip.part09"
+    ],
+    "sha256": "45d528e0833cd540daa7a394005c16d92384ae1aa6115c59278e5f6f64755eda",
+    "bytes": 161414859,
+    "created_utc": "2026-12-12T06:06:57.629437Z"
+  },
+  "TR-30-s2-proof-and-code.zip": {
+    "parts": [
+      "archive/12-12/TR-30-s2-proof-and-code.zip"
+    ],
+    "sha256": "028dbe722e58becd72c34f02c154ffd275e4977cbc631d9d2a87ecc8627a281a",
+    "bytes": 6423947,
+    "created_utc": "2026-12-12T06:09:07.333909Z"
+  },
+  "TR-30-effective-near-square-strip.zip": {
+    "parts": [
+      "archive/12-12/TR-30-effective-near-square-strip.zip"
+    ],
+    "sha256": "e45c166162f28210f60a8c3197768da9b0e103f2762a5d9c0c9edf575096b51d",
+    "bytes": 14969,
+    "created_utc": "2026-12-12T06:35:10.998243Z"
+  },
+  "TR-30-wider-effective-strip.zip": {
+    "parts": [
+      "archive/12-12/TR-30-wider-effective-strip.zip"
+    ],
+    "sha256": "ae90aac1c65c39dac5e3b894ad7e72ab7b02d03acb78237eec8f8adc1a99708e",
+    "bytes": 16676,
+    "created_utc": "2026-12-12T07:04:32.036137Z"
+  },
+  "TR-30-standard-chart-rank-barrier.zip": {
+    "parts": [
+      "archive/12-12/TR-30-standard-chart-rank-barrier.zip"
+    ],
+    "sha256": "1620dd2e95be50648ad8b5012db167d91cd00118ee9abee83b7443e604fcd154",
+    "bytes": 9303,
+    "created_utc": "2026-12-12T07:37:56.705023Z"
+  },
+  "TR-30-six-standard-chart-barriers.zip": {
+    "parts": [
+      "archive/12-12/TR-30-six-standard-chart-barriers.zip"
+    ],
+    "sha256": "558fb6d64c63183657d40bf8b43633b6046373100dbc98c2dda53717338798fe",
+    "bytes": 10785,
+    "created_utc": "2026-12-12T08:04:08.519202Z"
+  },
+  "TR-30-symmetric-middle-standard-gap.zip": {
+    "parts": [
+      "archive/12-12/TR-30-symmetric-middle-standard-gap.zip"
+    ],
+    "sha256": "5e926dd19845075c9737669c8809c9fbf621d526e939f76a67bc9899d7efa103",
+    "bytes": 12195,
+    "created_utc": "2026-12-12T08:35:00.088488Z"
+  },
+  "TR-30-two-block-donor-rank.zip": {
+    "parts": [
+      "archive/12-12/TR-30-two-block-donor-rank.zip"
+    ],
+    "sha256": "b9676c2b83207b439d440e1608062c687c0b8c5a4978778fbbf3b069216b024f",
+    "bytes": 5664,
+    "created_utc": "2026-12-12T09:06:14.387279Z"
+  },
+  "TR-30-cross-block-forced-cost.zip": {
+    "parts": [
+      "archive/12-12/TR-30-cross-block-forced-cost.zip"
+    ],
+    "sha256": "2b474b0b1d2f5d5ad970fc8a58db6f9de7d8fc1a6ddc421ea62414fcad34c4e4",
+    "bytes": 4858,
+    "created_utc": "2026-12-12T09:35:58.603718Z"
+  },
+  "TR-30-targetwise-two-block-cost.zip": {
+    "parts": [
+      "archive/12-12/TR-30-targetwise-two-block-cost.zip"
+    ],
+    "sha256": "6e3061b4f2225c5578aa360875dac013e8fb5a2a1a4e236f0caf1f62e562af19",
+    "bytes": 6438,
+    "created_utc": "2026-12-12T10:06:34.545908Z"
+  },
+  "TR-30-effective-wide-end.zip": {
+    "parts": [
+      "archive/12-12/TR-30-effective-wide-end.zip"
+    ],
+    "sha256": "c60f7ebb1d4cd1112d11055d1027b27ee33ecf6e3315dac4300cb4a9120de8b3",
+    "bytes": 60765,
+    "created_utc": "2026-12-12T10:37:42.960023Z"
+  },
+  "TR-30-extended-cutoff-window.zip": {
+    "parts": [
+      "archive/12-12/TR-30-extended-cutoff-window.zip"
+    ],
+    "sha256": "47f8ebea33f6f7d05ec1a8fcafba7785a91bb376dbf8bae7d6a75b7ee8da35aa",
+    "bytes": 59479,
+    "created_utc": "2026-12-12T11:06:36.002708Z"
+  },
+  "TR-30-parity-mixed-strip.zip": {
+    "parts": [
+      "archive/12-12/TR-30-parity-mixed-strip.zip"
+    ],
+    "sha256": "0a16d54be1020223ceaccc179d78180b91d58f0f6188595d34c7d6fc6986c2ab",
+    "bytes": 59599,
+    "created_utc": "2026-12-12T11:34:50.995755Z"
+  },
+  "TR-30-slice-transfer.zip": {
+    "parts": [
+      "archive/12-12/TR-30-slice-transfer.zip"
+    ],
+    "sha256": "2a886771903ae0878d93ac934209b69cabc399f3bcfcb3311a9de5e0757a3f93",
+    "bytes": 3619,
+    "created_utc": "2026-12-12T12:05:17.789199Z"
+  },
+  "TR-30-conormal-resonance.zip": {
+    "parts": [
+      "archive/12-12/TR-30-conormal-resonance.zip"
+    ],
+    "sha256": "6e704dbee0ff9f0d73bca68fb8655bfaa8ffc2b949a53a75abcbed5380e7a7e5",
+    "bytes": 6275,
+    "created_utc": "2026-12-12T12:23:12.081288Z"
+  },
+  "TR-30-resonance-component.zip": {
+    "parts": [
+      "archive/12-12/TR-30-resonance-component.zip"
+    ],
+    "sha256": "920a291a55cac9ff0e517b768d78afcad51053eb2375158d19fb3ff051b5bf5f",
+    "bytes": 8415,
+    "created_utc": "2026-12-12T13:04:46.494211Z"
+  },
+  "TR-30-r15-fixed-chart.zip": {
+    "parts": [
+      "archive/12-12/TR-30-r15-fixed-chart.zip"
+    ],
+    "sha256": "aa7a9fa911373c7ba479f47664f1ddfc10d5f2b6caef884411645d51dc9a732c",
+    "bytes": 51683,
+    "created_utc": "2026-12-12T13:43:27.762578Z"
+  },
+  "TR-30-r15-fixed-chart-and-endpoints.zip": {
+    "parts": [
+      "archive/12-12/TR-30-r15-fixed-chart-and-endpoints.zip"
+    ],
+    "sha256": "c2c6e916cdb9f69b663ca30613c21f3b5a5bf73d1212c5a98f4390455f329f2c",
+    "bytes": 52013,
+    "created_utc": "2026-12-12T13:44:08.656335Z"
+  },
+  "TR-30-general-criterion-stage1.zip": {
+    "parts": [
+      "archive/12-12/TR-30-general-criterion-stage1.zip"
+    ],
+    "sha256": "2fed49475afeba418bd6d1a87171f45c1138a068cd15af069c9322533f58c0e1",
+    "bytes": 42562,
+    "created_utc": "2026-12-12T14:00:25.254268Z"
+  },
+  "TR-30-prefix-cross-block.zip": {
+    "parts": [
+      "archive/12-12/TR-30-prefix-cross-block.zip"
+    ],
+    "sha256": "d9cb558e50f3e1dbee3c29b8811c4dc2cc6e43a916c7c7f99116c460345cb962",
+    "bytes": 3669,
+    "created_utc": "2026-12-12T14:02:39.076225Z"
+  },
+  "TR-30-balanced-triangular.zip": {
+    "parts": [
+      "archive/12-12/TR-30-balanced-triangular.zip"
+    ],
+    "sha256": "e0ecffc482d4c66b55772d58b024f437af926af679b0b09ecd23d4602181d3af",
+    "bytes": 4424,
+    "created_utc": "2026-12-12T14:39:42.678069Z"
+  },
+  "TR-30-linear-width-standard-orientations.zip": {
+    "parts": [
+      "archive/12-12/TR-30-linear-width-standard-orientations.zip"
+    ],
+    "sha256": "b0e90adee3d1e8a2d09623056b13087c99a7588c0930c8b9d98c43aea4238236",
+    "bytes": 8572,
+    "created_utc": "2026-12-12T15:12:24.316042Z"
+  },
+  "TR-30-paired-Schur-exchange.zip": {
+    "parts": [
+      "archive/12-12/TR-30-paired-Schur-exchange.zip"
+    ],
+    "sha256": "93144528500df39bfc73b2d3b5976e107f509d51915c441974608b69ad3673f0",
+    "bytes": 7511,
+    "created_utc": "2026-12-12T15:51:36.301443Z"
+  },
+  "TR-30-paired-Schur-marginal-certificate.zip": {
+    "parts": [
+      "archive/12-12/TR-30-paired-Schur-marginal-certificate.zip"
+    ],
+    "sha256": "6a4c26710c1c368224eee79961f84cdd1638a3974723a9e2650baf3d72d508b7",
+    "bytes": 8964,
+    "created_utc": "2026-12-12T15:52:13.456507Z"
+  },
+  "TR-30-balanced-alternating-slices.zip": {
+    "parts": [
+      "archive/12-13/TR-30-balanced-alternating-slices.zip"
+    ],
+    "sha256": "51e190a4a3b89df07a306eb8dc96fba55d41621952e86a7ac3a952a8af16c6fd",
+    "bytes": 6736,
+    "created_utc": "2026-12-12T16:06:30.265613Z"
+  },
+  "TR-30-flag-rank-symmetric-three-sixteenths.zip": {
+    "parts": [
+      "archive/12-13/TR-30-flag-rank-symmetric-three-sixteenths.zip"
+    ],
+    "sha256": "0e94175f675bcacdc919973143042b004c2c9ccd86b4a349c8d0db26e00015dd",
+    "bytes": 4509,
+    "created_utc": "2026-12-12T16:36:55.267983Z"
+  },
+  "TR-30-symmetric-limit-prefix-density.zip": {
+    "parts": [
+      "archive/12-13/TR-30-symmetric-limit-prefix-density.zip"
+    ],
+    "sha256": "3c1d2d853f4edee17af630ff352c5cca822b9f71e7e49b1afa1d67407f3c129c",
+    "bytes": 4846,
+    "created_utc": "2026-12-12T17:04:46.638029Z"
+  },
+  "TR-30-effective-symmetric-limit.zip": {
+    "parts": [
+      "archive/12-13/TR-30-effective-symmetric-limit.zip"
+    ],
+    "sha256": "cff67f6af8e21459edce2504ee7171bf90f02a50576f07e7ca3bf7f7caf9cb31",
+    "bytes": 9281,
+    "created_utc": "2026-12-12T17:37:18.332164Z"
+  },
+  "TR-30-linear-width-density-bound.zip": {
+    "parts": [
+      "archive/12-13/TR-30-linear-width-density-bound.zip"
+    ],
+    "sha256": "50acb30d6247de73b6c6b3ed0322b7957a04d165142b7a46720874383d675f86",
+    "bytes": 8032,
+    "created_utc": "2026-12-12T18:05:09.703852Z"
+  },
+  "TR-30-rectangular-limit-curve.zip": {
+    "parts": [
+      "archive/12-13/TR-30-rectangular-limit-curve.zip"
+    ],
+    "sha256": "fbc61749a7215278c1e09bdabfc4d811147ac4a4cf0c614554b08253962c0dba",
+    "bytes": 15016,
+    "created_utc": "2026-12-12T18:35:18.976473Z"
+  },
+  "TR-30-separated-scale-obstruction.zip": {
+    "parts": [
+      "archive/12-13/TR-30-separated-scale-obstruction.zip"
+    ],
+    "sha256": "1abc25f4b399dda44619054cca6511872db1ada5f4e755636f0f2270a7705bda",
+    "bytes": 8048,
+    "created_utc": "2026-12-12T19:05:24.380949Z"
+  },
+  "TR-30-clustered-scale-obstruction.zip": {
+    "parts": [
+      "archive/12-13/TR-30-clustered-scale-obstruction.zip"
+    ],
+    "sha256": "2551b407dab293dd8bf57dadcd43a9b5bdf9a930fe9ff23699fdaa4ffc3e97d1",
+    "bytes": 5992,
+    "created_utc": "2026-12-12T19:36:07.716590Z"
+  },
+  "TR-30-three-axis-leading-codimension.zip": {
+    "parts": [
+      "archive/12-13/TR-30-three-axis-leading-codimension.zip"
+    ],
+    "sha256": "14c8c14fc24be2f4af840432ee5e50fa74b8756d7047f70967fc8355278eb0d0",
+    "bytes": 11359,
+    "created_utc": "2026-12-12T20:07:27.981605Z"
+  },
+  "TR-30-three-axis-leading-codimension(1).zip": {
+    "parts": [
+      "archive/12-13/TR-30-three-axis-leading-codimension(1).zip"
+    ],
+    "sha256": "6a6002639b89552598f6b8c3344ee772074c363ab500b3c13ce6926c6c63ce9a",
+    "bytes": 11356,
+    "created_utc": "2026-12-12T20:07:37.067492Z"
+  },
+  "TR-30-rotating-dominant-axis.zip": {
+    "parts": [
+      "archive/12-13/TR-30-rotating-dominant-axis.zip"
+    ],
+    "sha256": "14402278967e917e23b282265dba8fe67cef14a59c2d78a4a6841ce699ba2893",
+    "bytes": 8554,
+    "created_utc": "2026-12-12T20:35:05.200490Z"
+  },
+  "TR-30-dominant-scale-optimality.zip": {
+    "parts": [
+      "archive/12-13/TR-30-dominant-scale-optimality.zip"
+    ],
+    "sha256": "885c76e099722e0d7165599e9c2d6e4d505aed661be520b32bb756491b56aa77",
+    "bytes": 12109,
+    "created_utc": "2026-12-12T21:06:09.712305Z"
+  },
+  "TR-30-linear-width-core-donors.zip": {
+    "parts": [
+      "archive/12-13/TR-30-linear-width-core-donors.zip"
+    ],
+    "sha256": "c2294af5d3cf00a92fd8bfa8120c450e04dbb0430d966a7b0d39348f63584082",
+    "bytes": 7777,
+    "created_utc": "2026-12-12T21:34:28.223876Z"
+  },
+  "TR-30-linear-width-multiband-Hall-asymptotic.zip": {
+    "parts": [
+      "archive/12-13/TR-30-linear-width-multiband-Hall-asymptotic.zip"
+    ],
+    "sha256": "2569c0264b5c912d22645975b77b2677b52bcb7c119fe109846240617b46c9e0",
+    "bytes": 11389,
+    "created_utc": "2026-12-12T22:05:35.608760Z"
+  },
+  "TR-30-linear-width-Hall-gap-r23.zip": {
+    "parts": [
+      "archive/12-13/TR-30-linear-width-Hall-gap-r23.zip"
+    ],
+    "sha256": "437edeb26e835c24ba3f6b59508d688e0fd4ee1cb582bb53b761efa802ec1616",
+    "bytes": 12819,
+    "created_utc": "2026-12-12T22:37:52.974800Z"
+  },
+  "TR-30-standard-chart-quantified-gap.zip": {
+    "parts": [
+      "archive/12-13/TR-30-standard-chart-quantified-gap.zip"
+    ],
+    "sha256": "567077006cae1e247f388254b25a689a0bc0dba2024e2cbde1f2671e0572f1a5",
+    "bytes": 16609,
+    "created_utc": "2026-12-12T23:05:48.088156Z"
+  },
+  "TR-30-prefix-label-displacement.zip": {
+    "parts": [
+      "archive/12-13/TR-30-prefix-label-displacement.zip"
+    ],
+    "sha256": "2f8b4f2da60c1f9ab6971e07db26319fbf53caa7e6f62cd6f283103a982b3591",
+    "bytes": 11193,
+    "created_utc": "2026-12-12T23:37:21.893768Z"
+  },
+  "TR-30-cross-pair-negative-refund.zip": {
+    "parts": [
+      "archive/12-13/TR-30-cross-pair-negative-refund.zip"
+    ],
+    "sha256": "e6431f0c2430903acc81bf447b73227a690111cac4de469137c18def0a0a2a90",
+    "bytes": 11233,
+    "created_utc": "2026-12-13T00:05:33.528263Z"
+  },
+  "TR-30-deep-marker-coupling.zip": {
+    "parts": [
+      "archive/12-13/TR-30-deep-marker-coupling.zip"
+    ],
+    "sha256": "613465a4190599f7c69b58bbef8b429662932f9cc4090918c8faa5d5e3273044",
+    "bytes": 15579,
+    "created_utc": "2026-12-13T00:36:07.708991Z"
+  },
+  "TR-30-rotation-rearrangement-cut.zip": {
+    "parts": [
+      "archive/12-13/TR-30-rotation-rearrangement-cut.zip"
+    ],
+    "sha256": "0cd091323b45f8dacc6bae936aeb2aa4d64268f14783401d167f9d35ce7bc7e5",
+    "bytes": 13065,
+    "created_utc": "2026-12-13T01:07:15.885907Z"
+  },
+  "TR-30-minrank-slice-transfer.zip": {
+    "parts": [
+      "archive/12-13/TR-30-minrank-slice-transfer.zip"
+    ],
+    "sha256": "650fe2be671de49d027ada1b23138f67498840bf659b4633c9bba0bd6e56e036",
+    "bytes": 12394,
+    "created_utc": "2026-12-13T01:35:08.620241Z"
+  },
+  "TR-30-joint-conormal-ranks.zip": {
+    "parts": [
+      "archive/12-13/TR-30-joint-conormal-ranks.zip"
+    ],
+    "sha256": "89312821849fa9ec2a49c10a2475983d998fc5499b151145c2c258533125f012",
+    "bytes": 13067,
+    "created_utc": "2026-12-13T02:07:14.025297Z"
+  },
+  "TR-30-rank-one-conormal-exclusion.zip": {
+    "parts": [
+      "archive/12-13/TR-30-rank-one-conormal-exclusion.zip"
+    ],
+    "sha256": "47f361ed29b6830a33e566acb9c645545e243d44e82be17cd02e01c9ee21a2a5",
+    "bytes": 17347,
+    "created_utc": "2026-12-13T02:36:13.413743Z"
+  },
+  "TR-30-rank-two-conormal-pencil.zip": {
+    "parts": [
+      "archive/12-13/TR-30-rank-two-conormal-pencil.zip"
+    ],
+    "sha256": "4a12e29045e14e7222b48c9aa0a5c7928855951d5432b6e73c3ca0aaa7219bf3",
+    "bytes": 14086,
+    "created_utc": "2026-12-13T03:07:33.627097Z"
+  },
+  "TR-30-small-kernel-conormal.zip": {
+    "parts": [
+      "archive/12-13/TR-30-small-kernel-conormal.zip"
+    ],
+    "sha256": "b3f96c1713481ce9f39a2c0e934a54d8fe46350f1025e866ec49972f30efcc8e",
+    "bytes": 17912,
+    "created_utc": "2026-12-13T03:37:01.805928Z"
+  },
+  "TR-30-marginal-transport-dual.zip": {
+    "parts": [
+      "archive/12-13/TR-30-marginal-transport-dual.zip"
+    ],
+    "sha256": "bdff33d33dbf86c9baf1dc37d50fb4c411629a79352f05ed84c9ccef0ff518d7",
+    "bytes": 4811,
+    "created_utc": "2026-12-13T04:05:22.136309Z"
+  },
+  "TR-30-fractional-pairing.zip": {
+    "parts": [
+      "archive/12-13/TR-30-fractional-pairing.zip"
+    ],
+    "sha256": "0b96fad17676a4c05ce63854316c6afcfb1e1856c8d908e6286733b25e212734",
+    "bytes": 13483,
+    "created_utc": "2026-12-13T04:36:48.663858Z"
+  },
+  "TR-30-Hall-corner-stability.zip": {
+    "parts": [
+      "archive/12-13/TR-30-Hall-corner-stability.zip"
+    ],
+    "sha256": "94406886d08034e875f291666c1a83f1dee4679faa854b7adad05462206ebb9a",
+    "bytes": 14064,
+    "created_utc": "2026-12-13T05:07:19.816012Z"
+  },
+  "TR-30-cross-Hall-strict-lower.zip": {
+    "parts": [
+      "archive/12-13/TR-30-cross-Hall-strict-lower.zip"
+    ],
+    "sha256": "a8a177ea35b911f58fb810d5270144a438c5a21391a17597a96afa77805df3d7",
+    "bytes": 14188,
+    "created_utc": "2026-12-13T05:37:19.247442Z"
+  },
+  "TR-30-bidirectional-Hall.zip": {
+    "parts": [
+      "archive/12-13/TR-30-bidirectional-Hall.zip"
+    ],
+    "sha256": "2181dd8750033afbac70afab63844fc40f9b2da96d0c79e0ec4d851dd4a553fd",
+    "bytes": 12680,
+    "created_utc": "2026-12-13T06:05:38.926693Z"
+  },
+  "TR-30-Hall-closed-codimension.zip": {
+    "parts": [
+      "archive/12-13/TR-30-Hall-closed-codimension.zip"
+    ],
+    "sha256": "948fb291a87b01b3da0dd6c3017978c22d0490b02de475a4fd220f7f60b06ba1",
+    "bytes": 13294,
+    "created_utc": "2026-12-13T06:35:48.134256Z"
+  },
+  "TR-30-lexicographic-transport.zip": {
+    "parts": [
+      "archive/12-13/TR-30-lexicographic-transport.zip"
+    ],
+    "sha256": "9373d307197773fb237404cf8609dce90a16fb9e624a313dc9f275103364ef1b",
+    "bytes": 9542,
+    "created_utc": "2026-12-13T07:07:29.450147Z"
+  },
+  "TR-30-conditional-transport-profiles.zip": {
+    "parts": [
+      "archive/12-13/TR-30-conditional-transport-profiles.zip"
+    ],
+    "sha256": "4f77538728a8085217cf5ca88c0f46f8eef5d61dd0a94a185acd6ded0166833d",
+    "bytes": 8530,
+    "created_utc": "2026-12-13T07:34:47.984170Z"
+  },
+  "TR-30-band-transport-obstruction.zip": {
+    "parts": [
+      "archive/12-13/TR-30-band-transport-obstruction.zip"
+    ],
+    "sha256": "f1878c1920343c2f808398c666e0b87c6862db812b58aed2c7e2d8b84280c3a2",
+    "bytes": 4442,
+    "created_utc": "2026-12-13T08:06:22.430862Z"
+  },
+  "TR-30-convex-quantile-obstruction.zip": {
+    "parts": [
+      "archive/12-13/TR-30-convex-quantile-obstruction.zip"
+    ],
+    "sha256": "b2a93eb4e758097bb712439bb2d99e6ee0e52d8acf85544fbaa16ebba3dc0aef",
+    "bytes": 4284,
+    "created_utc": "2026-12-13T08:34:33.933191Z"
+  },
+  "TR-30-two-sided-extreme-coupling.zip": {
+    "parts": [
+      "archive/12-13/TR-30-two-sided-extreme-coupling.zip"
+    ],
+    "sha256": "8f9c29dc445703df1756620c051b93cde53df67ae4fca772fc51553ffcd35307",
+    "bytes": 4059,
+    "created_utc": "2026-12-13T09:07:15.659860Z"
+  },
+  "TR-30-global-variational.zip": {
+    "parts": [
+      "archive/12-13/TR-30-global-variational.zip"
+    ],
+    "sha256": "4a696de3386e2806ee7fb639d915f7c21ef76ead7a667d4fea80aa34c88ee454",
+    "bytes": 14710,
+    "created_utc": "2026-12-13T09:16:11.806339Z"
+  },
+  "TR-30-critical-cut-clipping.zip": {
+    "parts": [
+      "archive/12-13/TR-30-critical-cut-clipping.zip"
+    ],
+    "sha256": "20a61b9c25d0a9a6c8597839d60c41eaa773f332ccab73e097d6c0e50f67933a",
+    "bytes": 6111,
+    "created_utc": "2026-12-13T09:35:56.368777Z"
+  },
+  "TR-30-critical-cut-mixed.zip": {
+    "parts": [
+      "archive/12-13/TR-30-critical-cut-mixed.zip"
+    ],
+    "sha256": "a5dda926f3f1852d11d852cfa5b8fadd5d70f83a6a885b86af7090fc727d55a1",
+    "bytes": 4125,
+    "created_utc": "2026-12-13T10:05:25.292375Z"
+  },
+  "TR-30-critical-cut-endpoint.zip": {
+    "parts": [
+      "archive/12-13/TR-30-critical-cut-endpoint.zip"
+    ],
+    "sha256": "9a5f884654e09ee0f4355d649b3067b6d540e26716cc241a9b4f5d40b57ad29a",
+    "bytes": 3871,
+    "created_utc": "2026-12-13T10:36:42.115405Z"
+  },
+  "TR-30-critical-cut-integer.zip": {
+    "parts": [
+      "archive/12-13/TR-30-critical-cut-integer.zip"
+    ],
+    "sha256": "375f12fd1070deecb1f98bdf5e58dd8794bd3d001a462de3a048d02624d50baf",
+    "bytes": 7323,
+    "created_utc": "2026-12-13T11:05:37.629041Z"
+  },
+  "TR-30-hall-ordered-energy.zip": {
+    "parts": [
+      "archive/12-13/TR-30-hall-ordered-energy.zip"
+    ],
+    "sha256": "36caa1232080fbef01dfdc7bf120c2dcabb45834012046184d667c9ab11935b3",
+    "bytes": 16451,
+    "created_utc": "2026-12-13T11:35:52.840397Z"
+  },
+  "TR-30-hall-overlap-repayment.zip": {
+    "parts": [
+      "archive/12-13/TR-30-hall-overlap-repayment.zip"
+    ],
+    "sha256": "b5a92f47d81454a1dbf38b90c9794edb4181007b6688ed06aecfa750cb43d039",
+    "bytes": 20059,
+    "created_utc": "2026-12-13T12:06:29.559092Z"
+  },
+  "TR-30-rank-mesh-sandwich.zip": {
+    "parts": [
+      "archive/12-13/TR-30-rank-mesh-sandwich.zip"
+    ],
+    "sha256": "1f986d7c37524fef70f4d7a38aa7d2ce496764f33e7d8a1fc3b334c95791583e",
+    "bytes": 3871,
+    "created_utc": "2026-12-13T12:26:35.294748Z"
+  },
+  "TR-30-hall-target-separation.zip": {
+    "parts": [
+      "archive/12-13/TR-30-hall-target-separation.zip"
+    ],
+    "sha256": "2543dab9ed1990113f719501c7aad002eb40b9ec3878257b37a18f07edfdadbf",
+    "bytes": 12528,
+    "created_utc": "2026-12-13T12:36:11.992421Z"
+  },
+  "TR-30-hall-secondary-targets.zip": {
+    "parts": [
+      "archive/12-13/TR-30-hall-secondary-targets.zip"
+    ],
+    "sha256": "e690df96413cc6f860da7d554d267db4852a7683f5546dbda1161aac9e59aa48",
+    "bytes": 9159,
+    "created_utc": "2026-12-13T13:07:20.064858Z"
+  },
+  "TR-30-hall-interval-capacity.zip": {
+    "parts": [
+      "archive/12-13/TR-30-hall-interval-capacity.zip"
+    ],
+    "sha256": "e1b313144bf697ad0ecdcb550102a913e81d7a53a73ec5d23ace481b963c4fa2",
+    "bytes": 11787,
+    "created_utc": "2026-12-13T13:37:22.911847Z"
+  },
+  "TR-30-hall-flat-tail.zip": {
+    "parts": [
+      "archive/12-13/TR-30-hall-flat-tail.zip"
+    ],
+    "sha256": "b1f8f9ca866a566b435a4c795e76a7388da6adb702e611af5e9f457c78ce6643",
+    "bytes": 4595,
+    "created_utc": "2026-12-13T14:06:49.979026Z"
+  },
+  "TR-30-hall-flat-strict-gap.zip": {
+    "parts": [
+      "archive/12-13/TR-30-hall-flat-strict-gap.zip"
+    ],
+    "sha256": "e5b51bd245bc7fbd78ba48e7e26eb57715891b209d46d6b9c91e9f143019fb6e",
+    "bytes": 25496,
+    "created_utc": "2026-12-13T14:36:12.993292Z"
+  },
+  "TR-30-hall-direct-inheritance.zip": {
+    "parts": [
+      "archive/12-13/TR-30-hall-direct-inheritance.zip"
+    ],
+    "sha256": "249a30f96b9464786992b3567871799608a16a3f1f00e6fc7a165c946b657046",
+    "bytes": 29474,
+    "created_utc": "2026-12-13T15:05:59.421535Z"
+  },
+  "TR-30-transport-common-corner.zip": {
+    "parts": [
+      "archive/12-13/TR-30-transport-common-corner.zip"
+    ],
+    "sha256": "214ca4fbf260ad67012bb131a1ca1c2c39e160dc7a7de2a530fcf68231a3728d",
+    "bytes": 4076,
+    "created_utc": "2026-12-13T15:35:47.376103Z"
+  },
+  "TR-30-transport-sparse-adaptive-dual.zip": {
+    "parts": [
+      "archive/12-14/TR-30-transport-sparse-adaptive-dual.zip"
+    ],
+    "sha256": "acf13012d495607b2db866867a8b24a0104f3f172b67c3eb5012ce9ff3996d08",
+    "bytes": 4956,
+    "created_utc": "2026-12-13T16:06:07.351476Z"
+  },
+  "TR-30-transport-nested-cut-dual.zip": {
+    "parts": [
+      "archive/12-14/TR-30-transport-nested-cut-dual.zip"
+    ],
+    "sha256": "ced0a9b024696579ad1b24ce9d76217548026978d4620f3752d6b08560bfb17f",
+    "bytes": 4312,
+    "created_utc": "2026-12-13T16:36:02.184680Z"
+  },
+  "TR-30-hall-integrated-inheritance.zip": {
+    "parts": [
+      "archive/12-14/TR-30-hall-integrated-inheritance.zip"
+    ],
+    "sha256": "887780488b42229e0c32dc087b13a6c35ede1a0760e016ff9cb543a234943866",
+    "bytes": 32976,
+    "created_utc": "2026-12-13T17:05:33.648735Z"
+  },
+  "TR-30-hall-overlap-parent.zip": {
+    "parts": [
+      "archive/12-14/TR-30-hall-overlap-parent.zip"
+    ],
+    "sha256": "ecf158ae2e7dc0ec2b6d831414356ac949a4030931191de1a90037acf4872924",
+    "bytes": 36225,
+    "created_utc": "2026-12-13T17:38:28.986384Z"
+  },
+  "TR-30-hall-overlap-nested.zip": {
+    "parts": [
+      "archive/12-14/TR-30-hall-overlap-nested.zip"
+    ],
+    "sha256": "beca16f94f99d4ec06e657de90862a7a8bdd93f749ceea450386eb0ccabb619a",
+    "bytes": 7021,
+    "created_utc": "2026-12-13T18:06:37.334238Z"
+  },
+  "TR-30-hall-overlap-product.zip": {
+    "parts": [
+      "archive/12-14/TR-30-hall-overlap-product.zip"
+    ],
+    "sha256": "dc4039bf165f67e88e054225d0a19b9433cc59d4a289baa12a448a872683f480",
+    "bytes": 13852,
+    "created_utc": "2026-12-13T18:36:42.077446Z"
+  },
+  "TR-30-transport-fixed-marginal-cert.zip": {
+    "parts": [
+      "archive/12-14/TR-30-transport-fixed-marginal-cert.zip"
+    ],
+    "sha256": "6521252d2383c3604dd74edcd69fcc98850689f2ecf163d4032c9f37f2bc7f7c",
+    "bytes": 4236,
+    "created_utc": "2026-12-13T19:04:38.387648Z"
+  },
+  "TR-30-critical-cut-seed-audit.zip": {
+    "parts": [
+      "archive/12-14/TR-30-critical-cut-seed-audit.zip"
+    ],
+    "sha256": "0dbd34fc46b323d6422314d453ecd121f209bcf9bdd12c16dfac0d1d661aa406",
+    "bytes": 6468,
+    "created_utc": "2026-12-13T19:37:01.000201Z"
+  },
+  "TR-30-ordinal-cycle.zip": {
+    "parts": [
+      "archive/12-14/TR-30-ordinal-cycle.zip"
+    ],
+    "sha256": "ffc8b6c777875e8333dd3b81bee4339fc2287e5d80bbbc12aa35c1408c0235f9",
+    "bytes": 4362,
+    "created_utc": "2026-12-13T20:05:54.652662Z"
+  },
+  "TR-30-balanced-cores.zip": {
+    "parts": [
+      "archive/12-14/TR-30-balanced-cores.zip"
+    ],
+    "sha256": "64c23af073f9044e35a9bccce8105441d4ef6a078a68bd2993ab589fa7e801b5",
+    "bytes": 4205,
+    "created_utc": "2026-12-13T20:36:47.654236Z"
+  },
+  "TR-30-all-cut-scout.zip": {
+    "parts": [
+      "archive/12-14/TR-30-all-cut-scout.zip"
+    ],
+    "sha256": "5853217b1f2443bf4bf1565a4a1f2f3de509099ad658aff56be7dca524f1ea00",
+    "bytes": 57377,
+    "created_utc": "2026-12-13T21:06:01.726197Z"
+  },
+  "TR-30-mass-micro.zip": {
+    "parts": [
+      "archive/12-14/TR-30-mass-micro.zip"
+    ],
+    "sha256": "df72547d4427cc30061927061d8f7df06d8f18c61dd13c6db28a924efc816f1a",
+    "bytes": 30221,
+    "created_utc": "2026-12-13T21:38:45.390748Z"
+  },
+  "TR-30-central-stability.zip": {
+    "parts": [
+      "archive/12-14/TR-30-central-stability.zip"
+    ],
+    "sha256": "902d7b2407070e87374e091ca3f7156c8ac74a6f7e2e1d32b9b37b03a22c95bf",
+    "bytes": 4940,
+    "created_utc": "2026-12-13T22:07:01.501141Z"
+  },
+  "TR-30-shell-transfer.zip": {
+    "parts": [
+      "archive/12-14/TR-30-shell-transfer.zip"
+    ],
+    "sha256": "8568273f3f040f39a41d21d75ec8df4ff52685d3d748a4e5d0994c4c8f00c71f",
+    "bytes": 3828,
+    "created_utc": "2026-12-13T22:35:30.467550Z"
+  },
+  "TR-30-double-low.zip": {
+    "parts": [
+      "archive/12-14/TR-30-double-low.zip"
+    ],
+    "sha256": "004362a32e7f1c9c6119f67f412df9f30b41d7472d480365fd5f373aefbbd1fd",
+    "bytes": 3611,
+    "created_utc": "2026-12-13T23:05:11.496408Z"
+  },
+  "TR-30-high-core-sharing.zip": {
+    "parts": [
+      "archive/12-14/TR-30-high-core-sharing.zip"
+    ],
+    "sha256": "1662e12504f0ff900c572f21788720ced5e51845fe5b7899a0d794eb96a93ee8",
+    "bytes": 3628,
+    "created_utc": "2026-12-13T23:36:51.813753Z"
+  },
+  "TR-30-all-nine.zip": {
+    "parts": [
+      "archive/12-14/TR-30-all-nine.zip"
+    ],
+    "sha256": "5809dbaec8b745bfa5f375fadeb61a68d98816d967c34e00c0877ec40d5cf334",
+    "bytes": 4009,
+    "created_utc": "2026-12-14T00:04:00.663306Z"
+  },
+  "TR-30-overlap-transport.zip": {
+    "parts": [
+      "archive/12-14/TR-30-overlap-transport.zip"
+    ],
+    "sha256": "c876dd532a34454df3b4f8471e604d391b6a84eff98f0a00b670672f9d893ca6",
+    "bytes": 18873,
+    "created_utc": "2026-12-14T00:37:41.340780Z"
+  },
+  "TR-30-order-cancellation.zip": {
+    "parts": [
+      "archive/12-14/TR-30-order-cancellation.zip"
+    ],
+    "sha256": "a306f9d419dc10df494d85b031ec19b6677a5fd90a042b44fd2cc69bc3ef0e5a",
+    "bytes": 15433,
+    "created_utc": "2026-12-14T01:06:20.847469Z"
+  },
+  "TR-30-joint-first-variation.zip": {
+    "parts": [
+      "archive/12-14/TR-30-joint-first-variation.zip"
+    ],
+    "sha256": "9518f014a6997000238b796e75e2929fb599f9c00a0bba484fcbe436a0cdf9f9",
+    "bytes": 6598,
+    "created_utc": "2026-12-14T01:36:58.185438Z"
+  },
+  "TR-30-compact-threshold.zip": {
+    "parts": [
+      "archive/12-14/TR-30-compact-threshold.zip"
+    ],
+    "sha256": "04c7e6c3a127314701692cc53bee930a321dc4d862ad77df756751bdb2dd4300",
+    "bytes": 5546,
+    "created_utc": "2026-12-14T02:07:18.887167Z"
+  },
+  "TR-30-off-support-potential.zip": {
+    "parts": [
+      "archive/12-14/TR-30-off-support-potential.zip"
+    ],
+    "sha256": "4daad158a3abb2c33151a1496dfc2662b71c038154484834f2aa17c26623163a",
+    "bytes": 5418,
+    "created_utc": "2026-12-14T02:37:13.517542Z"
+  },
+  "TR-30-hall-signed-variation.zip": {
+    "parts": [
+      "archive/12-14/TR-30-hall-signed-variation.zip"
+    ],
+    "sha256": "1f7c4f446106fb9129d52cad2887621f9d41d93841b3074a9ee37152dc591a1e",
+    "bytes": 19190,
+    "created_utc": "2026-12-14T03:06:57.919300Z"
+  },
+  "TR-30-hall-overlap-eligibility.zip": {
+    "parts": [
+      "archive/12-14/TR-30-hall-overlap-eligibility.zip"
+    ],
+    "sha256": "971b1c08ab33eefde41ebeb50058cbe66e4e44429e9b01c695218ce7767af977",
+    "bytes": 21892,
+    "created_utc": "2026-12-14T03:34:47.537275Z"
+  },
+  "TR-30-active-chain.zip": {
+    "parts": [
+      "archive/12-14/TR-30-active-chain.zip"
+    ],
+    "sha256": "d59b9501c24d30ab79cef6cca6f308544b1e0acb8c6216371b2de272bc2d754e",
+    "bytes": 4258,
+    "created_utc": "2026-12-14T04:05:05.093458Z"
+  },
+  "TR-30-sum-law-certificate.zip": {
+    "parts": [
+      "archive/12-14/TR-30-sum-law-certificate.zip"
+    ],
+    "sha256": "2e71b5ea2ecdb9e036e03d3c7747ed2c479ba04c30280b84d26f3b4590d350a2",
+    "bytes": 4104,
+    "created_utc": "2026-12-14T04:35:07.208346Z"
+  },
+  "TR-30-hall-joint-objective.zip": {
+    "parts": [
+      "archive/12-14/TR-30-hall-joint-objective.zip"
+    ],
+    "sha256": "f8d750ea1a83f63b6bf3f14ebc5e591e5235237a4d752510f5c9081d27cb59b9",
+    "bytes": 24038,
+    "created_utc": "2026-12-14T05:05:59.927757Z"
+  },
+  "TR-30-hall-projection-product.zip": {
+    "parts": [
+      "archive/12-14/TR-30-hall-projection-product.zip"
+    ],
+    "sha256": "ec7f446d0b4c41269a28e9c761dad2c54287785b126f11f3aa746e113db12498",
+    "bytes": 26355,
+    "created_utc": "2026-12-14T05:35:44.279843Z"
+  },
+  "TR-30-hall-crop-transport.zip": {
+    "parts": [
+      "archive/12-14/TR-30-hall-crop-transport.zip"
+    ],
+    "sha256": "9087da7b3273bdfc253bb9efcb3d55666138c84b67f1899f6a97e01a1a027095",
+    "bytes": 29696,
+    "created_utc": "2026-12-14T06:07:22.134058Z"
+  },
+  "TR-30-weight-flux.zip": {
+    "parts": [
+      "archive/12-14/TR-30-weight-flux.zip"
+    ],
+    "sha256": "8ec01f65a1cc21c9f96180b78350f25668e029c260c171786d5b02912465509f",
+    "bytes": 4075,
+    "created_utc": "2026-12-14T06:36:56.348444Z"
+  },
+  "TR-30-finite-tail-clip.zip": {
+    "parts": [
+      "archive/12-14/TR-30-finite-tail-clip.zip"
+    ],
+    "sha256": "c4d8a227916d84dbc764ea9c69c78fe99d3f9a13c734494a226edc1c0ecb7bf4",
+    "bytes": 3983,
+    "created_utc": "2026-12-14T07:04:32.134191Z"
+  },
+  "TR-30-chain-top-alignment.zip": {
+    "parts": [
+      "archive/12-14/TR-30-chain-top-alignment.zip"
+    ],
+    "sha256": "cd73419553041790a636b733ff0e76287f39fdf8e53189e3f8c6212e2494ea70",
+    "bytes": 3531,
+    "created_utc": "2026-12-14T07:34:23.757235Z"
+  },
+  "TR-30-aligned-shell-operator.zip": {
+    "parts": [
+      "archive/12-14/TR-30-aligned-shell-operator.zip"
+    ],
+    "sha256": "65d60940f303422f0524c340997faf3ae00f5d325f0bb7a14e942f9d7e19b235",
+    "bytes": 3658,
+    "created_utc": "2026-12-14T07:52:25.860096Z"
+  },
+  "TR-30-cycle-stability.zip": {
+    "parts": [
+      "archive/12-14/TR-30-cycle-stability.zip"
+    ],
+    "sha256": "99932c6b717c896b0e909b43e8f83111000b136149db229b8903a483c9519ec1",
+    "bytes": 3732,
+    "created_utc": "2026-12-14T08:05:54.361606Z"
+  },
+  "TR-30-four-label.zip": {
+    "parts": [
+      "archive/12-14/TR-30-four-label.zip"
+    ],
+    "sha256": "5dabb54f6ced2866ce7e7216c0e5ba0c1709104d8e426443e82c433bdbf8bde5",
+    "bytes": 2898,
+    "created_utc": "2026-12-14T08:34:56.204041Z"
+  },
+  "TR-30-local-reversed-cycles.zip": {
+    "parts": [
+      "archive/12-14/TR-30-local-reversed-cycles.zip"
+    ],
+    "sha256": "6e5cd24c60563ab0704961be2862e23f054dae00b4c4d6322abe9d30a62683a3",
+    "bytes": 2373,
+    "created_utc": "2026-12-14T09:04:54.939502Z"
+  },
+  "TR-30-local-top-stability.zip": {
+    "parts": [
+      "archive/12-14/TR-30-local-top-stability.zip"
+    ],
+    "sha256": "749124dd0e0a970216ceb6c97ab509e6758c94d908b95288e086b5af60641d45",
+    "bytes": 2969,
+    "created_utc": "2026-12-14T09:36:58.610953Z"
+  },
+  "TR-30-boundary-isolation.zip": {
+    "parts": [
+      "archive/12-14/TR-30-boundary-isolation.zip"
+    ],
+    "sha256": "b1b0f8dd8f15a15b4b4affd46151245e666ac39b341056f470ff0335574a5bb6",
+    "bytes": 1950,
+    "created_utc": "2026-12-14T10:06:26.163088Z"
+  },
+  "TR-30-boundary-modulus.zip": {
+    "parts": [
+      "archive/12-14/TR-30-boundary-modulus.zip"
+    ],
+    "sha256": "487fe1479fb0f308e8be6941a2fe08c9de5df5de94f5a594d910c7e24adb107f",
+    "bytes": 2251,
+    "created_utc": "2026-12-14T10:35:22.400248Z"
+  },
+  "TR-30-boundary-atom.zip": {
+    "parts": [
+      "archive/12-14/TR-30-boundary-atom.zip"
+    ],
+    "sha256": "20fd67fb5a6ac9391e74ea773ec3faf2b85086dd82360a1809acda7bc71e2496",
+    "bytes": 2455,
+    "created_utc": "2026-12-14T11:05:54.055621Z"
+  },
+  "TR-30-score-shadow.zip": {
+    "parts": [
+      "archive/12-14/TR-30-score-shadow.zip"
+    ],
+    "sha256": "44cd86a99df8266f0242c044da75913546384063039f9d6d9cf6cef8251ddd25",
+    "bytes": 2504,
+    "created_utc": "2026-12-14T11:35:28.324115Z"
+  },
+  "TR-30-chain-score-bands.zip": {
+    "parts": [
+      "archive/12-14/TR-30-chain-score-bands.zip"
+    ],
+    "sha256": "0c4f66c27f092f1590807d14ee6e9706344970948b4307d551da7f69e4f2e627",
+    "bytes": 2412,
+    "created_utc": "2026-12-14T12:07:01.739846Z"
+  },
+  "TR-30-reverse-gap.zip": {
+    "parts": [
+      "archive/12-14/TR-30-reverse-gap.zip"
+    ],
+    "sha256": "1eaa1097d3e6591d9dbcf58f8829ae231809bea52d673b55fc0d3c8925d74de4",
+    "bytes": 3150,
+    "created_utc": "2026-12-14T12:26:42.479172Z"
+  },
+  "TR-30-joint-gap-stability.zip": {
+    "parts": [
+      "archive/12-14/TR-30-joint-gap-stability.zip"
+    ],
+    "sha256": "fc599f718d1e256b20b7b5077660c01f3cd00d92733332bbdc450b987218be06",
+    "bytes": 2579,
+    "created_utc": "2026-12-14T13:04:07.339993Z"
+  },
+  "TR-30-aligned-cut-leakage.zip": {
+    "parts": [
+      "archive/12-14/TR-30-aligned-cut-leakage.zip"
+    ],
+    "sha256": "547d5fcf341c001637918716a9c459bafad5768417765f947bb830527dd5c680",
+    "bytes": 2897,
+    "created_utc": "2026-12-14T13:34:50.622807Z"
+  },
+  "TR-30-crossing-swap.zip": {
+    "parts": [
+      "archive/12-14/TR-30-crossing-swap.zip"
+    ],
+    "sha256": "a998cc32be325554bede9c95a2941cb2d36a559afd06d760d9077ad112771771",
+    "bytes": 2610,
+    "created_utc": "2026-12-14T14:04:56.698475Z"
+  },
+  "TR-30-terminal-concavity.zip": {
+    "parts": [
+      "archive/12-14/TR-30-terminal-concavity.zip"
+    ],
+    "sha256": "a14ec5a5f6cce3e713e52323f7775d4e2746dda2644dec171a0c9d5962387804",
+    "bytes": 2906,
+    "created_utc": "2026-12-14T14:35:19.072200Z"
+  },
+  "TR-30-terminal-flat.zip": {
+    "parts": [
+      "archive/12-14/TR-30-terminal-flat.zip"
+    ],
+    "sha256": "986c67757f2dbb812c1beb2a38fe39f51f3881ae3288d17d2d19f28013ab9f7c",
+    "bytes": 2635,
+    "created_utc": "2026-12-14T15:04:55.424426Z"
+  },
+  "TR-30-query-rank-cycles.zip": {
+    "parts": [
+      "archive/12-14/TR-30-query-rank-cycles.zip"
+    ],
+    "sha256": "7572af297bee17c5dd08624de33874d7c928714f30093813a52355c3126334dc",
+    "bytes": 2592,
+    "created_utc": "2026-12-14T15:35:12.834842Z"
+  },
+  "TR-30-compact-tail.zip": {
+    "parts": [
+      "archive/12-15/TR-30-compact-tail.zip"
+    ],
+    "sha256": "94260e54401c9ba49bc7561a6f9baca1d1376fb2dd9a83f6fca484451b0d026a",
+    "bytes": 2875,
+    "created_utc": "2026-12-14T16:03:59.561888Z"
+  },
+  "TR-30-joint-chain.zip": {
+    "parts": [
+      "archive/12-15/TR-30-joint-chain.zip"
+    ],
+    "sha256": "31d0690706389835ae36962e8b32fd445ebcfd573ef9fdd284eab1955286c858",
+    "bytes": 3100,
+    "created_utc": "2026-12-14T16:35:48.515956Z"
+  },
+  "TR-30-certificate-top-clip.zip": {
+    "parts": [
+      "archive/12-15/TR-30-certificate-top-clip.zip"
+    ],
+    "sha256": "8955829b703799750cf7fa2b5bdb0450a886de10e5143e96804a522f505437a0",
+    "bytes": 4408,
+    "created_utc": "2026-12-14T17:05:35.432003Z"
+  },
+  "TR-30-boundary-lower-trace.zip": {
+    "parts": [
+      "archive/12-15/TR-30-boundary-lower-trace.zip"
+    ],
+    "sha256": "d848657fe8018b9c5bcdf25801e25c9d37070a229c5386efa85459147edc00f1",
+    "bytes": 3232,
+    "created_utc": "2026-12-14T17:36:09.300232Z"
+  },
+  "TR-30-mixed-score-layer-ledger.zip": {
+    "parts": [
+      "archive/12-15/TR-30-mixed-score-layer-ledger.zip"
+    ],
+    "sha256": "f3deacc8d0cce135f756e34d906d06f23f3df70cea843853264582a7cda35fb3",
+    "bytes": 3119,
+    "created_utc": "2026-12-14T18:04:41.586299Z"
+  },
+  "TR-30-weighted-multilevel-hall.zip": {
+    "parts": [
+      "archive/12-15/TR-30-weighted-multilevel-hall.zip"
+    ],
+    "sha256": "a368f4916fb3e5d03155b26ba5191dac78592034b0e819a472c92b7e306cffdd",
+    "bytes": 3291,
+    "created_utc": "2026-12-14T18:34:37.653990Z"
+  },
+  "TR-30-dual-layer-capacity.zip": {
+    "parts": [
+      "archive/12-15/TR-30-dual-layer-capacity.zip"
+    ],
+    "sha256": "f0908cf0b75a00e54351eb4322c634587fc337983398f5f4c56893fe781370fa",
+    "bytes": 3152,
+    "created_utc": "2026-12-14T19:04:55.298430Z"
+  },
+  "TR-30-interval-capacity.zip": {
+    "parts": [
+      "archive/12-15/TR-30-interval-capacity.zip"
+    ],
+    "sha256": "c5bfcf02b71cce200647f3fb8377bc267acc7e2b26abd77012e4c29f335893f1",
+    "bytes": 3737,
+    "created_utc": "2026-12-14T19:34:39.882728Z"
+  },
+  "TR-30-terminal-plateau.zip": {
+    "parts": [
+      "archive/12-15/TR-30-terminal-plateau.zip"
+    ],
+    "sha256": "1582c3e50dd9015bdd94bf3294516c4d0fbe9e3681162f01a5897d68b5befd57",
+    "bytes": 2975,
+    "created_utc": "2026-12-14T20:04:50.096049Z"
+  },
+  "TR-30-terminal-tail-density.zip": {
+    "parts": [
+      "archive/12-15/TR-30-terminal-tail-density.zip"
+    ],
+    "sha256": "34edfc9baa3329539c8280126ecae84bbf3fa3ec741eba0484f4f08cee592bc2",
+    "bytes": 2979,
+    "created_utc": "2026-12-14T20:35:18.702863Z"
+  },
+  "TR-30-plateau-variation.zip": {
+    "parts": [
+      "archive/12-15/TR-30-plateau-variation.zip"
+    ],
+    "sha256": "b8fc98f192484aef88cc5a4eb88f49249d69e758e7a19ee6a2f01c1478e86a6f",
+    "bytes": 3107,
+    "created_utc": "2026-12-14T21:06:39.738494Z"
+  },
+  "TR-30-count-platform.zip": {
+    "parts": [
+      "archive/12-15/TR-30-count-platform.zip"
+    ],
+    "sha256": "45ea31b09209b991b2cba3c8b4b275801c256a187fcdb37dbb6b730fd2bad6b5",
+    "bytes": 3126,
+    "created_utc": "2026-12-14T21:34:36.132775Z"
+  },
+  "TR-30-near-platform-budget.zip": {
+    "parts": [
+      "archive/12-15/TR-30-near-platform-budget.zip"
+    ],
+    "sha256": "19f38080a12d1a5f1f02aad1efc4a4296feff95472e0e2728ab0f990f27f91e5",
+    "bytes": 2636,
+    "created_utc": "2026-12-14T22:03:55.905134Z"
+  },
+  "TR-30-interior-cut-transport.zip": {
+    "parts": [
+      "archive/12-15/TR-30-interior-cut-transport.zip"
+    ],
+    "sha256": "7cc94609e48ff2a6a71a53c54b1c8a7e925a8432b42d9a429fcc524dcfdb07db",
+    "bytes": 2955,
+    "created_utc": "2026-12-14T22:35:43.776300Z"
+  },
+  "TR-30-shared-chain-budget.zip": {
+    "parts": [
+      "archive/12-15/TR-30-shared-chain-budget.zip"
+    ],
+    "sha256": "560f2c2269585a8641ec951026d772371ce3310ff58acfef8e501d94e54a0beb",
+    "bytes": 3046,
+    "created_utc": "2026-12-14T23:04:37.042599Z"
+  },
+  "TR-30-additive-middle-gap.zip": {
+    "parts": [
+      "archive/12-15/TR-30-additive-middle-gap.zip"
+    ],
+    "sha256": "cbbbbba18dee243c4cfeac7871f0058bf63d37632beb9f87185f95796ea4ae9b",
+    "bytes": 2920,
+    "created_utc": "2026-12-14T23:36:18.539336Z"
+  },
+  "TR-30-atom-reverse.zip": {
+    "parts": [
+      "archive/12-15/TR-30-atom-reverse.zip"
+    ],
+    "sha256": "6815588c3ee15ba60b7544d7f669479154be9cfdbdfd20272be7783d834a44f0",
+    "bytes": 2547,
+    "created_utc": "2026-12-15T00:04:33.274305Z"
+  },
+  "TR-30-multi-atom-cut.zip": {
+    "parts": [
+      "archive/12-15/TR-30-multi-atom-cut.zip"
+    ],
+    "sha256": "00ba42e14fee0d302e315735cba7b9f3b87031438afbd2c4c5c2201a558f89ee",
+    "bytes": 2676,
+    "created_utc": "2026-12-15T00:50:52.038851Z"
+  },
+  "TR-30-two-threshold-cut.zip": {
+    "parts": [
+      "archive/12-15/TR-30-two-threshold-cut.zip"
+    ],
+    "sha256": "453ed5a762c9a7f088031cf8d555747665e8e51f890d7d9b333bf48bdc6c208d",
+    "bytes": 1878,
+    "created_utc": "2026-12-15T01:08:10.483800Z"
+  },
+  "TR-30-global-integration.zip": {
+    "parts": [
+      "archive/12-15/TR-30-global-integration.zip"
+    ],
+    "sha256": "2c26f8aa9b8a5a69335c90afb95e771a5e3057514bde45bf996f4b27c7aeb8b1",
+    "bytes": 4555,
+    "created_utc": "2026-12-15T01:20:24.828778Z"
+  },
+  "TR-30-monotone-relax.zip": {
+    "parts": [
+      "archive/12-15/TR-30-monotone-relax.zip"
+    ],
+    "sha256": "7bbe1855a1d5eea71dd8e05f81e76f2664d911a8df9827217fae20debfa30c08",
+    "bytes": 5170,
+    "created_utc": "2026-12-15T01:41:15.845498Z"
+  },
+  "TR-30-subcritical-relaxation.zip": {
+    "parts": [
+      "archive/12-15/TR-30-subcritical-relaxation.zip"
+    ],
+    "sha256": "2e409d0d1905dc4aaf997cd4bf724f1688722739f911da3572d74ae1e80cad28",
+    "bytes": 5219,
+    "created_utc": "2026-12-15T02:06:39.156067Z"
+  },
+  "TR-30-stationary-relaxation.zip": {
+    "parts": [
+      "archive/12-15/TR-30-stationary-relaxation.zip"
+    ],
+    "sha256": "01e7d91db3248e3f1b5b967f627f75cb6565e8b4b06da8e26ba134f5ca373773",
+    "bytes": 5071,
+    "created_utc": "2026-12-15T02:36:23.315999Z"
+  },
+  "TR-30-additive-closure.zip": {
+    "parts": [
+      "archive/12-15/TR-30-additive-closure.zip"
+    ],
+    "sha256": "60a7f790d7b0b30356db2accc15bb6fea1ac1f813b080b79f5bca552b2104bd6",
+    "bytes": 3532,
+    "created_utc": "2026-12-15T03:06:22.262393Z"
+  },
+  "TR-30-finite-additive-rate.zip": {
+    "parts": [
+      "archive/12-15/TR-30-finite-additive-rate.zip"
+    ],
+    "sha256": "3f8ca7a080ec0fd4273a5822478d089d22157b0b02f2c88c59c6fa3374b5ad3b",
+    "bytes": 4704,
+    "created_utc": "2026-12-15T03:34:20.274421Z"
+  },
+  "TR-30-cycle-repair.zip": {
+    "parts": [
+      "archive/12-15/TR-30-cycle-repair.zip"
+    ],
+    "sha256": "224f4bdc2be204b48190fdec35c819bf8dd63641e4008fcb8adf71be64764fac",
+    "bytes": 3969,
+    "created_utc": "2026-12-15T04:05:32.614897Z"
+  },
+  "TR-30-fixed-copula-repair.zip": {
+    "parts": [
+      "archive/12-15/TR-30-fixed-copula-repair.zip"
+    ],
+    "sha256": "5a539be7452cfde9d08fff260768541688d50f11d4037beff931846d6ea3bf9d",
+    "bytes": 6851,
+    "created_utc": "2026-12-15T04:37:07.601311Z"
+  },
+  "TR-30-robust-cycle-certificate.zip": {
+    "parts": [
+      "archive/12-15/TR-30-robust-cycle-certificate.zip"
+    ],
+    "sha256": "812bf61dda10a746e7ed8e1cd6ce07eb5f0e2a05e2001669c7a827a9e627a1b0",
+    "bytes": 5147,
+    "created_utc": "2026-12-15T05:04:44.341993Z"
+  },
+  "TR-30-two-sided-cycle-hierarchy.zip": {
+    "parts": [
+      "archive/12-15/TR-30-two-sided-cycle-hierarchy.zip"
+    ],
+    "sha256": "5ddfd0390c14e7b198b6a64b24d387c30c917a405bbde1e946e90b7ebc147e97",
+    "bytes": 4010,
+    "created_utc": "2026-12-15T05:36:35.498295Z"
+  },
+  "TR-30-sharp-nonadditive-cycle.zip": {
+    "parts": [
+      "archive/12-15/TR-30-sharp-nonadditive-cycle.zip"
+    ],
+    "sha256": "7a80e4c39fda9f474239d99287b0b0c0badd7ddadaf8368658cbb44c2173459d",
+    "bytes": 2990,
+    "created_utc": "2026-12-15T06:11:44.366058Z"
+  },
+  "TR-30-query-cut-cancellation.zip": {
+    "parts": [
+      "archive/12-15/TR-30-query-cut-cancellation.zip"
+    ],
+    "sha256": "13b7eec94874377fcc7ebaa794dffbe4f607063edc441d45a2d17d2891152e5b",
+    "bytes": 3385,
+    "created_utc": "2026-12-15T06:38:19.433261Z"
+  },
+  "TR-30-paired-level-realization.zip": {
+    "parts": [
+      "archive/12-15/TR-30-paired-level-realization.zip"
+    ],
+    "sha256": "c4e84274554e9d2d3fb5ae04193e0bc917c9596f4818ee2e95c8191a4b7840a2",
+    "bytes": 3929,
+    "created_utc": "2026-12-15T07:05:36.711040Z"
+  },
+  "TR-30-common-gap-obstruction.zip": {
+    "parts": [
+      "archive/12-15/TR-30-common-gap-obstruction.zip"
+    ],
+    "sha256": "76ee8a37eea42e3498c2f094e65420f5bf6eb744d4201d1201514fbd124eab4d",
+    "bytes": 3036,
+    "created_utc": "2026-12-15T07:35:31.570230Z"
+  },
+  "TR-30-weighted-chain-repair.zip": {
+    "parts": [
+      "archive/12-15/TR-30-weighted-chain-repair.zip"
+    ],
+    "sha256": "589680adee5479763bb4e0cf098acb572e0139fd06e72319f2a5e5446c84b18e",
+    "bytes": 3740,
+    "created_utc": "2026-12-15T08:07:09.902996Z"
+  },
+  "TR-30-exact-envelope-reduction.zip": {
+    "parts": [
+      "archive/12-15/TR-30-exact-envelope-reduction.zip"
+    ],
+    "sha256": "706b1a0267ded1b98c31bd971ac3e5fa57b6b480920276a9a37d6a5383664459",
+    "bytes": 3489,
+    "created_utc": "2026-12-15T08:34:42.226308Z"
+  },
+  "TR-30-mixed-coefficient-alignment.zip": {
+    "parts": [
+      "archive/12-15/TR-30-mixed-coefficient-alignment.zip"
+    ],
+    "sha256": "e8726d3dac5db4b929129d58e098d57e6dac588f0119e211be7a7ef7985df556",
+    "bytes": 2626,
+    "created_utc": "2026-12-15T09:04:35.186649Z"
+  },
+  "TR-30-mixed-linear-payment-obstruction.zip": {
+    "parts": [
+      "archive/12-15/TR-30-mixed-linear-payment-obstruction.zip"
+    ],
+    "sha256": "83308ce7429da7a8b13bde02efbfa63ca41cd57d99483e67834db42eeb58201e",
+    "bytes": 3114,
+    "created_utc": "2026-12-15T09:36:31.386955Z"
+  },
+  "TR-30-mixed-joint-debit.zip": {
+    "parts": [
+      "archive/12-15/TR-30-mixed-joint-debit.zip"
+    ],
+    "sha256": "f986cb313c09832dd852781184e14bdee931ab0fb004ce2c61a4f463bf7bf9ba",
+    "bytes": 2721,
+    "created_utc": "2026-12-15T10:05:43.079142Z"
+  },
+  "TR-30-mixed-cross-split.zip": {
+    "parts": [
+      "archive/12-15/TR-30-mixed-cross-split.zip"
+    ],
+    "sha256": "07175bd60425b115a9a3375ecb8674608bb6370a4c44e61ca238d66cac0fe334",
+    "bytes": 3400,
+    "created_utc": "2026-12-15T10:36:30.023148Z"
+  },
+  "TR-30-mixed-c1-saturation.zip": {
+    "parts": [
+      "archive/12-15/TR-30-mixed-c1-saturation.zip"
+    ],
+    "sha256": "fae3c775b45d1cabc9aed7817b11c67de24d19ab5a40e8839339c9e74a6925ca",
+    "bytes": 3280,
+    "created_utc": "2026-12-15T11:05:33.272476Z"
+  },
+  "TR-30-cubic-root-sharpness.zip": {
+    "parts": [
+      "archive/12-15/TR-30-cubic-root-sharpness.zip"
+    ],
+    "sha256": "94d99c68d4a13601ac244d6ae72faf4a4728eb1087e4271b829a9bea30b05ca7",
+    "bytes": 2948,
+    "created_utc": "2026-12-15T11:35:16.190742Z"
+  },
+  "TR-30-core-insertion-stability.zip": {
+    "parts": [
+      "archive/12-15/TR-30-core-insertion-stability.zip"
+    ],
+    "sha256": "25fa993f99620ca2ce9af395428b030bcefa7314aa6f29c407cc315153cc473c",
+    "bytes": 2703,
+    "created_utc": "2026-12-15T12:06:16.846533Z"
+  },
+  "TR-30-core-tail-cubic.zip": {
+    "parts": [
+      "archive/12-15/TR-30-core-tail-cubic.zip"
+    ],
+    "sha256": "4d70ee1fba7a57216c793afe42afbba4d32c9158d3f3b12df42bec0a844d507b",
+    "bytes": 3338,
+    "created_utc": "2026-12-15T12:26:25.436415Z"
+  },
+  "TR-30-core-four-point.zip": {
+    "parts": [
+      "archive/12-15/TR-30-core-four-point.zip"
+    ],
+    "sha256": "79916318faa4f51d0a91a41211446460f36702b99d00396805910ae3fdac7048",
+    "bytes": 3572,
+    "created_utc": "2026-12-15T12:27:49.591455Z"
+  },
+  "TR-30-balanced-endpoint.zip": {
+    "parts": [
+      "archive/12-15/TR-30-balanced-endpoint.zip"
+    ],
+    "sha256": "46529ae3c12c19e9c2bf9e673d48688b8f5ff31e0a7af5a6163cd470b47d86c1",
+    "bytes": 3554,
+    "created_utc": "2026-12-15T13:04:38.818439Z"
+  },
+  "TR-30-endpoint-cardinality.zip": {
+    "parts": [
+      "archive/12-15/TR-30-endpoint-cardinality.zip"
+    ],
+    "sha256": "a673639e1ccaf49cd9b942f5463875b5f451dad3d90e5a222dd64d7beb16aa74",
+    "bytes": 3059,
+    "created_utc": "2026-12-15T13:35:21.580557Z"
+  },
+  "TR-30-endpoint-marked-cycle.zip": {
+    "parts": [
+      "archive/12-15/TR-30-endpoint-marked-cycle.zip"
+    ],
+    "sha256": "68fafa63a70f1cb052d56352ae107ab0a76cf729779664393d7db6539b510e82",
+    "bytes": 2589,
+    "created_utc": "2026-12-15T14:06:09.308869Z"
+  },
+  "TR-30-endpoint-threshold-relax.zip": {
+    "parts": [
+      "archive/12-15/TR-30-endpoint-threshold-relax.zip"
+    ],
+    "sha256": "e5a3c04f72867b6c61028488df4c87d8245e50931d080a5b76e7415d1e3d33de",
+    "bytes": 2750,
+    "created_utc": "2026-12-15T14:35:18.043493Z"
+  },
+  "TR-30-endpoint-increasing-density.zip": {
+    "parts": [
+      "archive/12-15/TR-30-endpoint-increasing-density.zip"
+    ],
+    "sha256": "97b4f08662be5c6852008f924e8594436d6e11b73863f91f58020ce97546f5e9",
+    "bytes": 2431,
+    "created_utc": "2026-12-15T15:06:30.221358Z"
+  },
+  "TR-30-endpoint-completion-gap.zip": {
+    "parts": [
+      "archive/12-15/TR-30-endpoint-completion-gap.zip"
+    ],
+    "sha256": "4dce2f328ec1c56c0a0b17963e5a3d9c7e9b06dfba299aa8f69a4d083db66a28",
+    "bytes": 2508,
+    "created_utc": "2026-12-15T15:36:23.274681Z"
+  },
+  "TR-30-endpoint-shell-peeling.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-shell-peeling.zip"
+    ],
+    "sha256": "172a9a40d84e07fcfea0d86e238bdf83e4e0c715042978971557a94b64d0e58c",
+    "bytes": 2493,
+    "created_utc": "2026-12-15T16:04:49.864405Z"
+  },
+  "TR-30-endpoint-separated-block.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-separated-block.zip"
+    ],
+    "sha256": "27e05e96125fd4ea68338807f094cdd8c980e59f9b8c07953f64fa1a21bb39d3",
+    "bytes": 3679,
+    "created_utc": "2026-12-15T16:35:56.177765Z"
+  },
+  "TR-30-endpoint-rank-saturation.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-rank-saturation.zip"
+    ],
+    "sha256": "97969f729158cf2fbe920029093645f4611fe572c6d5fa8845e140a28d9ef673",
+    "bytes": 2778,
+    "created_utc": "2026-12-15T17:05:12.825953Z"
+  },
+  "TR-30-endpoint-rank-linear.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-rank-linear.zip"
+    ],
+    "sha256": "52c3935080fcffc6be951da9b99c89dd4e775d189828f79665a62e6f03bb4410",
+    "bytes": 2540,
+    "created_utc": "2026-12-15T17:35:34.113869Z"
+  },
+  "TR-30-endpoint-sample-hierarchy.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-sample-hierarchy.zip"
+    ],
+    "sha256": "8e427215a141183aba4e468cc576f338de574ce53440109802e6ab62bfc002b7",
+    "bytes": 3057,
+    "created_utc": "2026-12-15T18:04:18.591090Z"
+  },
+  "TR-30-endpoint-unbiased-obstruction.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-unbiased-obstruction.zip"
+    ],
+    "sha256": "75d4514e4fad009cbabe89389db5521f93e0df3b45c018833345a9208aafa81c",
+    "bytes": 2901,
+    "created_utc": "2026-12-15T18:34:45.177210Z"
+  },
+  "TR-30-core-saturation-nonattainment.zip": {
+    "parts": [
+      "archive/12-16/TR-30-core-saturation-nonattainment.zip"
+    ],
+    "sha256": "cab9cf5d029299d83bc4d6b1910cb6ebd8459d11f127d72d76524e2d10d82bbc",
+    "bytes": 2613,
+    "created_utc": "2026-12-15T19:06:30.677940Z"
+  },
+  "TR-30-core-saturation-collapse.zip": {
+    "parts": [
+      "archive/12-16/TR-30-core-saturation-collapse.zip"
+    ],
+    "sha256": "ddb33e30e9aa049a6484a02ed0a82c63dafe82e758bf123f560f31f9894750fb",
+    "bytes": 2456,
+    "created_utc": "2026-12-15T19:34:50.406448Z"
+  },
+  "TR-30-mixed-collapse-repayment.zip": {
+    "parts": [
+      "archive/12-16/TR-30-mixed-collapse-repayment.zip"
+    ],
+    "sha256": "be2ee1385724bfea7d3e6a06ec4f3f90ee9630fc6a903683521c7166ae28fc9e",
+    "bytes": 2652,
+    "created_utc": "2026-12-15T20:03:53.296682Z"
+  },
+  "TR-30-mixed-collapse-origin.zip": {
+    "parts": [
+      "archive/12-16/TR-30-mixed-collapse-origin.zip"
+    ],
+    "sha256": "3ee68a8c20a443e308d6937502e4400995f54ea248582caa0fab30bb1b2d5093",
+    "bytes": 2804,
+    "created_utc": "2026-12-15T20:35:22.659100Z"
+  },
+  "TR-30-core-median-normalization.zip": {
+    "parts": [
+      "archive/12-16/TR-30-core-median-normalization.zip"
+    ],
+    "sha256": "033b2e827226a7ebcea897d17a384ea47b850ad392676b0f43af0b0dc829288c",
+    "bytes": 2343,
+    "created_utc": "2026-12-15T21:06:23.657448Z"
+  },
+  "TR-30-mixed-axis-directional.zip": {
+    "parts": [
+      "archive/12-16/TR-30-mixed-axis-directional.zip"
+    ],
+    "sha256": "840bedcb8c4d12833c986f3dcf8821f847bcb62744f20ce3fbcb4ca42f6dcce4",
+    "bytes": 2665,
+    "created_utc": "2026-12-15T21:36:11.732914Z"
+  },
+  "TR-30-core-collapse-complete.zip": {
+    "parts": [
+      "archive/12-16/TR-30-core-collapse-complete.zip"
+    ],
+    "sha256": "382b02969002a1fd15e68a0f46395e773d73178a3db78c0c040dd3445242455f",
+    "bytes": 2832,
+    "created_utc": "2026-12-15T22:05:30.323214Z"
+  },
+  "TR-30-core-collapse-rate.zip": {
+    "parts": [
+      "archive/12-16/TR-30-core-collapse-rate.zip"
+    ],
+    "sha256": "c718536a5e61b338a75ab99df09f08ddd5f10ab737ae0507095f1ff4943dd727",
+    "bytes": 3016,
+    "created_utc": "2026-12-15T22:36:18.323619Z"
+  },
+  "TR-30-rank-bias-budget.zip": {
+    "parts": [
+      "archive/12-16/TR-30-rank-bias-budget.zip"
+    ],
+    "sha256": "d673f4f9a096462986f3ecdbf38ca00dbc6e795363ded6e4d77d734bc6dda242",
+    "bytes": 2875,
+    "created_utc": "2026-12-15T23:05:56.309535Z"
+  },
+  "TR-30-rank-prefix-budget.zip": {
+    "parts": [
+      "archive/12-16/TR-30-rank-prefix-budget.zip"
+    ],
+    "sha256": "411cb17e778ab230f3031a71140201761f01dfa92ab9860faf75a0110cae33b1",
+    "bytes": 2771,
+    "created_utc": "2026-12-15T23:35:00.626134Z"
+  },
+  "TR-30-rank-prefix-low-axes.zip": {
+    "parts": [
+      "archive/12-16/TR-30-rank-prefix-low-axes.zip"
+    ],
+    "sha256": "999a5701f4106fb48165b2d89edae6ee79892c19b7f87b18b2fba98d93165731",
+    "bytes": 2912,
+    "created_utc": "2026-12-16T00:05:37.955082Z"
+  },
+  "TR-30-signed-two-tail.zip": {
+    "parts": [
+      "archive/12-16/TR-30-signed-two-tail.zip"
+    ],
+    "sha256": "c5a0dc545c1cd4a3970f6c39a11f75c51ca6a0dd649a11761a95a7ad28a00676",
+    "bytes": 3141,
+    "created_utc": "2026-12-16T00:35:33.357873Z"
+  },
+  "TR-30-southwest-repayment.zip": {
+    "parts": [
+      "archive/12-16/TR-30-southwest-repayment.zip"
+    ],
+    "sha256": "12156b0f10f88316aac09665c33d22bf140c83389f76459b9832b5c9e4d4d2a4",
+    "bytes": 2767,
+    "created_utc": "2026-12-16T01:05:08.088963Z"
+  },
+  "TR-30-three-tail-joint.zip": {
+    "parts": [
+      "archive/12-16/TR-30-three-tail-joint.zip"
+    ],
+    "sha256": "65d48f94c0488f62a314984df1c989dfae7159aac2ba3dc634893758b512ed74",
+    "bytes": 3085,
+    "created_utc": "2026-12-16T01:36:02.455869Z"
+  },
+  "TR-30-pure-core-tangent.zip": {
+    "parts": [
+      "archive/12-16/TR-30-pure-core-tangent.zip"
+    ],
+    "sha256": "4e003a50e3d9595488c1aa46fee7bcdce9fad9c521b0199f0feb3f8635e17131",
+    "bytes": 2807,
+    "created_utc": "2026-12-16T02:06:28.495025Z"
+  },
+  "TR-30-tangent-mixed.zip": {
+    "parts": [
+      "archive/12-16/TR-30-tangent-mixed.zip"
+    ],
+    "sha256": "9736320ad23b3f6f6575f2653594806b44b765a00332d0f8172d69d07737027a",
+    "bytes": 2972,
+    "created_utc": "2026-12-16T02:36:37.098831Z"
+  },
+  "TR-30-two-tail-scale-kernel.zip": {
+    "parts": [
+      "archive/12-16/TR-30-two-tail-scale-kernel.zip"
+    ],
+    "sha256": "6298f0f7ec84fb4385ef30aaa48f23ef8ab5669cf7fe59331123b4d6f7bd28ac",
+    "bytes": 2622,
+    "created_utc": "2026-12-16T03:04:25.346047Z"
+  },
+  "TR-30-robust-core-mixed-rate.zip": {
+    "parts": [
+      "archive/12-16/TR-30-robust-core-mixed-rate.zip"
+    ],
+    "sha256": "7184f6223aa071e3ddad7ca587f2ce677bc131722aeeb967eaefef005ac6c66a",
+    "bytes": 3117,
+    "created_utc": "2026-12-16T03:36:32.556127Z"
+  },
+  "TR-30-sharp-parent-C2.zip": {
+    "parts": [
+      "archive/12-16/TR-30-sharp-parent-C2.zip"
+    ],
+    "sha256": "0820705c2fd2b5b43f3e64d805440292631cb1008dcb76fa20c94e91cab4b0cd",
+    "bytes": 2732,
+    "created_utc": "2026-12-16T04:06:31.737190Z"
+  },
+  "TR-30-C2-common-asymmetry.zip": {
+    "parts": [
+      "archive/12-16/TR-30-C2-common-asymmetry.zip"
+    ],
+    "sha256": "6bb0cb84309cf402838884437e7dfd5de3e2bf837b95b86f4fef4dd13af226f3",
+    "bytes": 2851,
+    "created_utc": "2026-12-16T04:34:32.403140Z"
+  },
+  "TR-30-endpoint-order-baseline.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-order-baseline.zip"
+    ],
+    "sha256": "0b5043b75b1fa1a471c5bb11693e68561677ce5d73b25909ca48e375815bbac3",
+    "bytes": 4074,
+    "created_utc": "2026-12-16T05:07:06.470274Z"
+  },
+  "TR-30-endpoint-peeling-exact.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-peeling-exact.zip"
+    ],
+    "sha256": "59a209be8433f1a6df11c9d33a78979c3b8ca31c0fe9e23e11f88e801edf55a3",
+    "bytes": 3523,
+    "created_utc": "2026-12-16T05:35:37.854842Z"
+  },
+  "TR-30-endpoint-pair-peeling.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-pair-peeling.zip"
+    ],
+    "sha256": "4e114ad05dbceb83c285ed1b404f78756cf04077affc4ba4a2ae8e0f5de39643",
+    "bytes": 2686,
+    "created_utc": "2026-12-16T06:07:24.631774Z"
+  },
+  "TR-30-endpoint-shell-recurrence.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-shell-recurrence.zip"
+    ],
+    "sha256": "d36296e6c7a36d94a99d00e1cafb9109bc97a43719e3876bc8567966b4ff5cc4",
+    "bytes": 2158,
+    "created_utc": "2026-12-16T06:35:19.766353Z"
+  },
+  "TR-30-endpoint-cross-shell-density.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-cross-shell-density.zip"
+    ],
+    "sha256": "06bf395f7ac634b51babaab07c1df5615197a672ef7387ba8505162fc2c26d38",
+    "bytes": 2642,
+    "created_utc": "2026-12-16T07:07:45.655676Z"
+  },
+  "TR-30-endpoint-exact-padding.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-exact-padding.zip"
+    ],
+    "sha256": "86c85061631fb14cb394cb99c4d23657ceae8f7490fc137037f87245cb771477",
+    "bytes": 2951,
+    "created_utc": "2026-12-16T07:37:45.889044Z"
+  },
+  "TR-30-endpoint-assignment-envelope.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-assignment-envelope.zip"
+    ],
+    "sha256": "80644c7fb09d094cea36adaef9be61bb18bd25bac3539726635ed6e1bea538d3",
+    "bytes": 4240,
+    "created_utc": "2026-12-16T08:05:13.076975Z"
+  },
+  "TR-30-endpoint-two-coordinate.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-two-coordinate.zip"
+    ],
+    "sha256": "20b56d02d2800b681b3be1bef0d80f7d8c24e1bfd7189ddea8a0012795c2a25f",
+    "bytes": 5629,
+    "created_utc": "2026-12-16T08:34:30.847210Z"
+  },
+  "TR-30-endpoint-zero-attachment.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-zero-attachment.zip"
+    ],
+    "sha256": "5ab2e66f5d5713155f8510a6e2dfe28dbe621ca500d02d5dcda93add7eee18c9",
+    "bytes": 2739,
+    "created_utc": "2026-12-16T09:06:14.898900Z"
+  },
+  "TR-30-endpoint-positive-attachment.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-positive-attachment.zip"
+    ],
+    "sha256": "150955f116179d70cd444de2392f5c8b0af3b198f62a1ec68c6a846c7d8a8858",
+    "bytes": 5354,
+    "created_utc": "2026-12-16T09:34:03.616794Z"
+  },
+  "TR-30-endpoint-reflection.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-reflection.zip"
+    ],
+    "sha256": "bfeaa41e02636419202dee47e2b25cb1a71933f9b3cb284cd60b868cecf19db6",
+    "bytes": 2758,
+    "created_utc": "2026-12-16T10:05:48.333293Z"
+  },
+  "TR-30-endpoint-two-obstructions.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-two-obstructions.zip"
+    ],
+    "sha256": "37291fe5edf12e490f9731ba9e0144b4f71b5a9f8377e0ac426e32a5ddb8161c",
+    "bytes": 2410,
+    "created_utc": "2026-12-16T10:37:02.333897Z"
+  },
+  "TR-30-endpoint-generic-reroute.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-generic-reroute.zip"
+    ],
+    "sha256": "41becd9af1b510330f65ba0ed6edccda38bc2f150604bc7ce093974188edc670",
+    "bytes": 2548,
+    "created_utc": "2026-12-16T11:04:44.113828Z"
+  },
+  "TR-30-endpoint-stretch-obstruction.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-stretch-obstruction.zip"
+    ],
+    "sha256": "1d572f46754f87bae7fd6b576ac37bd8c2f1aa95e3a4557cb4614318c3675009",
+    "bytes": 2086,
+    "created_utc": "2026-12-16T11:37:15.738405Z"
+  },
+  "TR-30-endpoint-quadratic-stretch-loss.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-quadratic-stretch-loss.zip"
+    ],
+    "sha256": "3af6aca7aee0452edaa1d54d0937c1b974d5e34db9bf4e272660050397dd745f",
+    "bytes": 2670,
+    "created_utc": "2026-12-16T12:05:33.825976Z"
+  },
+  "TR-30-endpoint-marginal-transport.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-marginal-transport.zip"
+    ],
+    "sha256": "639980e5f496eeec1b244d37e19d6912cbf1d3cec4a73c8537bde6d1dda81b84",
+    "bytes": 3936,
+    "created_utc": "2026-12-16T12:35:46.984657Z"
+  },
+  "TR-30-endpoint-independent-transport-obstruction.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-independent-transport-obstruction.zip"
+    ],
+    "sha256": "42bdd245e5873840e5cb45691c37df50191266fdb5bf059a9e8c30ab5facac94",
+    "bytes": 3934,
+    "created_utc": "2026-12-16T13:06:50.829173Z"
+  },
+  "TR-30-endpoint-common-completion.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-common-completion.zip"
+    ],
+    "sha256": "673bf520e1a70b9f14621415ae0e563044a1d67cfce2f1181ecc2f3290319766",
+    "bytes": 4039,
+    "created_utc": "2026-12-16T13:35:56.984616Z"
+  },
+  "TR-30-endpoint-two-value-bound.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-two-value-bound.zip"
+    ],
+    "sha256": "3f37acf5a8c0c060529d09f1ae20e9b34711b3b59387a49f1422be527856c4c3",
+    "bytes": 2660,
+    "created_utc": "2026-12-16T14:06:54.291062Z"
+  },
+  "TR-30-endpoint-rounding-stability.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-rounding-stability.zip"
+    ],
+    "sha256": "ea03f787826c1577313094bbad12ffee6bd8288e7ce2021ebd4d6057e2f24c09",
+    "bytes": 2157,
+    "created_utc": "2026-12-16T14:35:30.924792Z"
+  },
+  "TR-30-endpoint-three-height-ledger.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-three-height-ledger.zip"
+    ],
+    "sha256": "ae47cf5649016ecf0e423ca2fb9557638e1d8a4ba7be9a57f26940c87aab0201",
+    "bytes": 3362,
+    "created_utc": "2026-12-16T15:07:38.551290Z"
+  },
+  "TR-30-endpoint-three-height-ledger(1).zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-three-height-ledger(1).zip"
+    ],
+    "sha256": "baaf72ecc0f4c03650199f00fdc1e2c3b2cc7dc21940922607896b2daf7794b2",
+    "bytes": 3725,
+    "created_utc": "2026-12-16T15:07:52.593600Z"
+  },
+  "TR-30-endpoint-support-gap.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-support-gap.zip"
+    ],
+    "sha256": "c254fc3570db3108f32f3d61c43ae0078e8af9d4af412b70daf28339e07b6dc6",
+    "bytes": 2829,
+    "created_utc": "2026-12-16T15:18:46.870497Z"
+  },
+  "TR-30-endpoint-edge-relaxation-obstruction.zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-edge-relaxation-obstruction.zip"
+    ],
+    "sha256": "d30937706bb6824bc08b1f663347e694e780bfbfb8a98593d280a51d22544152",
+    "bytes": 4745,
+    "created_utc": "2026-12-16T15:22:06.634735Z"
+  },
+  "TR-30-endpoint-support-gap(1).zip": {
+    "parts": [
+      "archive/12-16/TR-30-endpoint-support-gap(1).zip"
+    ],
+    "sha256": "3b00c20d484098a85d2bf12f38e82bc3c4be1a213ce4357091990cdd5a092c00",
+    "bytes": 3995,
+    "created_utc": "2026-12-16T15:24:46.925862Z"
+  },
+  "TR-30-2334-proof-bundle.zip": {
+    "parts": [
+      "archive/12-16/TR-30-2334-proof-bundle.zip"
+    ],
+    "sha256": "5427d3596c8b15c0e34acdea05135ab710201b0236b93d6f4e80afb35ad776f5",
+    "bytes": 23813,
+    "created_utc": "2026-12-16T15:24:56.485789Z"
+  },
+  "TR-30-2334-combined.zip": {
+    "parts": [
+      "archive/12-16/TR-30-2334-combined.zip"
+    ],
+    "sha256": "a85008c5463a33ff1b7b561bd6999ae6fcddef80fb9368bd6c317f96104698fa",
+    "bytes": 28993,
+    "created_utc": "2026-12-16T15:31:28.301639Z"
+  },
+  "TR-30-main-theorem.zip": {
+    "parts": [
+      "archive/12-16/TR-30-main-theorem.zip"
+    ],
+    "sha256": "ecd3b68964b444be6d9a95340f875aa933a857e50349c22e9176e7da979f687c",
+    "bytes": 25843,
+    "created_utc": "2026-12-16T15:40:10.653113Z"
+  },
+  "TR-30-main-theorem(1).zip": {
+    "parts": [
+      "archive/12-16/TR-30-main-theorem(1).zip"
+    ],
+    "sha256": "39209e5cc6f5bb5b643f9d64820548906a86d8f68a572463c0e7c9cfe70f8369",
+    "bytes": 28262,
+    "created_utc": "2026-12-16T15:40:16.787166Z"
+  },
+  "TR-30-final-rectangular-limit.zip": {
+    "parts": [
+      "archive/12-16/TR-30-final-rectangular-limit.zip"
+    ],
+    "sha256": "2a2d8a3847ec91e3a269f88b1f2399415c3e52bad7808208bd85a24873d0aa7d",
+    "bytes": 46247,
+    "created_utc": "2026-12-16T15:43:38.806073Z"
+  },
+  "TR-30-finite-flag-DP.zip": {
+    "parts": [
+      "archive/12-17/TR-30-finite-flag-DP.zip"
+    ],
+    "sha256": "f92309394a64cc157a63f653257bab2b33e18798218d7d5a7bb5b8499bc67834",
+    "bytes": 3981,
+    "created_utc": "2026-12-16T16:01:55.026753Z"
+  },
+  "TR-30-finite-prefix-refund.zip": {
+    "parts": [
+      "archive/12-17/TR-30-finite-prefix-refund.zip"
+    ],
+    "sha256": "c8f0ca669208162c6435c7f41d66b1bf1b2fb717a810922b592fa7af257517e3",
+    "bytes": 37724,
+    "created_utc": "2026-12-16T16:05:56.214066Z"
+  },
+  "TR-30-standard-symmetric-exact.zip": {
+    "parts": [
+      "archive/12-17/TR-30-standard-symmetric-exact.zip"
+    ],
+    "sha256": "bbdcfb0ade00f1abdccc3e6bfac800f53d65f21887540cff8a943e8d6026bea2",
+    "bytes": 8629,
+    "created_utc": "2026-12-16T16:09:17.313457Z"
+  },
+  "TR-30-crossed-42.zip": {
+    "parts": [
+      "archive/12-17/TR-30-crossed-42.zip"
+    ],
+    "sha256": "9a58bce1a043d5bc31666a95ec673c0e81e736856ece66dd0237ebe245c470ec",
+    "bytes": 104496,
+    "created_utc": "2026-12-16T16:13:10.002816Z"
+  },
+  "TR-30-standard-rectangular-exact.zip": {
+    "parts": [
+      "archive/12-17/TR-30-standard-rectangular-exact.zip"
+    ],
+    "sha256": "1e0ebed147cc00d348b6d85c4a1da22ef7d087def922c5d256b3c5948371a1cb",
+    "bytes": 15802,
+    "created_utc": "2026-12-16T16:14:48.172959Z"
+  },
+  "TR-30-symmetric-sharp-linear.zip": {
+    "parts": [
+      "archive/12-17/TR-30-symmetric-sharp-linear.zip"
+    ],
+    "sha256": "25afd53a28c1e67c0a5539671f28fbebb65fc42358663e0fb8b3daea2e7f240f",
+    "bytes": 47814,
+    "created_utc": "2026-12-16T16:23:11.479695Z"
+  },
+  "TR-30-symmetric-all-prefix-exact.zip": {
+    "parts": [
+      "archive/12-17/TR-30-symmetric-all-prefix-exact.zip"
+    ],
+    "sha256": "cb0f2bd7e291909ccc1ce1f9cc8aad33c208297c14545e7fa996a6d03a78d54d",
+    "bytes": 67429,
+    "created_utc": "2026-12-16T16:25:21.272373Z"
+  },
+  "TR-30-rectangular-interior-linear.zip": {
+    "parts": [
+      "archive/12-17/TR-30-rectangular-interior-linear.zip"
+    ],
+    "sha256": "61653537bf6b8cb9de8b5f7240168d3d22273607cddbe4179dab838631770264",
+    "bytes": 49698,
+    "created_utc": "2026-12-16T16:33:20.468378Z"
+  },
+  "TR-30-symmetric-exact-large-r.zip": {
+    "parts": [
+      "archive/12-17/TR-30-symmetric-exact-large-r.zip"
+    ],
+    "sha256": "a3fdc441de43905adb4f2078a889fd7f0221389cb37d6775e2ef1a1f93d5c2c3",
+    "bytes": 51312,
+    "created_utc": "2026-12-16T16:35:15.550935Z"
+  },
+  "TR-30-symmetric-exact-from-4096.zip": {
+    "parts": [
+      "archive/12-17/TR-30-symmetric-exact-from-4096.zip"
+    ],
+    "sha256": "853d72123a3443eba2d0f5e2a3fd2881816c3d2670c9446f7635230bef89081a",
+    "bytes": 55621,
+    "created_utc": "2026-12-16T16:40:00.663955Z"
+  },
+  "TR-30-three-axis-short-response.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-axis-short-response.zip"
+    ],
+    "sha256": "f754bb92a599a6fb5f50f75dbedca1c2554a81e1411a04999cf17b8ea3383d48",
+    "bytes": 58856,
+    "created_utc": "2026-12-16T16:40:01.478029Z"
+  },
+  "TR-30-rotating-sharp.zip": {
+    "parts": [
+      "archive/12-17/TR-30-rotating-sharp.zip"
+    ],
+    "sha256": "391eb5aba849030dddb4347c1fdf745cdfc1e6eb0b55eb59e681dbc20a48f238",
+    "bytes": 53392,
+    "created_utc": "2026-12-16T16:45:35.753910Z"
+  },
+  "TR-30-symmetric-exact-from-262.zip": {
+    "parts": [
+      "archive/12-17/TR-30-symmetric-exact-from-262.zip"
+    ],
+    "sha256": "cdd04debaa27cb1d504b162b687186a5d1a84279e738fd7fe842083367490283",
+    "bytes": 62357,
+    "created_utc": "2026-12-16T16:46:46.547018Z"
+  },
+  "TR-30-simplex-pure-faces.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-pure-faces.zip"
+    ],
+    "sha256": "0c33dc76a908cf90790dd9a7ed57beed1d8808023e1214738b9b7b8dee8942a6",
+    "bytes": 56618,
+    "created_utc": "2026-12-16T16:49:01.042951Z"
+  },
+  "TR-30-symmetric-exact-finite-interval.zip": {
+    "parts": [
+      "archive/12-17/TR-30-symmetric-exact-finite-interval.zip"
+    ],
+    "sha256": "2e09f9a281161d456f9cb44c98344ae61b718ae031874bc918328bb29d793b08",
+    "bytes": 178302,
+    "created_utc": "2026-12-16T16:54:56.055413Z"
+  },
+  "TR-30-simplex-mixed.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-mixed.zip"
+    ],
+    "sha256": "41dbe5df6e26c428be38b477f1da8c05f5cfd2339d5142abf8c64f7ba7022c15",
+    "bytes": 60823,
+    "created_utc": "2026-12-16T16:56:26.432155Z"
+  },
+  "TR-30-symmetric-all-but-three.zip": {
+    "parts": [
+      "archive/12-17/TR-30-symmetric-all-but-three.zip"
+    ],
+    "sha256": "ae77a4e44392f888ed143b336a71cb37b24cd0e763e104e9a98c3207c1d8cb81",
+    "bytes": 196688,
+    "created_utc": "2026-12-16T16:57:30.424699Z"
+  },
+  "TR-30-simplex-shifted.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-shifted.zip"
+    ],
+    "sha256": "80c422b6c49fc6ea0ee56d2cbd32d17a7554e181303079c3a99281d6a3c6bc33",
+    "bytes": 64447,
+    "created_utc": "2026-12-16T16:59:14.594673Z"
+  },
+  "TR-30-symmetric-all-but-two.zip": {
+    "parts": [
+      "archive/12-17/TR-30-symmetric-all-but-two.zip"
+    ],
+    "sha256": "a23166400ef591a3b4a32ef5ac648fc9684e5a9d8d7394c00f0c511ae4126240",
+    "bytes": 199620,
+    "created_utc": "2026-12-16T16:59:28.260724Z"
+  },
+  "TR-30-symmetric-all-r-final.zip": {
+    "parts": [
+      "archive/12-17/TR-30-symmetric-all-r-final.zip"
+    ],
+    "sha256": "ed9a4cc04c935b1ec9eda669b261f6a96f8a61a913b5d3187553bf7b932b9638",
+    "bytes": 258228,
+    "created_utc": "2026-12-16T17:13:30.727785Z"
+  },
+  "TR-30-three-variable-dimensions-r1-to-r5.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-variable-dimensions-r1-to-r5.zip"
+    ],
+    "sha256": "5e3f40fb5a7244747d48747abb34833d196c7f872e694b64414c3eb0ca0e9b8d",
+    "bytes": 61182,
+    "created_utc": "2026-12-16T17:16:42.662133Z"
+  },
+  "TR-30-three-variable-dimensions-r1-to-r5-complete.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-variable-dimensions-r1-to-r5-complete.zip"
+    ],
+    "sha256": "8ae1a2c47dd4aef9c7b743b64fda4237cfb1681995097d90e01b5bf5206c0c86",
+    "bytes": 139483,
+    "created_utc": "2026-12-16T17:16:56.553750Z"
+  },
+  "TR-30-near-diagonal-sharp-stripe.zip": {
+    "parts": [
+      "archive/12-17/TR-30-near-diagonal-sharp-stripe.zip"
+    ],
+    "sha256": "ab642456f98bf345a3b20b1995ea0027a0e03664d10fa9821987b6ae84257db7",
+    "bytes": 70296,
+    "created_utc": "2026-12-16T17:19:02.181517Z"
+  },
+  "TR-30-simplex-pooled.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-pooled.zip"
+    ],
+    "sha256": "ec7b6ef09d40396d7c35ac0d738d805c57af2ac10296ec1851cce4c45403b8fe",
+    "bytes": 75729,
+    "created_utc": "2026-12-16T17:24:10.820471Z"
+  },
+  "TR-30-finite-linear-band.zip": {
+    "parts": [
+      "archive/12-17/TR-30-finite-linear-band.zip"
+    ],
+    "sha256": "b6b10a6cb8477fabe746e60563152863158f3122b7d3f8f2c4acd4cdacaba99c",
+    "bytes": 81462,
+    "created_utc": "2026-12-16T17:28:50.912043Z"
+  },
+  "TR-30-exact-linear-band.zip": {
+    "parts": [
+      "archive/12-17/TR-30-exact-linear-band.zip"
+    ],
+    "sha256": "86c6143474654e097bbb4309f782c134e4ded22c3da7ecf8b7d6028c414f7b10",
+    "bytes": 94978,
+    "created_utc": "2026-12-16T17:36:36.395965Z"
+  },
+  "TR-30-macro-codimension.zip": {
+    "parts": [
+      "archive/12-17/TR-30-macro-codimension.zip"
+    ],
+    "sha256": "9bbe588ea7988d27fac3174a6115bce45cd52dd42baa47a245c4b5fd31e8ce91",
+    "bytes": 107679,
+    "created_utc": "2026-12-16T17:44:56.423049Z"
+  },
+  "TR-30-growing-exact-band.zip": {
+    "parts": [
+      "archive/12-17/TR-30-growing-exact-band.zip"
+    ],
+    "sha256": "f1a200426805127354bd1bd305196392ca434db6ba9d213b37b84b8b1ea8d6bf",
+    "bytes": 113172,
+    "created_utc": "2026-12-16T17:47:44.170471Z"
+  },
+  "TR-30-simplex-ordinary.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-ordinary.zip"
+    ],
+    "sha256": "2c8f5ac4bac30deb7c812d99afa5b45d7ea3227de89f9a7a11a2d2a1226b0016",
+    "bytes": 92887,
+    "created_utc": "2026-12-16T17:47:50.118916Z"
+  },
+  "TR-30-three-halves-exact-band.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-halves-exact-band.zip"
+    ],
+    "sha256": "b8eedffaec74fdf1c9950256947b540afb03b51ea93b90b39bcde8c2ba4bf7d0",
+    "bytes": 126722,
+    "created_utc": "2026-12-16T17:55:13.567673Z"
+  },
+  "TR-30-simplex-high.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-high.zip"
+    ],
+    "sha256": "6ef3132d56f4d913e761d8480493ea984a69afeb8b265942571ba0a3f467c521",
+    "bytes": 97295,
+    "created_utc": "2026-12-16T17:55:15.492919Z"
+  },
+  "TR-30-simplex-single-square.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-single-square.zip"
+    ],
+    "sha256": "d277e91affe99eac10b4a8d7162d2b7157ec1185d3f38c11476fa1728007f1c6",
+    "bytes": 102264,
+    "created_utc": "2026-12-16T17:59:14.848173Z"
+  },
+  "TR-30-double-turn-exact-codimension.zip": {
+    "parts": [
+      "archive/12-17/TR-30-double-turn-exact-codimension.zip"
+    ],
+    "sha256": "85942bbcda44542f642240c2105cbaa76a109939e12374e9970781fcbff8fe5e",
+    "bytes": 137684,
+    "created_utc": "2026-12-16T18:05:00.754637Z"
+  },
+  "TR-30-macro-interior-exact.zip": {
+    "parts": [
+      "archive/12-17/TR-30-macro-interior-exact.zip"
+    ],
+    "sha256": "8fc91b063302137e1361f694aded902466789a7f368f333fe34ef694c341e623",
+    "bytes": 151003,
+    "created_utc": "2026-12-16T18:07:25.103987Z"
+  },
+  "TR-30-linear-exterior-exact.zip": {
+    "parts": [
+      "archive/12-17/TR-30-linear-exterior-exact.zip"
+    ],
+    "sha256": "f02730d84cf561dbf3957d364326dce96e1079a96f240bd02993ee395f840bc6",
+    "bytes": 159570,
+    "created_utc": "2026-12-16T18:14:32.344823Z"
+  },
+  "TR-30-rotation-frontier.zip": {
+    "parts": [
+      "archive/12-17/TR-30-rotation-frontier.zip"
+    ],
+    "sha256": "6ba222cb963796978ffd02ef81d55f0f93a59a99f382e1af47e19a8425142e6b",
+    "bytes": 65076,
+    "created_utc": "2026-12-16T18:21:18.654231Z"
+  },
+  "TR-30-thin-interior-exact.zip": {
+    "parts": [
+      "archive/12-17/TR-30-thin-interior-exact.zip"
+    ],
+    "sha256": "b6af3b873fcb03a801f7b636c681e6277028e4d149d226ae563c87c5e74bf503",
+    "bytes": 170576,
+    "created_utc": "2026-12-16T18:25:00.921848Z"
+  },
+  "TR-30-dominant-frontier.zip": {
+    "parts": [
+      "archive/12-17/TR-30-dominant-frontier.zip"
+    ],
+    "sha256": "a3043978c6043ffee3023d1804ba17ae1bddf6992be18b52fd19840a66a6a042",
+    "bytes": 67988,
+    "created_utc": "2026-12-16T18:25:02.020190Z"
+  },
+  "TR-30-simplex-live-lag.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-live-lag.zip"
+    ],
+    "sha256": "0039e326a5aed2b1503202c3eaa011e37b925dd8d4d44197e902fc177adc3ff1",
+    "bytes": 106966,
+    "created_utc": "2026-12-16T18:25:02.661704Z"
+  },
+  "TR-30-all-large-r-rectangles.zip": {
+    "parts": [
+      "archive/12-17/TR-30-all-large-r-rectangles.zip"
+    ],
+    "sha256": "64eea95006619e8514c36a3af9cffa12259711ca89f3768bd36487451aea1df7",
+    "bytes": 182501,
+    "created_utc": "2026-12-16T18:30:30.605846Z"
+  },
+  "TR-30-cube-global-causal.zip": {
+    "parts": [
+      "archive/12-17/TR-30-cube-global-causal.zip"
+    ],
+    "sha256": "a8ed5aea4876c309d88d404f50c53ebccb8b4264112fc579805db31caee1cc17",
+    "bytes": 114972,
+    "created_utc": "2026-12-16T18:30:31.388905Z"
+  },
+  "TR-30-effective-all-large-r.zip": {
+    "parts": [
+      "archive/12-17/TR-30-effective-all-large-r.zip"
+    ],
+    "sha256": "42efc3989f4733466812cedd981f95da23b453dd4aba0a42b0ac95678a86e905",
+    "bytes": 189031,
+    "created_utc": "2026-12-16T18:36:09.881354Z"
+  },
+  "TR-30-simplex-hook.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-hook.zip"
+    ],
+    "sha256": "1f0738895177005daa79ca5fa9db4425ebe3b9853c565d7e5c545743c5cb977c",
+    "bytes": 114439,
+    "created_utc": "2026-12-16T18:36:10.608715Z"
+  },
+  "TR-30-simplex-merge-variation.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-merge-variation.zip"
+    ],
+    "sha256": "f54fa3cc896661aeb67a70c73a2c2c1f70ac8d4b3712ac118866cfb2dcb6fccd",
+    "bytes": 3197,
+    "created_utc": "2026-12-16T18:41:14.423972Z"
+  },
+  "TR-30-local-support-ledger.zip": {
+    "parts": [
+      "archive/12-17/TR-30-local-support-ledger.zip"
+    ],
+    "sha256": "43b1ad33f621d2f369414726a2856b54f2b964e672d55b8c9aa336faacc66741",
+    "bytes": 200488,
+    "created_utc": "2026-12-16T18:44:38.343299Z"
+  },
+  "TR-30-simplex-causal-clock.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-causal-clock.zip"
+    ],
+    "sha256": "86bdb3e3cdb1d9625bf122f098fae76f3b009ef437e159b3523295fe526a8e73",
+    "bytes": 121794,
+    "created_utc": "2026-12-16T18:45:44.292829Z"
+  },
+  "TR-30-outer-interpolation.zip": {
+    "parts": [
+      "archive/12-17/TR-30-outer-interpolation.zip"
+    ],
+    "sha256": "17c8575608349f7277861281668aa612f06023177842b577afa5937871297bd8",
+    "bytes": 23727,
+    "created_utc": "2026-12-16T18:49:19.218381Z"
+  },
+  "TR-30-thickness-all-large-r.zip": {
+    "parts": [
+      "archive/12-17/TR-30-thickness-all-large-r.zip"
+    ],
+    "sha256": "9fb95defab4aacb0815262a1df20701a46f22cb7bf17446bc4b23324a4d0e702",
+    "bytes": 211862,
+    "created_utc": "2026-12-16T18:51:01.500595Z"
+  },
+  "TR-30-outer-pressure-v2.zip": {
+    "parts": [
+      "archive/12-17/TR-30-outer-pressure-v2.zip"
+    ],
+    "sha256": "dbb4404db399046ba0054e0cb4decab8ffa3bb7d32c18630d057d1762cb61d65",
+    "bytes": 127608,
+    "created_utc": "2026-12-16T18:54:07.610935Z"
+  },
+  "TR-30-simplex-complements.zip": {
+    "parts": [
+      "archive/12-17/TR-30-simplex-complements.zip"
+    ],
+    "sha256": "858e3e7a4d51c8b6f7ff870854c715a56f67eee3c22d97f7925fa9076bb0b060",
+    "bytes": 28287,
+    "created_utc": "2026-12-16T18:56:17.376301Z"
+  },
+  "TR-30-three-moving-increments.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-moving-increments.zip"
+    ],
+    "sha256": "17c795f191fe01ae726777421d0eac856c272f25b700176cd7c1d5ac8104d8eb",
+    "bytes": 222741,
+    "created_utc": "2026-12-16T18:56:53.958589Z"
+  },
+  "TR-30-three-upto-short-side.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-upto-short-side.zip"
+    ],
+    "sha256": "22649267467e64696df83aca369cf816bd34d736e04306272a7e4d5fd2e191d8",
+    "bytes": 232192,
+    "created_utc": "2026-12-16T19:06:44.847150Z"
+  },
+  "TR-30-clipping-rigidity-v2.zip": {
+    "parts": [
+      "archive/12-17/TR-30-clipping-rigidity-v2.zip"
+    ],
+    "sha256": "52ef080dea0a88bbdfaf78a8a25bb5b14011753d953b6bdce5164e51fc55bb18",
+    "bytes": 140337,
+    "created_utc": "2026-12-16T19:15:57.422197Z"
+  },
+  "TR-30-clipping-simultaneous-surgery.zip": {
+    "parts": [
+      "archive/12-17/TR-30-clipping-simultaneous-surgery.zip"
+    ],
+    "sha256": "320a21c47e072d4d31e649a930bf3de3f39acbf6ca455e4b3882d5b210f6a491",
+    "bytes": 4244,
+    "created_utc": "2026-12-16T19:15:58.043709Z"
+  },
+  "TR-30-three-axis-analytical-complements.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-axis-analytical-complements.zip"
+    ],
+    "sha256": "c1f957b8dee7515cda33247171b07f2f87932cdf1ea2042b44d4fd2d8f5182f8",
+    "bytes": 11792,
+    "created_utc": "2026-12-16T19:23:15.259380Z"
+  },
+  "TR-30-extremal-balance-v2.zip": {
+    "parts": [
+      "archive/12-17/TR-30-extremal-balance-v2.zip"
+    ],
+    "sha256": "7c6a3b10274747560ae74a733321c82e3bb0a33667a51b286a7ea15a02ece888",
+    "bytes": 150297,
+    "created_utc": "2026-12-16T19:24:38.363978Z"
+  },
+  "TR-30-unit-main-term-rho.zip": {
+    "parts": [
+      "archive/12-17/TR-30-unit-main-term-rho.zip"
+    ],
+    "sha256": "a09073be5f94145c7bb082029cfeaf1194552adafb4495aa79cd3b19a22cb27d",
+    "bytes": 3001,
+    "created_utc": "2026-12-17T01:08:57.198755Z"
+  },
+  "TR-30-cube-constant-1272.zip": {
+    "parts": [
+      "archive/12-17/TR-30-cube-constant-1272.zip"
+    ],
+    "sha256": "041742a2920d05ed7c689224399c3c5035c08489f40cd7e24b827fe1edebe12d",
+    "bytes": 2030,
+    "created_utc": "2026-12-17T01:16:17.017311Z"
+  },
+  "TR-30-fiberwise-r3.zip": {
+    "parts": [
+      "archive/12-17/TR-30-fiberwise-r3.zip"
+    ],
+    "sha256": "7af500db4ccfd88f9f58409deb66e865c16ed3463cc948ced91cbd6188749e3d",
+    "bytes": 3096,
+    "created_utc": "2026-12-17T10:29:27.412349Z"
+  },
+  "TR-30-universal-dimension-gap.zip": {
+    "parts": [
+      "archive/12-17/TR-30-universal-dimension-gap.zip"
+    ],
+    "sha256": "485be213ea2cdd13d069f2a39521b22981703a4fe89767264080a35267cb00a5",
+    "bytes": 2482,
+    "created_utc": "2026-12-17T10:30:25.666476Z"
+  },
+  "TR-30-universal-dimension-gap(1).zip": {
+    "parts": [
+      "archive/12-17/TR-30-universal-dimension-gap(1).zip"
+    ],
+    "sha256": "485be213ea2cdd13d069f2a39521b22981703a4fe89767264080a35267cb00a5",
+    "bytes": 2482,
+    "created_utc": "2026-12-17T10:36:43.371675Z"
+  },
+  "TR-30-universal-degree-separation.zip": {
+    "parts": [
+      "archive/12-17/TR-30-universal-degree-separation.zip"
+    ],
+    "sha256": "9b6167aa2e78c80bc328c8263c266ea8423d19b739d216222206ba92e90584c1",
+    "bytes": 3317,
+    "created_utc": "2026-12-17T12:13:06.768510Z"
+  },
+  "TR-30-unit-tangent-finite-box.zip": {
+    "parts": [
+      "archive/12-17/TR-30-unit-tangent-finite-box.zip"
+    ],
+    "sha256": "63737986c229a95f3c64cedadd01e0670c09b9fb00254310f64d592d229ba5f7",
+    "bytes": 4566,
+    "created_utc": "2026-12-17T13:23:47.233690Z"
+  },
+  "TR-30-unit-tangent-finite-box-v2.zip": {
+    "parts": [
+      "archive/12-17/TR-30-unit-tangent-finite-box-v2.zip"
+    ],
+    "sha256": "b33262e7e3b22807a2e721d7974410f2145c94970f3d15aa0e1cfe518373e2c4",
+    "bytes": 5633,
+    "created_utc": "2026-12-17T13:50:22.789931Z"
+  },
+  "TR-30-three-axis-donor-split.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-axis-donor-split.zip"
+    ],
+    "sha256": "0accb4393dd7c625e8640c0dcb8b716d9765f54459e1bd90f0b24a836d89fc79",
+    "bytes": 3501,
+    "created_utc": "2026-12-17T13:50:44.448822Z"
+  },
+  "TR-30-unit-tangent-finite-box-v4.zip": {
+    "parts": [
+      "archive/12-17/TR-30-unit-tangent-finite-box-v4.zip"
+    ],
+    "sha256": "768ceefe9993a1f0b800454dbe074073e64186859ba14748745f455015ee1901",
+    "bytes": 5637,
+    "created_utc": "2026-12-17T13:56:20.039179Z"
+  },
+  "TR-30-three-axis-donor-split-v2.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-axis-donor-split-v2.zip"
+    ],
+    "sha256": "821dd4e2eb2904749f040fb2e1cce5cbe5ff714cf7bd70608459b21ff3017401",
+    "bytes": 3477,
+    "created_utc": "2026-12-17T13:56:20.695669Z"
+  },
+  "TR-30-unit-tangent-finite-box-v4(1).zip": {
+    "parts": [
+      "archive/12-17/TR-30-unit-tangent-finite-box-v4(1).zip"
+    ],
+    "sha256": "768ceefe9993a1f0b800454dbe074073e64186859ba14748745f455015ee1901",
+    "bytes": 5637,
+    "created_utc": "2026-12-17T13:57:30.219739Z"
+  },
+  "TR-30-three-axis-donor-split-v2(1).zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-axis-donor-split-v2(1).zip"
+    ],
+    "sha256": "821dd4e2eb2904749f040fb2e1cce5cbe5ff714cf7bd70608459b21ff3017401",
+    "bytes": 3477,
+    "created_utc": "2026-12-17T13:57:31.103098Z"
+  },
+  "TR-30-balanced-block-bridge-v2.zip": {
+    "parts": [
+      "archive/12-17/TR-30-balanced-block-bridge-v2.zip"
+    ],
+    "sha256": "f385f0acbd0a9f57e8af6bc60ced6a61a8e6550a267ff406a23952bd50c52a4f",
+    "bytes": 8084,
+    "created_utc": "2026-12-17T14:13:58.069897Z"
+  },
+  "TR-30-three-axis-donor-split-v5.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-axis-donor-split-v5.zip"
+    ],
+    "sha256": "164e8286c9ee6a603a3fb3cb4e18da09c798c29037c0d531ea5e0c6f6158e1a1",
+    "bytes": 3984,
+    "created_utc": "2026-12-17T14:25:24.767009Z"
+  },
+  "TR-30-three-axis-donor-split-v6.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-axis-donor-split-v6.zip"
+    ],
+    "sha256": "88c9c334fdbaa090b3b4ed69f449670d6d5613ffb3a8cd890d04b7a65b2cf232",
+    "bytes": 3816,
+    "created_utc": "2026-12-17T14:30:47.869557Z"
+  },
+  "TR-30-three-axis-donor-split-v6(1).zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-axis-donor-split-v6(1).zip"
+    ],
+    "sha256": "88c9c334fdbaa090b3b4ed69f449670d6d5613ffb3a8cd890d04b7a65b2cf232",
+    "bytes": 3816,
+    "created_utc": "2026-12-17T14:32:29.366580Z"
+  },
+  "TR-30-three-axis-donor-split-v7.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-axis-donor-split-v7.zip"
+    ],
+    "sha256": "c7c4d5b061b40cdbb8b32b690a69afdec61df84b11009ba48096fea86e6a83c9",
+    "bytes": 3811,
+    "created_utc": "2026-12-17T14:37:13.395382Z"
+  },
+  "TR-30-three-axis-donor-split-v8.zip": {
+    "parts": [
+      "archive/12-17/TR-30-three-axis-donor-split-v8.zip"
+    ],
+    "sha256": "27a0296ca5a6f28ba4c534498bf787a5d79fff3653de6239e45fab3dd5fe4641",
+    "bytes": 4048,
+    "created_utc": "2026-12-17T14:53:07.431433Z"
+  },
+  "TR30-balanced-donor-optimal.zip": {
+    "parts": [
+      "archive/12-17/TR30-balanced-donor-optimal.zip"
+    ],
+    "sha256": "e2feec7af615405afe76a14d6071c9face9164910bcaa06d64babe740321292a",
+    "bytes": 1488,
+    "created_utc": "2026-12-17T15:33:25.632919Z"
+  },
+  "TR-30-generic-full-dimension.zip": {
+    "parts": [
+      "archive/12-17/TR-30-generic-full-dimension.zip"
+    ],
+    "sha256": "b5a9146a608f6ccfe0125a84036320d00276ebbec0e34acdfa5b1c1a6e8e228b",
+    "bytes": 2648,
+    "created_utc": "2026-12-17T15:33:40.079370Z"
+  },
+  "TR-30-layer-packing-generic-point.zip": {
+    "parts": [
+      "archive/12-17/TR-30-layer-packing-generic-point.zip"
+    ],
+    "sha256": "d4249e24e1e8c4e41e3b74d47a857e0273aef5bbef89d86daa58974279fad4e9",
+    "bytes": 4889,
+    "created_utc": "2026-12-17T15:33:51.272239Z"
+  },
+  "TR-30-generic-full-dimension(1).zip": {
+    "parts": [
+      "archive/12-17/TR-30-generic-full-dimension(1).zip"
+    ],
+    "sha256": "3778dee6e93207137753f2bb274d9f5dc7807edc9cd29b1bbb39278b6e7b9333",
+    "bytes": 2746,
+    "created_utc": "2026-12-17T15:34:34.526760Z"
+  },
+  "TR-30-layer-packing-exact-dimension-v2.zip": {
+    "parts": [
+      "archive/12-18/TR-30-layer-packing-exact-dimension-v2.zip"
+    ],
+    "sha256": "59233be024796f34974f7ab7ad1e91c56ab80c4b95407a7c93b60e5f3ae3f42f",
+    "bytes": 6485,
+    "created_utc": "2026-12-17T16:32:36.898961Z"
+  },
+  "TR-30-three-bin-shared-cut.zip": {
+    "parts": [
+      "archive/12-18/TR-30-three-bin-shared-cut.zip"
+    ],
+    "sha256": "120c48ba31d539787a4e82e9aa85004afd9c91fc75d44adba2c721651b15d8ba",
+    "bytes": 4296,
+    "created_utc": "2026-12-17T16:34:33.410336Z"
+  },
+  "TR-30-bounded-separator-dimension-v3.zip": {
+    "parts": [
+      "archive/12-18/TR-30-bounded-separator-dimension-v3.zip"
+    ],
+    "sha256": "def1a25f76c111d9c5f9e82ea14a0f52802909bff0e07367e07d582a4d051b93",
+    "bytes": 5394,
+    "created_utc": "2026-12-17T16:35:46.304690Z"
+  },
+  "TR-30-bounded-separator-dimension-v4.zip": {
+    "parts": [
+      "archive/12-18/TR-30-bounded-separator-dimension-v4.zip"
+    ],
+    "sha256": "bb5e2cdff686cea461eb0cfe4d411318564dca24199f83b1448c7a70779d4ab0",
+    "bytes": 5982,
+    "created_utc": "2026-12-17T16:36:26.876837Z"
+  },
+  "TR-30-three-bin-shared-cut-readme.zip": {
+    "parts": [
+      "archive/12-18/TR-30-three-bin-shared-cut-readme.zip"
+    ],
+    "sha256": "e51a3bf6b1e21f0cd37438621ae3ffad98361baa0028a7b3ea3d2f43082808b7",
+    "bytes": 5063,
+    "created_utc": "2026-12-17T16:36:42.513504Z"
+  },
+  "TR-30-single-layer-donor-total-v5.zip": {
+    "parts": [
+      "archive/12-18/TR-30-single-layer-donor-total-v5.zip"
+    ],
+    "sha256": "c992b74c9221036c33c0b9199d5c7722f444b3175d40d6c2abbdea47e77ff685",
+    "bytes": 2487,
+    "created_utc": "2026-12-17T17:05:18.428980Z"
+  },
+  "TR-30-packing-necessity-counterexample-v6.zip": {
+    "parts": [
+      "archive/12-18/TR-30-packing-necessity-counterexample-v6.zip"
+    ],
+    "sha256": "5973d2e3669b0e26843dfb6c200451a8bc6d4243d73014b66ac12749c61a659d",
+    "bytes": 2342,
+    "created_utc": "2026-12-17T17:06:58.875087Z"
+  },
+  "TR-30-jacobian-chart-gap-v7.zip": {
+    "parts": [
+      "archive/12-18/TR-30-jacobian-chart-gap-v7.zip"
+    ],
+    "sha256": "d33f998dc095212c77e2ec5526f12dc1a1725fd5c494ae04832289d5ca0ade2f",
+    "bytes": 2149,
+    "created_utc": "2026-12-17T18:09:34.103041Z"
+  },
+  "TR-30-jacobian-upper-bound-correction-v8.zip": {
+    "parts": [
+      "archive/12-18/TR-30-jacobian-upper-bound-correction-v8.zip"
+    ],
+    "sha256": "ed5d2aaf38f504f9afa604eafc24cf870f8c6e616344c216dcbe6f258e71c067",
+    "bytes": 2946,
+    "created_utc": "2026-12-17T18:31:11.910794Z"
+  },
+  "TR-30-446-core-column-audit-v9.zip": {
+    "parts": [
+      "archive/12-18/TR-30-446-core-column-audit-v9.zip"
+    ],
+    "sha256": "f98243179e434db30dd3c6bb83e6eb449a3c74b999b69a9bd690ad5af9a705cb",
+    "bytes": 4293,
+    "created_utc": "2026-12-17T20:31:50.277731Z"
+  },
+  "TR-30-weighted-flag-chart-bound-v10.zip": {
+    "parts": [
+      "archive/12-18/TR-30-weighted-flag-chart-bound-v10.zip"
+    ],
+    "sha256": "e3f2013a994edf2e6844779593723722d2ed255e32c5d0e79311f055f73ca958",
+    "bytes": 2820,
+    "created_utc": "2026-12-17T23:29:36.666923Z"
+  },
+  "TR-30-global-dimension-benchmark-v11.zip": {
+    "parts": [
+      "archive/12-18/TR-30-global-dimension-benchmark-v11.zip"
+    ],
+    "sha256": "9bff97d1b9454a8f0c99aa1cad4f9be715b1934cf3f1a469cdd0324812c147b9",
+    "bytes": 2235,
+    "created_utc": "2026-12-18T02:30:06.257537Z"
+  },
+  "TR-30-simplex-global-bound-v12.zip": {
+    "parts": [
+      "archive/12-18/TR-30-simplex-global-bound-v12.zip"
+    ],
+    "sha256": "9e3101af1e1084ccb4ca2f62dc40f264de995a15e2bf11e696cedeeabbe9b532",
+    "bytes": 2934,
+    "created_utc": "2026-12-18T03:01:24.427112Z"
+  },
+  "TR-30-clipped-simplex-global-bound-v13.zip": {
+    "parts": [
+      "archive/12-18/TR-30-clipped-simplex-global-bound-v13.zip"
+    ],
+    "sha256": "024007f8eda8654c5a25cda95d5e1224d34956ef92d42db83344b2e72eed2004",
+    "bytes": 2714,
+    "created_utc": "2026-12-18T03:31:25.524012Z"
+  },
+  "TR-30-projected-zero-part-bound-v14.zip": {
+    "parts": [
+      "archive/12-18/TR-30-projected-zero-part-bound-v14.zip"
+    ],
+    "sha256": "410c4e89b65d3bc16fe21dc9867b7946dd03aad9409f7ab612b305c80c611a32",
+    "bytes": 2770,
+    "created_utc": "2026-12-18T04:31:12.894328Z"
+  },
+  "TR-30-thin-tail-projection.zip": {
+    "parts": [
+      "archive/12-18/TR-30-thin-tail-projection.zip"
+    ],
+    "sha256": "82e928434e38fd19eb64afe2ca55de3cfb83c531022b369771964bb3744d9f79",
+    "bytes": 3613,
+    "created_utc": "2026-12-18T05:02:50.080969Z"
+  },
+  "TR-30-fractional-matching-support-v15.zip": {
+    "parts": [
+      "archive/12-18/TR-30-fractional-matching-support-v15.zip"
+    ],
+    "sha256": "9c8298c9523b635dc2bf6613ef0a8aeee70eb17a07d21754bce14a63523c152c",
+    "bytes": 5774,
+    "created_utc": "2026-12-18T05:04:40.576849Z"
+  },
+  "TR-30-thin-tail-projection-v2.zip": {
+    "parts": [
+      "archive/12-18/TR-30-thin-tail-projection-v2.zip"
+    ],
+    "sha256": "12954308468843fba13fd3e04a693ed72a8d12617ff80d792f661ca6dbf18ee5",
+    "bytes": 3597,
+    "created_utc": "2026-12-18T05:05:19.089680Z"
+  },
+  "TR-30-unified-three-axis-bound-v16.zip": {
+    "parts": [
+      "archive/12-18/TR-30-unified-three-axis-bound-v16.zip"
+    ],
+    "sha256": "c410a185418830dd650818531135f7cf7a8b84910cc6e625a41b52e3f508b867",
+    "bytes": 2802,
+    "created_utc": "2026-12-18T05:33:14.101765Z"
+  },
+  "TR-30-anisotropic-bound-v17.zip": {
+    "parts": [
+      "archive/12-18/TR-30-anisotropic-bound-v17.zip"
+    ],
+    "sha256": "65fc872f7fb829472eef1c3bd81660497a09482a318951b84780ef98db581057",
+    "bytes": 6698,
+    "created_utc": "2026-12-18T06:31:48.561672Z"
+  },
+  "TR-30-v17-audit-improved-matching.zip": {
+    "parts": [
+      "archive/12-18/TR-30-v17-audit-improved-matching.zip"
+    ],
+    "sha256": "8815a47b04750311ab531ee9493c0af8dfd25938e319b7517b5c892da73bf8ad",
+    "bytes": 2659,
+    "created_utc": "2026-12-18T06:33:54.088988Z"
+  },
+  "TR-30-anisotropic-bound-v17-revised.zip": {
+    "parts": [
+      "archive/12-18/TR-30-anisotropic-bound-v17-revised.zip"
+    ],
+    "sha256": "f7e5de154f9f6ec137f8ccfa72ddea1a233415c9a3e4d755e31557c350076994",
+    "bytes": 2484,
+    "created_utc": "2026-12-18T09:19:52.798103Z"
+  }
+}
