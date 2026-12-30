@@ -8,13 +8,13 @@ This repository collects research notes, proofs, and computational certificates 
 
 ## The problem
 
-Let $K$ be an algebraically closed field, let $V=K^a\\otimes K^b\\otimes K^c$, and let $G=\\mathrm{GL}_a(K)\\times\\mathrm{GL}_b(K)\\times\\mathrm{GL}_c(K)$ act by changes of basis in the three factors. For $1\\le r\\le\\min(a,b,c)$, set
+Let $K$ be an algebraically closed field, let $V=K^a\otimes K^b\otimes K^c$, and let $G=\mathrm{GL}_a(K)\times\mathrm{GL}_b(K)\times\mathrm{GL}_c(K)$ act by changes of basis in the three factors. For $1\le r\le\min(a,b,c)$, set
 
-$$
-I_r=\\sum_{i=1}^r e_i\\otimes e_i\\otimes e_i,
-\\qquad
-X_r^{(a,b,c)}=\\overline{\\{T\\in V:I_r\\in\\overline{G\\cdot T}\\}}.
-$$
+```math
+I_r=\sum_{i=1}^r e_i\otimes e_i\otimes e_i,
+\qquad
+X_r^{(a,b,c)}=\overline{\lbrace T\in V:I_r\in\overline{G\cdot T}\rbrace}.
+```
 
 Both closures are Zariski closures. The inner closure tests whether a fixed tensor $T$ has border subrank at least $r$. The outer closure lets $T$ vary. We seek the dimension of this closed set and, in particular, the formats for which it equals all of $V$.
 
@@ -22,19 +22,19 @@ Both closures are Zariski closures. The inner closure tests whether a fixed tens
 
 The [consolidated proof](proof.md) gives a lower bound on codimension using fractional matchings, a count of lattice points in a down-set, and a dimension estimate for flag varieties. Write $D=a+b+c-3r$ and set
 
-$$
-M_r=\\max\\left\\{
-\\left\\lceil\\frac{r(r+1)(5r+7)}{24}\\right\\rceil,
-\\left\\lceil\\frac{241r^3}{1152}\\right\\rceil
-\\right\\}.
-$$
+```math
+M_r=\max\left\lbrace 
+\left\lceil\frac{r(r+1)(5r+7)}{24}\right\rceil,
+\left\lceil\frac{241r^3}{1152}\right\rceil
+\right\rbrace.
+```
 
 The revised argument gives
 
-$$
-\\operatorname{codim}_V X_r^{(a,b,c)}
-\\ge \\max\\left\\{0, M_r-rD-\\frac{3r(r-1)}{2}-r(3r-2)\\right\\}.
-$$
+```math
+\operatorname{codim}_V X_r^{(a,b,c)}
+\ge \max\left\lbrace 0, M_r-rD-\frac{3r(r-1)}{2}-r(3r-2)\right\rbrace.
+```
 
 A positive right-hand side rules out full dimension. A zero right-hand side leaves the question open for that format. The closing note in the proof discusses a stronger estimate obtained by integrating over two disjoint regions.
 
@@ -46,9 +46,9 @@ The proof and most historical notes are in Chinese. The daily indexes use Beijin
 
 | Topic | December 2026 |
 | --- | --- |
-| Constructions and obstructions for $r=4,5,6$, and the $7\\times7\\times17$ case | [8](index/12-08.md) · [9](index/12-09.md) |
-| The first full-dimensional format $r\\times r\\times m$, top slices, and Hall conditions | [10](index/12-10.md) · [11](index/12-11.md) |
-| Rectangles $r\\times(r+s)\\times m$, especially $s=1,2$, and joint slice bounds | [12](index/12-12.md) |
+| Constructions and obstructions for $r=4,5,6$, and the $7\times7\times17$ case | [8](index/12-08.md) · [9](index/12-09.md) |
+| The first full-dimensional format $r\times r\times m$, top slices, and Hall conditions | [10](index/12-10.md) · [11](index/12-11.md) |
+| Rectangles $r\times(r+s)\times m$, especially $s=1,2$, and joint slice bounds | [12](index/12-12.md) |
 | Asymptotic curves for rectangles, optimal transport, and multiple cuts | [13](index/12-13.md) · [14](index/12-14.md) |
 | Integer counts at the endpoint, the symmetric constant, and finite-size estimates | [15](index/12-15.md) · [16](index/12-16.md) |
 | Donor slices along three axes, orbit closures for fixed tensors, and elimination | [17](index/12-17.md) |

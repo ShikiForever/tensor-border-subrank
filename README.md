@@ -11,11 +11,11 @@
 
 [三轴必要界及证明](proof.md) 汇集了修订稿所引用的论证。令 $D=a+b+c-3r$，其中 $1\le r\le\min(a,b,c)$。按文稿的估计，满维要求
 
-$$
+```math
 rD+3r(r-1)/2+r(3r-2)\ge
-\max\left\{\left\lceil\frac{r(r+1)(5r+7)}{24}\right\rceil,
-\left\lceil\frac{241r^3}{1152}\right\rceil\right\}.
-$$
+\max\left\lbrace \left\lceil\frac{r(r+1)(5r+7)}{24}\right\rceil,
+\left\lceil\frac{241r^3}{1152}\right\rceil\right\rbrace.
+```
 
 左侧较小时，两侧的差给出余维下界。满足该不等式的尺寸仍需另行判定。证明末尾另列双侧积分的加强估计。
 

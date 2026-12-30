@@ -2,9 +2,9 @@
 
 设 $K$ 为代数闭域，$V=K^a\otimes K^b\otimes K^c$，$G=GL_a\times GL_b\times GL_c$ 按各因子作用。取 $1\le r\le\min(a,b,c)$，把单位张量 $I_r=\sum_{i=1}^r e_i\otimes e_i\otimes e_i$ 嵌入前三个坐标空间各自的前 $r$ 维。定义
 
-$$
-X_r^{(a,b,c)}=\overline{\{T\in V:I_r\in\overline{G\cdot T}\}}.
-$$
+```math
+X_r^{(a,b,c)}=\overline{\lbrace T\in V:I_r\in\overline{G\cdot T}\rbrace}.
+```
 
 两处闭包均为 Zariski 闭包。内层固定 $T$，外层让 $T$ 变化。以下采用 v17 修订稿的界。
 
@@ -12,17 +12,17 @@ $$
 
 令 $D=a+b+c-3r$，定义
 
-$$
-M_r=\max\left\{\left\lceil\frac{r(r+1)(5r+7)}{24}\right\rceil,
-\left\lceil\frac{241r^3}{1152}\right\rceil\right\}.
-$$
+```math
+M_r=\max\left\lbrace \left\lceil\frac{r(r+1)(5r+7)}{24}\right\rceil,
+\left\lceil\frac{241r^3}{1152}\right\rceil\right\rbrace.
+```
 
 则有
 
-$$
+```math
 \operatorname{codim}_V X_r^{(a,b,c)}
-\ge \max\{0,M_r-rD-3r(r-1)/2-r(3r-2)\}.
-$$
+\ge \max\lbrace 0,M_r-rD-3r(r-1)/2-r(3r-2)\rbrace.
+```
 
 ## 1. 从轨道退化得到下闭集
 
@@ -42,24 +42,24 @@ $$
 
 按该分布取 $(I,J,K')$。固定 $(i,j)$，事件 $I\ge i,J\ge j$ 强制 $K'$ 至多为该列高度。由第三边际均匀，列高至少为 $r\Pr(I\ge i,J\ge j)$。求和得 $|P|\ge r\mathbb E[IJ]$，循环取平均，再用 $\operatorname{Var}(I+J+K')\ge0$ 得
 
-$$
+```math
 |P|\ge\frac r6\left[\left(\frac{3(r+1)}2\right)^2-\frac{(r+1)(2r+1)}2\right]
 =\frac{r(r+1)(5r+7)}{24}.
-$$
+```
 
 将各格换为单位立方体内边长 $1/r$ 的对应小盒，在抽到的盒内均匀取点 $(X,Y,Z)$。边际均匀，盒并的体积 $v=|P|/r^3$。记竖直高度为 $H(x,y)$，令 $p=\Pr(X\ge x,Y\ge y)$。同理 $e=H-p\ge0$。令 $q(x)=\Pr(X\ge x,Z>1-x)$。删掉 $Y<y$ 的质量至多为 $y$，余下的 $Z$ 落在 $(1-x,H]$，因 $p\le1-x$，该区间的质量至多为 $e$。于是 $e\ge(q(x)-y)_+$。积分和 Cauchy–Schwarz 给出
 
-$$
+```math
 v-\mathbb E[XY]\ge\tfrac12\int_0^1q(x)^2\,dx
 \ge\tfrac12(\mathbb E[(X+Z-1)_+])^2.
-$$
+```
 
 最后一步用到固定 $X,Z$ 时满足条件的 $x$ 区间长为 $(X+Z-1)_+$。令 $U=X+Z-1$，则 $\mathbb E U=0$ 且 $|U|\le1$，故 $\mathbb E U_+=\mathbb E|U|/2\ge\mathbb E U^2/2=\mathbb E[XZ]-1/6\ge0$。记三对乘积期望为 $m_i$，由和的方差非负有 $\sum m_i\ge5/8$。循环相加得
 
-$$
+```math
 3v\ge\sum m_i+\tfrac12\sum(m_i-1/6)^2
 \ge5/8+(5/8-1/2)^2/6=241/384.
-$$
+```
 
 结合整数取整得到 $|P|\ge M_r$。
 
@@ -69,9 +69,9 @@ $$
 
 每轴取保持各尾空间 $\langle e_i,\ldots,e_n\rangle$（$1\le i\le r+1$）的抛物子群，记乘积为 $B$。下闭性保证 $\ker\pi_P$ 对 $B$ 稳定，边界秩簇也稳定，故 $Y_P$ 稳定。映射 $G\times Y_P\to V$ 的每个非空纤维包含 $(gb^{-1},by)$ 随 $b\in B$ 变化的族。故饱和增加的维数至多为
 
-$$
+```math
 \dim G-\dim B=\sum_{n\in(a,b,c)}\sum_{i=1}^r(n-i)=rD+3r(r-1)/2.
-$$
+```
 
 这里三边按重数相加。允许的 $P$ 有限，取各饱和的并再取闭包即得所需上界。此处只需这些集合覆盖目标。证毕。
 
